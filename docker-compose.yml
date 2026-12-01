@@ -1,0 +1,52 @@
+# Entorno completo del proyecto con un solo comando:
+#
+#     docker compose up -d --build
+#
+# Servicios:
+#   mongodb  -> MongoDB Atlas Local (mongod + mongot). Trae Atlas Search y
+#               Atlas Vector Search ($vectorSearch) en local, igual que el
+#               cluster en la nube.
+#   jupyter  -> JupyterLab con el código del repo montado en /app.
+#               Abrir http://localhost:8888  (token: JUPYTER_TOKEN, por defecto "turismorag").
+#
+# Para usar el cluster de Atlas en la nube en vez del local, poner
+# MONGO_MODO=atlas y MONGO_URI=... en el archivo .env (ver .env.example).
+
+services:
+  mongodb:
+    image: mongodb/mongodb-atlas-local:${ATLAS_LOCAL_TAG:-8.0}
+    hostname: mongodb
+    environment:
+      MONGODB_INITDB_ROOT_USERNAME: ${MONGO_LOCAL_USER:-admin}
+      MONGODB_INITDB_ROOT_PASSWORD: ${MONGO_LOCAL_PASSWORD:-admin123}
+    ports:
+      - "27017:27017"
+    volumes:
+      - db:/data/db
+      - configdb:/data/configdb
+      - mongot:/data/mongot
+
+  jupyter:
+    build: .
+    depends_on:
+      - mongodb
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      MONGO_MODO: ${MONGO_MODO:-local}
+      MONGO_HOST: mongodb
+      MONGO_PORT: "27017"
+      MONGO_LOCAL_USER: ${MONGO_LOCAL_USER:-admin}
+      MONGO_LOCAL_PASSWORD: ${MONGO_LOCAL_PASSWORD:-admin123}
+      MONGO_DB: ${MONGO_DB:-TurismoRAG}
+      JUPYTER_TOKEN: ${JUPYTER_TOKEN:-turismorag}
+    ports:
+      - "8888:8888"
+    volumes:
+      - .:/app
+
+volumes:
+  db:
+  configdb:
+  mongot:
