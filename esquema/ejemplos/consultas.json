@@ -1,0 +1,29 @@
+[
+  {
+    "_id": {
+      "$oid": "6612a1b2c3d4e5f6a7b8c9eb"
+    },
+    "texto_pregunta": "¿Qué ver en el centro de Medellín?",
+    "fecha": {
+      "$date": "2026-11-25T15:00:00Z"
+    },
+    "id_usuario": {
+      "$oid": "6612a1b2c3d4e5f6a7b8c9ea"
+    },
+    "endpoint": "/rag",
+    "filtros": {
+      "idioma": "es",
+      "id_ciudad": {
+        "$oid": "6612a1b2c3d4e5f6a7b8c9d0"
+      }
+    },
+    "estrategia_chunking": "sentence-aware",
+    "chunks_recuperados": [
+      {
+        "$oid": "6612a1b2c3d4e5f6a7b8c9e9"
+      }
+    ],
+    "respuesta": "Puedes visitar la Plaza Botero y el Museo de Antioquia, que están juntos en el centro.",
+    "latencia_ms": 842.5
+  }
+]

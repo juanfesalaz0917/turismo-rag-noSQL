@@ -1,0 +1,22 @@
+[
+  {
+    "_id": {
+      "$oid": "6612a1b2c3d4e5f6a7b8c9e4"
+    },
+    "nombre": "Feria de las Flores",
+    "tipo_evento": "festival cultural",
+    "fecha_inicio": {
+      "$date": "2026-08-01T00:00:00Z"
+    },
+    "fecha_fin": {
+      "$date": "2026-08-10T00:00:00Z"
+    },
+    "descripcion": "Festividad anual de Medellín cuyo acto central es el Desfile de Silleteros, en el que campesinos de Santa Elena cargan silletas decoradas con flores.",
+    "id_ciudad": {
+      "$oid": "6612a1b2c3d4e5f6a7b8c9d0"
+    },
+    "id_lugar": null,
+    "precio_entrada": 0,
+    "imagenes": []
+  }
+]

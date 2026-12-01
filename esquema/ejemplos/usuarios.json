@@ -1,0 +1,21 @@
+[
+  {
+    "_id": {
+      "$oid": "6612a1b2c3d4e5f6a7b8c9ea"
+    },
+    "nombre": "Usuaria de prueba",
+    "email": "usuaria.prueba@ejemplo.org",
+    "rol": "turista",
+    "consultas_recientes": [
+      {
+        "id_consulta": {
+          "$oid": "6612a1b2c3d4e5f6a7b8c9eb"
+        },
+        "texto_pregunta": "¿Qué ver en el centro de Medellín?",
+        "fecha": {
+          "$date": "2026-11-25T15:00:00Z"
+        }
+      }
+    ]
+  }
+]

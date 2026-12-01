@@ -1,0 +1,82 @@
+[
+  {
+    "_id": {
+      "$oid": "6612a1b2c3d4e5f6a7b8c9e1"
+    },
+    "nombre": "Hotel Dann Carlton Medellín",
+    "tipo": "hotel",
+    "descripcion": "Hotel ejecutivo en El Poblado con spa, piscina y restaurante.",
+    "id_ciudad": {
+      "$oid": "6612a1b2c3d4e5f6a7b8c9d0"
+    },
+    "direccion": "El Poblado, Medellín",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -75.5705,
+        6.2105
+      ]
+    },
+    "precio_promedio": 350000,
+    "estrellas": 5,
+    "servicios": [
+      "spa",
+      "piscina",
+      "gimnasio",
+      "salones de eventos"
+    ],
+    "imagenes": []
+  },
+  {
+    "_id": {
+      "$oid": "6612a1b2c3d4e5f6a7b8c9e2"
+    },
+    "nombre": "El Cielo",
+    "tipo": "restaurante",
+    "descripcion": "Restaurante de cocina colombiana de autor con menú de degustación.",
+    "id_ciudad": {
+      "$oid": "6612a1b2c3d4e5f6a7b8c9d0"
+    },
+    "direccion": "El Poblado, Medellín",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -75.5668,
+        6.2089
+      ]
+    },
+    "precio_promedio": 180000,
+    "tipo_comida": "colombiana de autor",
+    "platos_tipicos": [
+      "menú degustación"
+    ],
+    "imagenes": []
+  },
+  {
+    "_id": {
+      "$oid": "6612a1b2c3d4e5f6a7b8c9e3"
+    },
+    "nombre": "Museo de Antioquia",
+    "tipo": "museo",
+    "descripcion": "Museo de arte en el centro de Medellín, junto a la Plaza Botero, con una amplia colección de obras de Fernando Botero.",
+    "id_ciudad": {
+      "$oid": "6612a1b2c3d4e5f6a7b8c9d0"
+    },
+    "direccion": "Plaza Botero, Centro, Medellín",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -75.5683,
+        6.2526
+      ]
+    },
+    "horario": "ver sitio oficial",
+    "precio_entrada": 25000,
+    "tematica": "arte",
+    "imagenes": [
+      {
+        "$oid": "6612a1b2c3d4e5f6a7b8c9e8"
+      }
+    ]
+  }
+]

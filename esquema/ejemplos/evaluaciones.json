@@ -1,0 +1,18 @@
+[
+  {
+    "_id": {
+      "$oid": "6612a1b2c3d4e5f6a7b8c9ec"
+    },
+    "id_consulta": {
+      "$oid": "6612a1b2c3d4e5f6a7b8c9eb"
+    },
+    "estrategia_chunking": "sentence-aware",
+    "faithfulness": 0.91,
+    "answer_relevancy": 0.87,
+    "context_recall": 0.78,
+    "modelo_eval": "ragas",
+    "fecha": {
+      "$date": "2026-11-25T16:00:00Z"
+    }
+  }
+]

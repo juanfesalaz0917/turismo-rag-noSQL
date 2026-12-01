@@ -1,0 +1,91 @@
+[
+  {
+    "_id": {
+      "$oid": "6612a1b2c3d4e5f6a7b8c9e5"
+    },
+    "titulo": "Medellín amplía su red de cables aéreos para conectar barrios de ladera",
+    "tipo": "noticia",
+    "idioma": "es",
+    "fecha": {
+      "$date": "2026-03-15T00:00:00Z"
+    },
+    "fuente": {
+      "nombre": "Medio local (ejemplo)",
+      "url": "https://ejemplo.org/noticia-metrocable"
+    },
+    "contenido_texto": "La administración de Medellín anunció la ampliación de su sistema de cables aéreos integrados al metro. Estos teleféricos conectan barrios de ladera con el valle y reducen los tiempos de viaje de sus habitantes. Según la alcaldía, la obra también busca atraer visitantes interesados en el turismo comunitario de las comunas.",
+    "id_ciudad": {
+      "$oid": "6612a1b2c3d4e5f6a7b8c9d0"
+    },
+    "metadatos": {
+      "medio": "Medio local (ejemplo)",
+      "autor": "Redacción",
+      "seccion": "movilidad",
+      "palabras_clave": [
+        "metrocable",
+        "movilidad",
+        "turismo comunitario"
+      ]
+    },
+    "imagenes": []
+  },
+  {
+    "_id": {
+      "$oid": "6612a1b2c3d4e5f6a7b8c9e6"
+    },
+    "titulo": "Medellín travel guide: Plaza Botero and the city centre",
+    "tipo": "guia",
+    "idioma": "en",
+    "fecha": {
+      "$date": "2025-11-02T00:00:00Z"
+    },
+    "fuente": {
+      "nombre": "Portal oficial de turismo (ejemplo)",
+      "url": "https://ejemplo.org/guia-medellin",
+      "licencia": "uso académico"
+    },
+    "contenido_texto": "Plaza Botero, in downtown Medellín, displays more than twenty bronze sculptures donated by Fernando Botero. The square sits next to the Museo de Antioquia, which holds a large collection of his paintings. Visitors are advised to go during the day and combine the visit with the nearby Parque Berrío metro station.",
+    "id_ciudad": {
+      "$oid": "6612a1b2c3d4e5f6a7b8c9d0"
+    },
+    "metadatos": {
+      "entidad": "Portal oficial de turismo (ejemplo)",
+      "publico_objetivo": "turista internacional",
+      "duracion_sugerida_horas": 3
+    },
+    "imagenes": [
+      {
+        "$oid": "6612a1b2c3d4e5f6a7b8c9e8"
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6612a1b2c3d4e5f6a7b8c9e7"
+    },
+    "titulo": "Paisaje Cultural Cafetero",
+    "tipo": "articulo",
+    "idioma": "es",
+    "fecha": {
+      "$date": "2026-01-10T00:00:00Z"
+    },
+    "fuente": {
+      "nombre": "Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Paisaje_Cultural_Cafetero",
+      "licencia": "CC BY-SA 4.0"
+    },
+    "contenido_texto": "El Paisaje Cultural Cafetero de Colombia fue inscrito por la UNESCO en la lista del Patrimonio de la Humanidad en 2011. Comprende zonas rurales y urbanas de los departamentos de Caldas, Quindío, Risaralda y Valle del Cauca, donde la cultura del café ha moldeado la arquitectura, las fincas y las tradiciones.",
+    "id_ciudad": null,
+    "region": "Eje Cafetero",
+    "metadatos": {
+      "fecha_consulta": "2026-01-10",
+      "secciones": [
+        "historia",
+        "geografía",
+        "patrimonio"
+      ],
+      "num_referencias": 12
+    },
+    "imagenes": []
+  }
+]

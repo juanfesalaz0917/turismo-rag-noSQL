@@ -1,0 +1,42 @@
+[
+  {
+    "_id": {
+      "$oid": "6612a1b2c3d4e5f6a7b8c9d0"
+    },
+    "nombre": "Medellín",
+    "departamento": "Antioquia",
+    "pais": "Colombia",
+    "descripcion": "Capital de Antioquia, conocida como la ciudad de la eterna primavera por su clima templado y por sus proyectos de innovación social y movilidad.",
+    "poblacion": 2600000,
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -75.5636,
+        6.2518
+      ]
+    },
+    "indicadores": [
+      {
+        "tipo": "seguridad",
+        "valor": 7.5,
+        "anio": 2025,
+        "fuente": "dato sintético de prueba"
+      },
+      {
+        "tipo": "turismo",
+        "valor": 9.0,
+        "anio": 2025,
+        "fuente": "dato sintético de prueba"
+      },
+      {
+        "tipo": "turismo",
+        "valor": 8.6,
+        "anio": 2024,
+        "fuente": "dato sintético de prueba"
+      }
+    ],
+    "fecha_actualizacion": {
+      "$date": "2026-11-20T00:00:00Z"
+    }
+  }
+]
