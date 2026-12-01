@@ -1,0 +1,27 @@
+# Credenciales
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datos pesados (las imágenes y modelos no van al repo)
+data/imagenes/
+data/raw/
+modelos/
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Notas personales de trabajo (no se suben al repositorio)
+docs/

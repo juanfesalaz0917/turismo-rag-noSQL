@@ -1,0 +1,98 @@
+# TurismoRAG · Sistema RAG NoSQL con MongoDB
+
+Proyecto final de **Bases de Datos No Relacionales** (Universidad de Caldas, 2026-2).
+
+Plataforma de información turística y urbana de Colombia que combina datos estructurados (ciudades, lugares, eventos e indicadores) con búsqueda semántica sobre noticias, guías y artículos. Usa MongoDB, Atlas Vector Search y un pipeline RAG con un LLM gratuito.
+
+**Integrantes:** Juan Felipe Salazar Grajales · Julián Alejandro Burgos Suárez
+
+## Estado
+
+| Entrega | Contenido | Estado |
+|---|---|---|
+| 1 · Diseño y configuración | Esquema, validadores, índices, entorno y plan de chunking | Corregida según la revisión |
+| 2 · Implementación RAG | Dataset, ingesta con chunking, API, LLM y experimento | En desarrollo |
+
+## Estructura
+
+```
+.
+├── docker-compose.yml          MongoDB Atlas Local + JupyterLab
+├── Dockerfile                  imagen de Python 3.11 con las dependencias
+├── .env.example                variables de entorno (copiar como .env)
+├── requirements.txt
+├── src/turismorag/
+│   ├── config.py               conexión (modo local o atlas), sin credenciales en el código
+│   ├── schemas.py              validadores $jsonSchema de las 9 colecciones
+│   ├── indexes.py              índices normales y vectoriales
+│   ├── db_init.py              crear colecciones, sincronizar índices, índices vectoriales
+│   └── casos_prueba.py         36 casos de prueba de los validadores
+├── scripts/
+│   ├── init_db.py              inicializa la base de datos
+│   └── verificar_validaciones.py
+├── notebooks/TurismoRAG_Init.ipynb
+├── esquema/ejemplos/           un documento de ejemplo por colección (Extended JSON)
+├── consultas/consultas_chunking.json   10 consultas del experimento con respuesta esperada
+└── tests/                      pruebas que no necesitan MongoDB
+```
+
+## Modelo de datos
+
+| Colección | Contenido | Estrategia |
+|---|---|---|
+| `ciudades` | Ciudad + indicadores de los últimos 5 años | Embebido acotado |
+| `lugares` | Hoteles, restaurantes y atracciones (**polimórfica**, validada con `oneOf`) | Referenciado a ciudad |
+| `eventos` | Festivales y eventos | Referenciado |
+| `documentos` | Noticias, guías, artículos y reportes (corpus del RAG) | Metadatos embebidos, imágenes referenciadas |
+| `imagenes` | Ruta, metadatos y embedding CLIP (512) | Referenciado |
+| `chunks` | Fragmentos con embedding (384) y `estrategia_chunking` | Referenciado al documento |
+| `usuarios` | Perfil + últimas 20 consultas | Embebido acotado |
+| `consultas` / `evaluaciones` | Historial completo y métricas RAGAS | Referenciado |
+
+## Puesta en marcha con Docker (recomendado)
+
+Requisito: [Docker Desktop](https://www.docker.com/products/docker-desktop/).
+
+```bash
+git clone https://github.com/juanfesalaz0917/turismo-rag-noSQL.git
+cd turismo-rag-noSQL
+cp .env.example .env          # en Windows: copy .env.example .env  (y cambiar la clave)
+docker compose up -d --build
+```
+
+1. Inicializar la base de datos y probar los validadores:
+   ```bash
+   docker compose run --rm jupyter python scripts/init_db.py
+   docker compose run --rm jupyter python scripts/verificar_validaciones.py
+   ```
+2. Abrir JupyterLab en http://localhost:8888 (token: el valor de `JUPYTER_TOKEN`, por defecto `turismorag`) y ejecutar `notebooks/TurismoRAG_Init.ipynb`.
+3. Opcional: conectar MongoDB Compass a `mongodb://admin:<clave>@localhost:27017/?directConnection=true`.
+
+Para apagar: `docker compose down`. Los datos se conservan en volúmenes de Docker. Para borrarlos: `docker compose down -v`.
+
+> La primera vez, MongoDB Atlas Local tarda en arrancar el motor de búsqueda. Los scripts esperan y reintentan solos.
+>
+> El usuario y la clave de MongoDB se fijan la primera vez que se crea el volumen. Si después se cambian en `.env`, hay que borrar los volúmenes con `docker compose down -v`.
+>
+> Si la etiqueta `8.0` de la imagen no está disponible, usar `ATLAS_LOCAL_TAG=latest` en `.env`.
+
+## Usar el cluster de Atlas (M0) en la nube
+
+En `.env`:
+
+```
+MONGO_MODO=atlas
+MONGO_URI=mongodb+srv://<usuario>:<clave>@<cluster>.mongodb.net/
+```
+
+y ejecutar los mismos comandos. Sin Docker: `pip install -r requirements.txt` y `python scripts/init_db.py`.
+
+En **Google Colab**, crear el secreto `MONGO_URI` y abrir el notebook. La primera celda clona este repositorio (debe ser público, o hay que clonarlo con un token).
+
+## Pruebas
+
+```bash
+python -m pytest tests -q                                              # sin MongoDB
+docker compose run --rm jupyter python scripts/verificar_validaciones.py   # contra MongoDB
+```
+

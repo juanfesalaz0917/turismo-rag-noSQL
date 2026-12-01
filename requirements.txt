@@ -1,0 +1,11 @@
+# Entrega 1: conexión, esquemas e índices
+pymongo>=4.7,<5        # 4.7+ permite crear índices vectoriales con type="vectorSearch"
+python-dotenv>=1.0
+
+# Entrega 2 (se activarán al implementar el pipeline RAG):
+# sentence-transformers   # all-MiniLM-L6-v2 (texto, 384 dim)
+# open_clip_torch         # clip-vit-base-patch32 (imágenes, 512 dim)
+# langchain-text-splitters
+# fastapi
+# uvicorn
+# groq

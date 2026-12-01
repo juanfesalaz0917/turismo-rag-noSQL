@@ -1,0 +1,4 @@
+# Finales de línea LF en el repo para que Windows, Linux y Docker vean lo mismo
+* text=auto eol=lf
+*.png binary
+*.jpg binary
