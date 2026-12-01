@@ -79,6 +79,12 @@ def test_nombres_de_indices_unicos_por_coleccion():
         assert len(nombres) == len(set(nombres)), coleccion
 
 
+def test_colecciones_antiguas_no_son_las_nuevas():
+    from turismorag.schemas import COLECCIONES_ANTIGUAS
+    assert len(COLECCIONES_ANTIGUAS) == 12
+    assert not set(COLECCIONES_ANTIGUAS) & set(SCHEMAS)
+
+
 def test_consultas_de_chunking():
     import json
     datos = json.loads((RAIZ / "consultas" / "consultas_chunking.json").read_text(encoding="utf-8"))

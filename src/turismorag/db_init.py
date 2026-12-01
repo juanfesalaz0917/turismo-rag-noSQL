@@ -20,7 +20,7 @@ from pymongo.operations import SearchIndexModel
 
 from . import config
 from .indexes import INDICES, INDICES_VECTORIALES
-from .schemas import SCHEMAS, VALIDATION_ACTION, VALIDATION_LEVEL
+from .schemas import COLECCIONES_ANTIGUAS, SCHEMAS, VALIDATION_ACTION, VALIDATION_LEVEL
 
 
 def log(msg: str) -> None:
@@ -73,6 +73,24 @@ def crear_colecciones(db: Database, reset: bool = False) -> None:
                 validationAction=VALIDATION_ACTION,
             )
             log(f"  ✅ {nombre}: creada con validador")
+
+
+# --- colecciones antiguas (Entrega 1) -------------------------------------
+def antiguas_presentes(db: Database) -> list[str]:
+    existentes = set(db.list_collection_names())
+    return [n for n in COLECCIONES_ANTIGUAS if n in existentes]
+
+
+def borrar_colecciones_antiguas(db: Database) -> list[str]:
+    """Borra SOLO los 12 nombres de la Entrega 1; nunca toca otras colecciones."""
+    borradas = []
+    for nombre in antiguas_presentes(db):
+        db.drop_collection(nombre)
+        log(f"  🗑️  {nombre} (antigua) eliminada")
+        borradas.append(nombre)
+    if not borradas:
+        log("  ✔️  No hay colecciones antiguas")
+    return borradas
 
 
 # --- índices normales -----------------------------------------------------
@@ -158,11 +176,15 @@ def crear_indices_vectoriales(db: Database, esperar: bool = True, timeout: int =
 class Resumen:
     colecciones: dict[str, dict] = field(default_factory=dict)
     vectoriales: dict[str, str] = field(default_factory=dict)
+    antiguas: list[str] = field(default_factory=list)
 
     def imprimir(self) -> None:
         log("\n" + "=" * 64)
         log("RESUMEN DE LA BASE DE DATOS")
         log("=" * 64)
+        if self.antiguas:
+            log(f"\n⚠️  Colecciones antiguas todavía presentes: {', '.join(self.antiguas)}")
+            log("   Para borrarlas: python scripts/init_db.py --limpiar-antiguas")
         for nombre, info in self.colecciones.items():
             log(f"\n📦 {nombre}  (validación: {info['validacion']}, docs: {info['docs']})")
             for idx in info["indices"]:
@@ -183,6 +205,7 @@ def resumen(db: Database) -> Resumen:
             "docs": db[nombre].estimated_document_count(),
             "indices": [i["name"] for i in db[nombre].list_indexes()],
         }
+    r.antiguas = antiguas_presentes(db)
     for coleccion, (nombre, _) in INDICES_VECTORIALES.items():
         try:
             idx = _buscar_indice_vectorial(db[coleccion], nombre)
@@ -193,7 +216,10 @@ def resumen(db: Database) -> Resumen:
 
 
 def inicializar(db: Database, reset: bool = False, vectoriales: bool = True,
-                esperar_vectoriales: bool = True) -> Resumen:
+                esperar_vectoriales: bool = True, borrar_antiguas: bool = False) -> Resumen:
+    if borrar_antiguas:
+        log("\n🧹 Colecciones antiguas (Entrega 1)")
+        borrar_colecciones_antiguas(db)
     log("\n📦 Colecciones y validadores")
     crear_colecciones(db, reset=reset)
     log("\n📇 Índices")

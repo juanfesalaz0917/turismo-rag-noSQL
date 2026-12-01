@@ -291,3 +291,11 @@ VALIDATION_LEVEL = "strict"
 VALIDATION_ACTION = "error"
 
 COLECCIONES = list(SCHEMAS)
+
+# Colecciones de la Entrega 1 (nombres antiguos). Atlas distingue mayúsculas,
+# así que no chocan con las nuevas, pero se pueden borrar con
+# `scripts/init_db.py --limpiar-antiguas`.
+COLECCIONES_ANTIGUAS = [
+    "Chunks_Embeddings", "Ciudades", "Consultas", "Etiquetas", "Evaluaciones",
+    "Eventos", "Hoteles", "Imagenes", "Lugares", "Noticias", "Restaurantes", "Usuarios",
+]

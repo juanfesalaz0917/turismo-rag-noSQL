@@ -37,10 +37,11 @@ def _secreto_colab(nombre: str) -> str | None:
 
 
 def obtener(nombre: str, por_defecto: str | None = None) -> str | None:
-    valor = os.environ.get(nombre)
+    """Devuelve el valor sin espacios sobrantes; vacío equivale a no definido."""
+    valor = (os.environ.get(nombre) or "").strip()
     if valor:
         return valor
-    valor = _secreto_colab(nombre)
+    valor = (_secreto_colab(nombre) or "").strip()
     return valor if valor else por_defecto
 
 
@@ -73,6 +74,14 @@ def uri_mongo() -> str:
         raise RuntimeError(
             "Modo 'atlas' sin credenciales: define MONGO_URI o "
             "MONGO_USER, MONGO_PASSWORD y MONGO_CLUSTER (en .env o Colab Secrets)."
+        )
+    if any(s in cluster for s in ("/", "@", "<", ">", "://")):
+        # Error típico: pegar la URI completa en MONGO_CLUSTER. El mensaje no
+        # muestra el valor, para no exponer nada sensible en pantalla.
+        raise RuntimeError(
+            "MONGO_CLUSTER debe contener solo el host, por ejemplo "
+            "turismorag.xxxxx.mongodb.net: sin 'mongodb+srv://', sin usuario, "
+            "sin contraseña, sin '/' final y sin '<' ni '>'."
         )
     return (
         f"mongodb+srv://{quote_plus(usuario)}:{quote_plus(clave)}@{cluster}/"

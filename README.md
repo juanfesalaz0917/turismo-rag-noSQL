@@ -78,16 +78,28 @@ Para apagar: `docker compose down`. Los datos se conservan en volúmenes de Dock
 
 ## Usar el cluster de Atlas (M0) en la nube
 
-En `.env`:
+En `.env` (sin espacios alrededor del `=`):
 
 ```
 MONGO_MODO=atlas
-MONGO_URI=mongodb+srv://<usuario>:<clave>@<cluster>.mongodb.net/
+MONGO_USER=<usuario de Database Access>
+MONGO_PASSWORD=<su clave>
+MONGO_CLUSTER=turismorag.xxxxx.mongodb.net     # solo el host, de Connect → Drivers
+MONGO_URI=                                     # vacío
 ```
 
-y ejecutar los mismos comandos. Sin Docker: `pip install -r requirements.txt` y `python scripts/init_db.py`.
+Después:
 
-En **Google Colab**, crear el secreto `MONGO_URI` y abrir el notebook. La primera celda clona este repositorio (debe ser público, o hay que clonarlo con un token).
+```bash
+docker compose run --rm jupyter python scripts/probar_conexion.py
+docker compose run --rm jupyter python scripts/init_db.py --limpiar-antiguas
+docker compose run --rm jupyter python scripts/verificar_validaciones.py
+```
+
+- `probar_conexion.py` solo verifica el acceso y no modifica nada.
+- `--limpiar-antiguas` borra las 12 colecciones de la Entrega 1 (`Noticias`, `Hoteles`, `Usuarios`…). Pide confirmación.
+
+En **Google Colab**, crear los secretos `MONGO_MODO`, `MONGO_USER`, `MONGO_PASSWORD` y `MONGO_CLUSTER` (o `MONGO_URI`) y abrir el notebook.
 
 ## Pruebas
 
