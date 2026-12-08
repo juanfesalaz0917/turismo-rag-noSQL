@@ -210,3 +210,16 @@ idempotentes (reemplazan por `_id`). La primera ejecución descarga el modelo (~
 
 Todas admiten filtrar por `id_ciudad`, que se aplica dentro del índice `idx_vector_imagenes`.
 Después de actualizar `requirements.txt` hay que reconstruir la imagen: `docker compose build`.
+
+## Verificar la API
+
+Con la API levantada (`docker compose up -d api`):
+
+```bash
+docker compose run --rm jupyter python scripts/probar_api.py    # contra http://api:8000
+python scripts/probar_api.py --api http://localhost:8000        # desde tu máquina
+```
+
+Comprueba `/health`, `/ready`, `/search` (estrategias, modos y filtros), `/rag`, las búsquedas de
+imágenes (texto, imagen del dataset y subida), `/search/multimodal` y los errores esperados
+(404, 413, 415, 422). `CORS_ORIGENES` (separados por coma) restringe los orígenes permitidos.

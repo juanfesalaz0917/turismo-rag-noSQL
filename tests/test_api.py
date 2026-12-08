@@ -137,3 +137,54 @@ def test_rag_sin_api_key_responde_503():
 def test_rag_falla_del_llm_responde_502():
     con_servicios(RecuperadorFalso([RESULTADO]), LLMFalso(error=LLMError("groq caído")))
     assert cliente.post("/rag", json={"pregunta": "x"}).status_code == 502
+
+
+# --- readiness y subida de imágenes ----------------------------------------
+class _ColeccionFalsa:
+    def estimated_document_count(self):
+        return 7
+
+
+class _BaseFalsa:
+    chunks = _ColeccionFalsa()
+
+    def __init__(self, error=None):
+        self.error = error
+
+    def command(self, _):
+        if self.error:
+            raise self.error
+        return {"ok": 1}
+
+
+def test_ready_con_mongodb_sano():
+    rec = RecuperadorFalso()
+    rec.db = _BaseFalsa()
+    app.dependency_overrides[obtener_servicios] = lambda: Servicios(rec, LLMFalso())
+    r = cliente.get("/ready")
+    assert r.status_code == 200 and r.json()["chunks"] == 7
+
+
+def test_ready_devuelve_503_si_mongodb_no_responde():
+    from pymongo.errors import ServerSelectionTimeoutError
+
+    rec = RecuperadorFalso()
+    rec.db = _BaseFalsa(ServerSelectionTimeoutError("caído"))
+    app.dependency_overrides[obtener_servicios] = lambda: Servicios(rec, LLMFalso())
+    assert cliente.get("/ready").status_code == 503
+
+
+@pytest.mark.skipif("/search/imagenes/subir" not in app.openapi()["paths"], reason="sin python-multipart")
+def test_subida_rechaza_tipo_y_tamano():
+    class Buscador:
+        def por_archivo(self, *a):
+            return []
+
+    app.dependency_overrides[obtener_servicios] = lambda: Servicios(RecuperadorFalso(), LLMFalso(), Buscador())
+    r = cliente.post("/search/imagenes/subir", files={"archivo": ("a.txt", b"hola", "text/plain")})
+    assert r.status_code == 415
+    grande = b"0" * (5 * 1024 * 1024 + 1)
+    r = cliente.post("/search/imagenes/subir", files={"archivo": ("a.jpg", grande, "image/jpeg")})
+    assert r.status_code == 413
+    r = cliente.post("/search/imagenes/subir", files={"archivo": ("a.jpg", b"x", "image/jpeg")})
+    assert r.status_code == 200

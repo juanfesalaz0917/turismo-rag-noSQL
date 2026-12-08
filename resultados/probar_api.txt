@@ -1,0 +1,80 @@
+Sistema
+  ✅ GET /health responde ok
+  ✅ GET /ready: MongoDB responde y hay chunks
+  ✅ OpenAPI documenta todos los endpoints
+  ✅ OpenAPI incluye la subida de imágenes
+  ✅ GET /docs (Swagger) responde
+  ✅ ruta inexistente → 404
+  ✅ método incorrecto → 405
+
+/search
+  ✅ fixed-size / vectorial: devuelve ≤5 resultados
+  ✅ fixed-size / vectorial: ordenados por puntaje descendente
+  ✅ fixed-size / vectorial: sin embeddings en la respuesta
+  ✅ fixed-size / vectorial: solo chunks de la estrategia pedida
+  ✅ fixed-size / hibrida: devuelve ≤5 resultados
+  ✅ fixed-size / hibrida: ordenados por puntaje descendente
+  ✅ fixed-size / hibrida: sin embeddings en la respuesta
+  ✅ fixed-size / hibrida: solo chunks de la estrategia pedida
+  ✅ sentence-aware / vectorial: devuelve ≤5 resultados
+  ✅ sentence-aware / vectorial: ordenados por puntaje descendente
+  ✅ sentence-aware / vectorial: sin embeddings en la respuesta
+  ✅ sentence-aware / vectorial: solo chunks de la estrategia pedida
+  ✅ sentence-aware / hibrida: devuelve ≤5 resultados
+  ✅ sentence-aware / hibrida: ordenados por puntaje descendente
+  ✅ sentence-aware / hibrida: sin embeddings en la respuesta
+  ✅ sentence-aware / hibrida: solo chunks de la estrategia pedida
+  ✅ filtro idioma=en solo devuelve inglés
+  ✅ filtro tipo_documento=guia funciona
+  ✅ filtro por rango de fechas funciona
+  ✅ ciudad sin documentos → 200 y lista vacía
+  ✅ consulta con tildes y unicode no rompe
+
+Validación de entrada (todas deben dar 422)
+  ✅ /search rechaza: consulta vacía
+  ✅ /search rechaza: sin consulta
+  ✅ /search rechaza: estrategia inventada
+  ✅ /search rechaza: modo inventado
+  ✅ /search rechaza: k = 0
+  ✅ /search rechaza: k = 21
+  ✅ /search rechaza: id_ciudad inválido
+  ✅ /search rechaza: idioma inválido
+  ✅ /search rechaza: fechas invertidas
+  ✅ /search rechaza: consulta de 1001 caracteres
+  ✅ /search rechaza JSON malformado
+
+/rag
+  ✅ responde con texto y fuentes
+  ✅ la respuesta menciona 1533
+  ✅ informa el modelo del LLM
+     (1.7 s) 'Cartagena de Indias fue fundada en 1533 por Pedro de Heredia. [1]'
+  ✅ sin contexto no llama al LLM y lo dice
+  ✅ /rag rechaza pregunta vacía (422)
+
+Imágenes
+  ✅ texto→imagen devuelve fotos
+  ✅ texto→imagen ordenado por similitud
+  ✅ texto→imagen sin embeddings
+  ✅ la url de cada foto se puede descargar (image/jpeg)
+  ✅ filtro por ciudad solo devuelve esa ciudad
+  ✅ imagen→imagen devuelve parecidas
+  ✅ imagen→imagen no devuelve la propia foto
+  ✅ imagen_id inexistente → 404
+  ✅ consulta e imagen_id a la vez → 422
+  ✅ ni consulta ni imagen_id → 422
+  ✅ foto inexistente → 404
+  ✅ subir una foto devuelve parecidas
+  ✅ la foto subida se encuentra a sí misma primero
+  ✅ imagen de más de 5 MB → 413
+  ✅ archivo que no es imagen → 422
+  ✅ tipo de archivo no permitido → 415
+
+/search/multimodal
+  ✅ devuelve textos e imágenes
+  ✅ multimodal rechaza consulta vacía (422)
+
+Rendimiento (consulta ya calentada)
+  ✅ /search tarda < 2 s (mediana 328 ms)
+
+63/63 comprobaciones correctas
+FIN

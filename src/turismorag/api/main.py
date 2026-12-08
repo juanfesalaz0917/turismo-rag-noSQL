@@ -7,10 +7,12 @@ Documentación interactiva: http://localhost:8000/docs
 from __future__ import annotations
 
 import importlib.util
+import os
 import time
 from pathlib import Path
 
 from fastapi import Depends, FastAPI, HTTPException, Query, status
+from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 from pymongo.errors import PyMongoError
 
@@ -43,6 +45,13 @@ DESCRIPCION = (
 
 app = FastAPI(title="TurismoRAG API", version=__version__, description=DESCRIPCION)
 
+# CORS: por defecto abierto (desarrollo); en producción fija CORS_ORIGENES="https://a.com,https://b.com".
+_origenes = [o.strip() for o in os.environ.get("CORS_ORIGENES", "*").split(",") if o.strip()]
+app.add_middleware(CORSMiddleware, allow_origins=_origenes, allow_methods=["*"], allow_headers=["*"])
+
+MAX_BYTES_IMAGEN = 5 * 1024 * 1024
+TIPOS_IMAGEN = {"image/jpeg", "image/png", "image/webp"}
+
 # Las fotos del dataset se sirven en /imagenes/<archivo> (si la carpeta existe).
 DIR_IMAGENES = Path(__file__).resolve().parents[3] / "data" / "imagenes"
 if DIR_IMAGENES.is_dir():
@@ -70,6 +79,17 @@ def _recuperar(servicios: Servicios, consulta, modo, estrategia, k, filtros) -> 
 def health() -> HealthResponse:
     """Comprueba que la API está arriba."""
     return HealthResponse(estado="ok", version=__version__)
+
+
+@app.get("/ready", tags=["sistema"], summary="Comprueba que MongoDB responde")
+def ready(servicios: Servicios = Depends(obtener_servicios)) -> dict:
+    """Readiness: hace ping a MongoDB y cuenta los chunks (503 si no responde)."""
+    try:
+        servicios.recuperador.db.command("ping")
+        chunks = servicios.recuperador.db.chunks.estimated_document_count()
+    except PyMongoError as e:
+        raise HTTPException(status.HTTP_503_SERVICE_UNAVAILABLE, f"MongoDB no responde: {e}") from e
+    return {"estado": "ok", "chunks": chunks, "imagenes_configuradas": servicios.imagenes is not None}
 
 
 @app.post(
@@ -187,7 +207,11 @@ if importlib.util.find_spec("python_multipart") or importlib.util.find_spec("mul
     ) -> SearchImagenesResponse:
         t0 = time.perf_counter()
         buscador = _buscador(servicios)
-        contenido = await archivo.read()
+        if archivo.content_type not in TIPOS_IMAGEN:
+            raise HTTPException(status.HTTP_415_UNSUPPORTED_MEDIA_TYPE, "Sube una imagen JPEG, PNG o WebP")
+        contenido = await archivo.read(MAX_BYTES_IMAGEN + 1)
+        if len(contenido) > MAX_BYTES_IMAGEN:
+            raise HTTPException(status.HTTP_413_REQUEST_ENTITY_TOO_LARGE, "La imagen supera 5 MB")
         resultados = _ejecutar_imagenes(lambda: buscador.por_archivo(contenido, k, id_ciudad))
         return SearchImagenesResponse(
             tipo_consulta="imagen", total=len(resultados), resultados=resultados,

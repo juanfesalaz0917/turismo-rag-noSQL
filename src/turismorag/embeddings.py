@@ -10,6 +10,8 @@ El modelo se carga la primera vez que se usa (la descarga tarda y pesa ~90 MB).
 """
 from __future__ import annotations
 
+import threading
+
 from functools import lru_cache
 
 from . import config
@@ -23,6 +25,7 @@ class Embebedor:
     def __init__(self, nombre: str | None = None):
         self.nombre = nombre or config.obtener("EMBEDDING_MODEL", MODELO_POR_DEFECTO)
         self._modelo = None
+        self._candado = threading.Lock()
 
     @property
     def nombre_corto(self) -> str:
@@ -32,18 +35,20 @@ class Embebedor:
     @property
     def modelo(self):
         if self._modelo is None:
-            from sentence_transformers import SentenceTransformer
+            with self._candado:
+                if self._modelo is None:
+                    from sentence_transformers import SentenceTransformer
 
-            modelo = SentenceTransformer(self.nombre)
-            dim = modelo.get_sentence_embedding_dimension()
-            if dim != DIM_TEXTO:
-                raise ValueError(
-                    f"El modelo {self.nombre} produce {dim} dimensiones; "
-                    f"el esquema y el índice vectorial exigen {DIM_TEXTO}."
-                )
-            # Un chunk de 256 tokens más [CLS] y [SEP] no debe truncarse.
-            modelo.max_seq_length = max(modelo.max_seq_length, MAX_TOKENS_CHUNK + 2)
-            self._modelo = modelo
+                    modelo = SentenceTransformer(self.nombre)
+                    dim = modelo.get_sentence_embedding_dimension()
+                    if dim != DIM_TEXTO:
+                        raise ValueError(
+                            f"El modelo {self.nombre} produce {dim} dimensiones; "
+                            f"el esquema y el índice vectorial exigen {DIM_TEXTO}."
+                        )
+                    # Un chunk de 256 tokens más [CLS] y [SEP] no debe truncarse.
+                    modelo.max_seq_length = max(modelo.max_seq_length, MAX_TOKENS_CHUNK + 2)
+                    self._modelo = modelo
         return self._modelo
 
     def tokenizador(self) -> TokenizadorHF:

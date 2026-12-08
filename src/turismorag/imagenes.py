@@ -11,6 +11,8 @@ devuelve los registros completos, listos para la colección `imagenes`.
 """
 from __future__ import annotations
 
+import threading
+
 from functools import lru_cache
 from pathlib import Path
 
@@ -26,6 +28,7 @@ class EmbebedorCLIP:
     def __init__(self, nombre: str | None = None):
         self.nombre = nombre or config.obtener("CLIP_MODEL", MODELO_CLIP_POR_DEFECTO)
         self._modelo = None
+        self._candado = threading.Lock()
 
     @property
     def nombre_corto(self) -> str:
@@ -35,16 +38,18 @@ class EmbebedorCLIP:
     @property
     def modelo(self):
         if self._modelo is None:
-            from sentence_transformers import SentenceTransformer
+            with self._candado:
+                if self._modelo is None:
+                    from sentence_transformers import SentenceTransformer
 
-            modelo = SentenceTransformer(self.nombre)
-            dim = modelo.get_sentence_embedding_dimension()
-            if dim != DIM_IMAGEN:
-                raise ValueError(
-                    f"El modelo {self.nombre} produce {dim} dimensiones; "
-                    f"el esquema y el índice vectorial exigen {DIM_IMAGEN}."
-                )
-            self._modelo = modelo
+                    modelo = SentenceTransformer(self.nombre)
+                    dim = modelo.get_sentence_embedding_dimension()
+                    if dim != DIM_IMAGEN:
+                        raise ValueError(
+                            f"El modelo {self.nombre} produce {dim} dimensiones; "
+                            f"el esquema y el índice vectorial exigen {DIM_IMAGEN}."
+                        )
+                    self._modelo = modelo
         return self._modelo
 
     def codificar_imagenes(self, rutas, lote: int = 16):
