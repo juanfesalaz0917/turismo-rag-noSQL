@@ -1,6 +1,6 @@
 {
   "descripcion": "Consultas del experimento de chunking. Todas son textuales y se responden con el contenido de la colección documentos, así que el resultado sí depende de cómo se cortaron los textos. Cada una se ejecuta con las tres estrategias (filtro estrategia_chunking en $vectorSearch).",
-  "nota": "Antes de ejecutar el experimento en la Entrega 2 hay que confirmar que la respuesta esperada aparece en un documento cargado y llenar doc_id_esperado. Si no aparece, se agrega el documento o se cambia la consulta.",
+  "nota": "doc_id_esperado es el documento principal que contiene la respuesta; en las consultas de síntesis, docs_relevantes lista todos los documentos que aportan. evidencia son frases que deben aparecer en el documento (las comprueba tests/test_consultas.py). Q09 se cambió de Cartagena a la gastronomía colombiana porque ningún documento cargado de Cartagena menciona sus platos típicos.",
   "top_k": 5,
   "consultas": [
     {
@@ -8,110 +8,187 @@
       "pregunta": "¿En qué año y por quién fue fundada Cartagena de Indias?",
       "idioma": "es",
       "tipo_pregunta": "dato_puntual",
-      "filtros": {"idioma": "es"},
+      "filtros": {
+        "idioma": "es"
+      },
       "respuesta_esperada": "Fue fundada en 1533 por Pedro de Heredia.",
       "fuente_prevista": "Wikipedia (es): Cartagena de Indias",
-      "doc_id_esperado": null,
-      "por_que_sirve": "La respuesta es una sola oración dentro de un artículo largo: mide si la estrategia deja esa oración entera en un chunk."
+      "doc_id_esperado": "e1b1e91c1794e637494e8d36",
+      "por_que_sirve": "La respuesta es una sola oración dentro de un artículo largo: mide si la estrategia deja esa oración entera en un chunk.",
+      "titulo_doc_esperado": "Cartagena de Indias",
+      "evidencia": [
+        "1533",
+        "Pedro de Heredia"
+      ]
     },
     {
       "id": "Q02",
       "pregunta": "¿Por qué se construyeron las murallas de Cartagena?",
       "idioma": "es",
       "tipo_pregunta": "explicacion",
-      "filtros": {"idioma": "es"},
+      "filtros": {
+        "idioma": "es"
+      },
       "respuesta_esperada": "Para defender la ciudad y su puerto de los ataques de piratas, corsarios y potencias enemigas, porque Cartagena era un puerto clave del comercio colonial español.",
       "fuente_prevista": "Wikipedia (es): Cartagena de Indias / Murallas de Cartagena",
-      "doc_id_esperado": null,
-      "por_que_sirve": "La causa y el contexto suelen estar en oraciones seguidas: un corte en mitad de la explicación deja la respuesta incompleta."
+      "doc_id_esperado": "e1b1e91c1794e637494e8d36",
+      "por_que_sirve": "La causa y el contexto suelen estar en oraciones seguidas: un corte en mitad de la explicación deja la respuesta incompleta.",
+      "titulo_doc_esperado": "Cartagena de Indias",
+      "evidencia": [
+        "piratas y corsarios",
+        "amurallada"
+      ]
     },
     {
       "id": "Q03",
       "pregunta": "¿En qué consiste el Desfile de Silleteros de la Feria de las Flores?",
       "idioma": "es",
       "tipo_pregunta": "explicacion",
-      "filtros": {"idioma": "es"},
+      "filtros": {
+        "idioma": "es"
+      },
       "respuesta_esperada": "Es el acto central de la Feria de las Flores de Medellín: campesinos del corregimiento de Santa Elena recorren la ciudad cargando a la espalda silletas decoradas con flores.",
       "fuente_prevista": "Wikipedia (es): Feria de las Flores / noticia sobre la feria",
-      "doc_id_esperado": null,
-      "por_que_sirve": "Mezcla descripción y tradición en un párrafo narrativo; prueba la coherencia del chunk."
+      "doc_id_esperado": "de414cb382e3ba04ff8126ea",
+      "por_que_sirve": "Mezcla descripción y tradición en un párrafo narrativo; prueba la coherencia del chunk.",
+      "titulo_doc_esperado": "Feria de las Flores",
+      "evidencia": [
+        "silleter",
+        "Santa Elena"
+      ]
     },
     {
       "id": "Q04",
       "pregunta": "¿Qué departamentos forman el Paisaje Cultural Cafetero y desde cuándo es Patrimonio de la Humanidad?",
       "idioma": "es",
       "tipo_pregunta": "dato_puntual",
-      "filtros": {"idioma": "es"},
+      "filtros": {
+        "idioma": "es"
+      },
       "respuesta_esperada": "Caldas, Quindío, Risaralda y Valle del Cauca; la UNESCO lo inscribió en 2011.",
       "fuente_prevista": "Wikipedia (es): Paisaje Cultural Cafetero",
-      "doc_id_esperado": null,
-      "por_que_sirve": "Dos datos que pueden quedar en oraciones distintas: mide si el chunk recuperado trae ambos."
+      "doc_id_esperado": "eeb1e97df0f2edb08131118c",
+      "por_que_sirve": "Dos datos que pueden quedar en oraciones distintas: mide si el chunk recuperado trae ambos.",
+      "titulo_doc_esperado": "Paisaje Cultural Cafetero",
+      "evidencia": [
+        "Risaralda",
+        "Valle del Cauca",
+        "2011"
+      ]
     },
     {
       "id": "Q05",
       "pregunta": "¿Dónde queda el Valle de Cocora y qué árbol lo caracteriza?",
       "idioma": "es",
       "tipo_pregunta": "dato_puntual",
-      "filtros": {"idioma": "es"},
+      "filtros": {
+        "idioma": "es"
+      },
       "respuesta_esperada": "En Salento, Quindío; lo caracteriza la palma de cera del Quindío, árbol nacional de Colombia.",
       "fuente_prevista": "Wikipedia (es): Valle de Cocora",
-      "doc_id_esperado": null,
-      "por_que_sirve": "Documento corto: sirve para ver si las estrategias se comportan igual cuando el texto cabe en uno o dos chunks."
+      "doc_id_esperado": "9402c5d970fccea5049a9ce4",
+      "por_que_sirve": "Documento corto: sirve para ver si las estrategias se comportan igual cuando el texto cabe en uno o dos chunks.",
+      "titulo_doc_esperado": "Valle de Cocora",
+      "evidencia": [
+        "Salento",
+        "palma de cera"
+      ]
     },
     {
       "id": "Q06",
       "pregunta": "¿Qué es el Metrocable de Medellín y qué cambió para los barrios de ladera?",
       "idioma": "es",
       "tipo_pregunta": "explicacion",
-      "filtros": {"idioma": "es"},
+      "filtros": {
+        "idioma": "es"
+      },
       "respuesta_esperada": "Es un sistema de teleféricos integrado al metro (la primera línea se inauguró en 2004) que conecta barrios de ladera con el valle y redujo sus tiempos de viaje.",
       "fuente_prevista": "Wikipedia (es): Metrocable (Medellín) / noticias de movilidad",
-      "doc_id_esperado": null,
-      "por_que_sirve": "Combina noticia y artículo: prueba la recuperación entre tipos de documento distintos."
+      "doc_id_esperado": "c05494e7659e24bef55f5f8e",
+      "por_que_sirve": "Combina noticia y artículo: prueba la recuperación entre tipos de documento distintos.",
+      "titulo_doc_esperado": "Metrocable de Medellín",
+      "evidencia": [
+        "2004",
+        "barrios"
+      ]
     },
     {
       "id": "Q07",
       "pregunta": "¿Qué reconocimiento de la UNESCO tiene el Carnaval de Barranquilla?",
       "idioma": "es",
       "tipo_pregunta": "dato_puntual",
-      "filtros": {"idioma": "es"},
+      "filtros": {
+        "idioma": "es"
+      },
       "respuesta_esperada": "En 2003 fue proclamado Obra Maestra del Patrimonio Oral e Inmaterial de la Humanidad.",
       "fuente_prevista": "Wikipedia (es): Carnaval de Barranquilla",
-      "doc_id_esperado": null,
-      "por_que_sirve": "Dato puntual con nombre largo: si el chunk lo corta, la respuesta queda mal."
+      "doc_id_esperado": "bdf113d1b8c8fc7fd476b276",
+      "por_que_sirve": "Dato puntual con nombre largo: si el chunk lo corta, la respuesta queda mal.",
+      "titulo_doc_esperado": "Carnaval de Barranquilla",
+      "evidencia": [
+        "UNESCO",
+        "2003"
+      ]
     },
     {
       "id": "Q08",
       "pregunta": "What does the Gold Museum in Bogotá exhibit?",
       "idioma": "en",
       "tipo_pregunta": "dato_puntual",
-      "filtros": {"idioma": "en"},
+      "filtros": {
+        "idioma": "en"
+      },
       "respuesta_esperada": "One of the largest collections of pre-Hispanic gold metalwork in the world; it is run by Colombia's central bank (Banco de la República).",
       "fuente_prevista": "Wikipedia (en): Gold Museum, Bogotá",
-      "doc_id_esperado": null,
-      "por_que_sirve": "Prueba el filtro por idioma dentro del índice vectorial y el comportamiento del modelo en inglés."
+      "doc_id_esperado": "9dac9229d0fd93bc5fe43a8a",
+      "por_que_sirve": "Prueba el filtro por idioma dentro del índice vectorial y el comportamiento del modelo en inglés.",
+      "titulo_doc_esperado": "Gold Museum, Bogotá",
+      "evidencia": [
+        "largest collection of gold",
+        "Bank of the Republic"
+      ]
     },
     {
       "id": "Q09",
-      "pregunta": "¿Qué platos típicos se recomiendan probar en Cartagena?",
+      "pregunta": "¿Qué platos típicos se recomiendan probar en la gastronomía colombiana?",
       "idioma": "es",
       "tipo_pregunta": "sintesis",
-      "filtros": {"idioma": "es"},
-      "respuesta_esperada": "Arroz con coco, pescado frito (por ejemplo mojarra), patacones y los dulces típicos del Portal de los Dulces, como las cocadas.",
-      "fuente_prevista": "Guía turística de Cartagena / artículo de gastronomía caribeña",
-      "doc_id_esperado": null,
-      "por_que_sirve": "La respuesta está repartida en varias oraciones o párrafos: favorece chunks temáticamente completos."
+      "filtros": {
+        "idioma": "es"
+      },
+      "respuesta_esperada": "La arepa y el tamal, el sancocho en sus variantes, el ajiaco santafereño, la bandeja paisa y la lechona tolimense, entre otros.",
+      "fuente_prevista": "Wikipedia (es): Gastronomía de Colombia",
+      "doc_id_esperado": "b8c287c318d83e10c369bb2d",
+      "por_que_sirve": "La respuesta está repartida en varias oraciones o párrafos: favorece chunks temáticamente completos.",
+      "titulo_doc_esperado": "Gastronomía de Colombia",
+      "evidencia": [
+        "bandeja paisa",
+        "ajiaco",
+        "sancocho"
+      ]
     },
     {
       "id": "Q10",
       "pregunta": "Según los documentos, ¿qué puede hacer un turista en el Eje Cafetero?",
       "idioma": "es",
       "tipo_pregunta": "sintesis",
-      "filtros": {"idioma": "es"},
+      "filtros": {
+        "idioma": "es"
+      },
       "respuesta_esperada": "Visitar fincas cafeteras y conocer el proceso del café, recorrer el Valle de Cocora y Salento, ir al Parque del Café y a termales como los de Santa Rosa de Cabal, dentro del Paisaje Cultural Cafetero.",
       "fuente_prevista": "Varios documentos: Paisaje Cultural Cafetero, Valle de Cocora, guías del Quindío y Risaralda",
-      "doc_id_esperado": null,
-      "por_que_sirve": "Consulta RAG compleja: necesita varios chunks de varios documentos; es donde más se debería notar la diferencia entre estrategias."
+      "doc_id_esperado": "eeb1e97df0f2edb08131118c",
+      "por_que_sirve": "Consulta RAG compleja: necesita varios chunks de varios documentos; es donde más se debería notar la diferencia entre estrategias.",
+      "titulo_doc_esperado": "Paisaje Cultural Cafetero",
+      "docs_relevantes": [
+        "eeb1e97df0f2edb08131118c",
+        "f8faa8f31c2d1168686ece5d",
+        "9402c5d970fccea5049a9ce4",
+        "170343cd588f0be266ec685d"
+      ],
+      "evidencia": [
+        "Paisaje Cultural Cafetero"
+      ]
     }
   ]
 }
