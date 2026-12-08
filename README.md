@@ -199,3 +199,15 @@ docker compose run --rm jupyter python scripts/ingestar_chunks.py    # chunks co
 CLIP (`clip-ViT-B-32`, vía sentence-transformers) codifica fotos y textos en el mismo espacio,
 lo que permite buscar imagen→imagen y texto→imagen con `idx_vector_imagenes`. Las cargas son
 idempotentes (reemplazan por `_id`). La primera ejecución descarga el modelo (~600 MB).
+
+### Búsqueda de imágenes y multimodal
+
+| Endpoint | Qué hace |
+|---|---|
+| `POST /search/imagenes` | `{"consulta": "catedral de sal"}` (texto→imagen) o `{"imagen_id": "<ObjectId>"}` (imagen→imagen, sin devolver la propia foto) |
+| `POST /search/imagenes/subir` | Sube un archivo y devuelve las fotos más parecidas (necesita `python-multipart`) |
+| `POST /search/multimodal` | Una consulta de texto devuelve fragmentos de texto (MiniLM) y fotos (CLIP) |
+| `GET /imagenes/<archivo>` | Descarga la foto (el campo `url` de cada resultado) |
+
+Todas admiten filtrar por `id_ciudad`, que se aplica dentro del índice `idx_vector_imagenes`.
+Después de actualizar `requirements.txt` hay que reconstruir la imagen: `docker compose build`.

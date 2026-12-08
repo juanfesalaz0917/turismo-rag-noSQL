@@ -88,6 +88,59 @@ class RagResponse(BaseModel):
     latencia_ms: float
 
 
+class ImagenResultado(BaseModel):
+    imagen_id: str
+    ruta_archivo: str
+    url: str = Field(..., description="Ruta para descargar la foto desde esta API.")
+    descripcion: str
+    licencia: str
+    autor: str | None = None
+    etiquetas: list[str] = []
+    id_ciudad: str
+    ciudad: str | None = None
+    puntaje: float
+
+
+class SearchImagenesRequest(BaseModel):
+    """Busca imágenes por texto (`consulta`) o por parecido con otra ya guardada (`imagen_id`)."""
+
+    consulta: str | None = Field(None, min_length=1, max_length=300)
+    imagen_id: str | None = Field(None, pattern=PATRON_OBJECT_ID)
+    k: int = Field(5, ge=1, le=20)
+    id_ciudad: str | None = Field(None, pattern=PATRON_OBJECT_ID)
+
+    @model_validator(mode="after")
+    def _una_sola_forma(self) -> "SearchImagenesRequest":
+        if (self.consulta is None) == (self.imagen_id is None):
+            raise ValueError("Indica exactamente uno: consulta (texto) o imagen_id")
+        return self
+
+
+class SearchImagenesResponse(BaseModel):
+    tipo_consulta: Literal["texto", "imagen"]
+    total: int
+    resultados: list[ImagenResultado]
+    latencia_ms: float
+
+
+class MultimodalRequest(BaseModel):
+    """Una consulta de texto que devuelve a la vez fragmentos de texto y fotos."""
+
+    consulta: str = Field(..., min_length=1, max_length=300)
+    modo: Modo = "hibrida"
+    estrategia_chunking: Estrategia = "sentence-aware"
+    k_textos: int = Field(5, ge=1, le=20)
+    k_imagenes: int = Field(3, ge=1, le=20)
+    filtros: Filtros | None = None
+
+
+class MultimodalResponse(BaseModel):
+    consulta: str
+    textos: list[ChunkResultado]
+    imagenes: list[ImagenResultado]
+    latencia_ms: float
+
+
 class HealthResponse(BaseModel):
     estado: Literal["ok"]
     version: str

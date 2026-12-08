@@ -11,6 +11,7 @@ devuelve los registros completos, listos para la colección `imagenes`.
 """
 from __future__ import annotations
 
+from functools import lru_cache
 from pathlib import Path
 
 from . import config
@@ -109,3 +110,9 @@ def preparar_imagenes(meta: list[dict], raiz: str | Path, embebedor) -> tuple[li
         completo["modelo"] = embebedor.nombre_corto
         resultado.append(completo)
     return resultado, faltantes
+
+
+@lru_cache(maxsize=1)
+def clip_global() -> EmbebedorCLIP:
+    """Instancia compartida (la usa la API para no cargar CLIP en cada petición)."""
+    return EmbebedorCLIP()

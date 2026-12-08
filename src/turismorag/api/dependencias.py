@@ -12,7 +12,9 @@ from fastapi import HTTPException, status
 from pymongo import MongoClient
 
 from .. import config
+from ..busqueda_imagenes import BuscadorImagenes
 from ..embeddings import embebedor_global
+from ..imagenes import clip_global
 from ..llm import ClienteGroq
 from ..rag import GeneradorTexto
 from ..retrieval import Recuperador
@@ -22,13 +24,14 @@ from ..retrieval import Recuperador
 class Servicios:
     recuperador: Recuperador
     llm: GeneradorTexto
+    imagenes: BuscadorImagenes | None = None
 
 
 @lru_cache(maxsize=1)
 def _crear_servicios() -> Servicios:
     cliente = MongoClient(config.uri_mongo(), serverSelectionTimeoutMS=5000)
     db = cliente[config.nombre_bd()]
-    return Servicios(Recuperador(db, embebedor_global()), ClienteGroq())
+    return Servicios(Recuperador(db, embebedor_global()), ClienteGroq(), BuscadorImagenes(db, clip_global()))
 
 
 def obtener_servicios() -> Servicios:

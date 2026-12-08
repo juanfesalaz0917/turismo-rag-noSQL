@@ -5,6 +5,7 @@ python-dotenv>=1.0
 # Entrega 2: API
 fastapi>=0.110
 uvicorn[standard]>=0.29
+python-multipart>=0.0.9      # subir una imagen para buscar fotos parecidas
 
 # Entrega 2: embeddings y chunking
 # torch en su versión para CPU (la de CUDA pesa varios GB y no se usa)

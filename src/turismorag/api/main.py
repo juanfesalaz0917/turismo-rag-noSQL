@@ -6,21 +6,31 @@ Documentación interactiva: http://localhost:8000/docs
 """
 from __future__ import annotations
 
+import importlib.util
 import time
+from pathlib import Path
 
-from fastapi import Depends, FastAPI, HTTPException, status
+from fastapi import Depends, FastAPI, HTTPException, Query, status
+from fastapi.staticfiles import StaticFiles
 from pymongo.errors import PyMongoError
 
 from .. import __version__
+from ..busqueda_imagenes import ImagenInvalida, ImagenNoEncontrada
 from ..llm import LLMError, LLMNoConfigurado
 from ..rag import responder
 from ..retrieval import RecuperacionError
 from .dependencias import Servicios, obtener_servicios
 from .modelos import (
+    PATRON_OBJECT_ID,
     ChunkResultado,
     HealthResponse,
+    ImagenResultado,
+    MultimodalRequest,
+    MultimodalResponse,
     RagRequest,
     RagResponse,
+    SearchImagenesRequest,
+    SearchImagenesResponse,
     SearchRequest,
     SearchResponse,
 )
@@ -32,6 +42,11 @@ DESCRIPCION = (
 )
 
 app = FastAPI(title="TurismoRAG API", version=__version__, description=DESCRIPCION)
+
+# Las fotos del dataset se sirven en /imagenes/<archivo> (si la carpeta existe).
+DIR_IMAGENES = Path(__file__).resolve().parents[3] / "data" / "imagenes"
+if DIR_IMAGENES.is_dir():
+    app.mount("/imagenes", StaticFiles(directory=DIR_IMAGENES), name="imagenes")
 
 
 def _recuperar(servicios: Servicios, consulta, modo, estrategia, k, filtros) -> list[ChunkResultado]:
@@ -105,5 +120,100 @@ def rag(peticion: RagRequest, servicios: Servicios = Depends(obtener_servicios))
         fuentes=fuentes,
         estrategia_chunking=peticion.estrategia_chunking,
         modelo_llm=servicios.llm.modelo,
+        latencia_ms=round((time.perf_counter() - t0) * 1000, 1),
+    )
+
+
+# --- imágenes y búsqueda multimodal ----------------------------------------
+def _buscador(servicios: Servicios):
+    if servicios.imagenes is None:
+        raise HTTPException(status.HTTP_503_SERVICE_UNAVAILABLE, "La búsqueda de imágenes no está configurada")
+    return servicios.imagenes
+
+
+def _ejecutar_imagenes(accion) -> list[ImagenResultado]:
+    """Corre una búsqueda de imágenes y traduce los errores a códigos HTTP."""
+    try:
+        return [ImagenResultado(**r) for r in accion()]
+    except ImagenNoEncontrada as e:
+        raise HTTPException(status.HTTP_404_NOT_FOUND, str(e)) from e
+    except ImagenInvalida as e:
+        raise HTTPException(status.HTTP_422_UNPROCESSABLE_ENTITY, str(e)) from e
+    except RecuperacionError as e:
+        raise HTTPException(status.HTTP_503_SERVICE_UNAVAILABLE, str(e)) from e
+    except PyMongoError as e:
+        raise HTTPException(status.HTTP_503_SERVICE_UNAVAILABLE, f"MongoDB no responde: {e}") from e
+
+
+@app.post(
+    "/search/imagenes",
+    response_model=SearchImagenesResponse,
+    tags=["recuperación"],
+    summary="Busca fotos por texto o por parecido con otra foto del dataset",
+)
+def search_imagenes(
+    peticion: SearchImagenesRequest, servicios: Servicios = Depends(obtener_servicios)
+) -> SearchImagenesResponse:
+    """Con `consulta` busca texto→imagen; con `imagen_id`, imagen→imagen (CLIP, 512 dim)."""
+    t0 = time.perf_counter()
+    buscador = _buscador(servicios)
+    if peticion.consulta is not None:
+        resultados = _ejecutar_imagenes(lambda: buscador.por_texto(peticion.consulta, peticion.k, peticion.id_ciudad))
+        tipo = "texto"
+    else:
+        resultados = _ejecutar_imagenes(lambda: buscador.por_imagen_id(peticion.imagen_id, peticion.k, peticion.id_ciudad))
+        tipo = "imagen"
+    return SearchImagenesResponse(
+        tipo_consulta=tipo, total=len(resultados), resultados=resultados,
+        latencia_ms=round((time.perf_counter() - t0) * 1000, 1),
+    )
+
+
+# La subida de archivos necesita python-multipart; sin él, FastAPI no arrancaría.
+if importlib.util.find_spec("python_multipart") or importlib.util.find_spec("multipart"):
+    from fastapi import File, UploadFile
+
+    @app.post(
+        "/search/imagenes/subir",
+        response_model=SearchImagenesResponse,
+        tags=["recuperación"],
+        summary="Busca fotos parecidas a una imagen que subes",
+    )
+    async def search_imagenes_subir(
+        archivo: UploadFile = File(..., description="Imagen JPEG o PNG."),
+        k: int = Query(5, ge=1, le=20),
+        id_ciudad: str | None = Query(None, pattern=PATRON_OBJECT_ID),
+        servicios: Servicios = Depends(obtener_servicios),
+    ) -> SearchImagenesResponse:
+        t0 = time.perf_counter()
+        buscador = _buscador(servicios)
+        contenido = await archivo.read()
+        resultados = _ejecutar_imagenes(lambda: buscador.por_archivo(contenido, k, id_ciudad))
+        return SearchImagenesResponse(
+            tipo_consulta="imagen", total=len(resultados), resultados=resultados,
+            latencia_ms=round((time.perf_counter() - t0) * 1000, 1),
+        )
+
+
+@app.post(
+    "/search/multimodal",
+    response_model=MultimodalResponse,
+    tags=["recuperación"],
+    summary="Una consulta de texto devuelve fragmentos de texto y fotos",
+)
+def search_multimodal(
+    peticion: MultimodalRequest, servicios: Servicios = Depends(obtener_servicios)
+) -> MultimodalResponse:
+    """Texto→texto (embeddings de MiniLM) y texto→imagen (CLIP) en una sola llamada."""
+    t0 = time.perf_counter()
+    buscador = _buscador(servicios)
+    textos = _recuperar(
+        servicios, peticion.consulta, peticion.modo, peticion.estrategia_chunking,
+        peticion.k_textos, peticion.filtros,
+    )
+    id_ciudad = peticion.filtros.id_ciudad if peticion.filtros else None
+    imagenes = _ejecutar_imagenes(lambda: buscador.por_texto(peticion.consulta, peticion.k_imagenes, id_ciudad))
+    return MultimodalResponse(
+        consulta=peticion.consulta, textos=textos, imagenes=imagenes,
         latencia_ms=round((time.perf_counter() - t0) * 1000, 1),
     )
