@@ -12,7 +12,9 @@ modelo realmente ve. Para las pruebas sin descargar el modelo existe
 Parámetros por defecto (sección 5.2 del enunciado):
   - fixed-size:     256 tokens, solapamiento de 32.
   - sentence-aware: máximo 5 oraciones, solapamiento de 1 oración.
-  - semantic:       umbral de similitud coseno de 0.75 (rango sugerido 0.75-0.85).
+  - semantic:       umbral de similitud coseno de 0.75 (rango sugerido 0.75-0.85) y
+                    un tamaño mínimo de 100 tokens: sin él, la similitud entre oraciones
+                    consecutivas rara vez llega al umbral y salen chunks de una oración.
 """
 from __future__ import annotations
 
@@ -25,7 +27,7 @@ MAX_TOKENS_CHUNK = 256  # igual al máximo del validador de `chunks`
 PARAMETROS_POR_DEFECTO: dict[str, dict] = {
     "fixed-size": {"tamano_tokens": 256, "solape_tokens": 32},
     "sentence-aware": {"max_oraciones": 5, "overlap_oraciones": 1, "max_tokens": 250},
-    "semantic": {"umbral_similitud": 0.75, "max_tokens": 256},
+    "semantic": {"umbral_similitud": 0.75, "max_tokens": 256, "min_tokens": 100},
 }
 
 
@@ -214,16 +216,22 @@ def chunk_semantic(
     embeber: Callable[[Sequence[str]], "np.ndarray"],  # noqa: F821
     umbral_similitud: float = 0.75,
     max_tokens: int = 256,
+    min_tokens: int = 100,
 ) -> list[Chunk]:
     """Agrupa oraciones consecutivas mientras su similitud coseno con el
     centroide del grupo sea >= `umbral_similitud` y no se pase de `max_tokens`.
-    Un cambio de tema (similitud baja) abre un chunk nuevo."""
+    Un cambio de tema (similitud baja) abre un chunk nuevo, pero solo cuando el
+    grupo actual ya tiene `min_tokens`; antes de eso sigue absorbiendo oraciones.
+    El último grupo, si queda por debajo del mínimo, se une al anterior cuando cabe."""
     import numpy as np
 
     if not 0.0 < umbral_similitud <= 1.0:
         raise ValueError("umbral_similitud debe estar en (0, 1]")
     if not 1 <= max_tokens <= MAX_TOKENS_CHUNK:
         raise ValueError("max_tokens debe estar entre 1 y 256")
+    if min_tokens < 0:
+        raise ValueError("min_tokens no puede ser negativo")
+    piso = min(min_tokens, max_tokens)  # un mínimo mayor que el tope no tiene sentido
     unidades = _unidades(texto, tok, max_tokens)
     if not unidades:
         return []
@@ -234,7 +242,8 @@ def chunk_semantic(
     centroide, total = vecs[0].copy(), unidades[0][2]
     for k in range(1, len(unidades)):
         c = centroide / max(np.linalg.norm(centroide), 1e-12)
-        if float(vecs[k] @ c) >= umbral_similitud and total + unidades[k][2] <= max_tokens:
+        parecida = float(vecs[k] @ c) >= umbral_similitud or total < piso
+        if parecida and total + unidades[k][2] <= max_tokens:
             grupos[-1].append(k)
             centroide += vecs[k]
             total += unidades[k][2]
@@ -242,7 +251,13 @@ def chunk_semantic(
             grupos.append([k])
             centroide, total = vecs[k].copy(), unidades[k][2]
 
-    params = {"umbral_similitud": umbral_similitud, "max_tokens": max_tokens}
+    def tokens(g):
+        return sum(unidades[k][2] for k in g)
+
+    if len(grupos) > 1 and tokens(grupos[-1]) < piso and tokens(grupos[-2]) + tokens(grupos[-1]) <= max_tokens:
+        grupos[-2].extend(grupos.pop())
+
+    params = {"umbral_similitud": umbral_similitud, "max_tokens": max_tokens, "min_tokens": min_tokens}
     return [
         Chunk(
             idx,

@@ -136,7 +136,7 @@ def test_semantic_separa_por_cambio_de_tema():
         "El metro cruza la ciudad. El metro llega a la estación. "
         "Hay un parque grande."
     )
-    chunks = chunk_semantic(texto, TOK, embeber_por_tema, umbral_similitud=0.8)
+    chunks = chunk_semantic(texto, TOK, embeber_por_tema, umbral_similitud=0.8, min_tokens=0)
     assert [oraciones(c.texto) for c in chunks] == [
         ["El café crece en la montaña.", "El café se cosecha a mano."],
         ["El metro cruza la ciudad.", "El metro llega a la estación."],
@@ -153,6 +153,34 @@ def test_semantic_respeta_tope_de_tokens():
     texto = " ".join(f"El café número {i} es muy rico." for i in range(40))
     chunks = chunk_semantic(texto, TOK, embeber_por_tema, max_tokens=50)
     assert len(chunks) > 1 and all(c.num_tokens <= 50 for c in chunks)
+
+
+def test_semantic_sin_minimo_degenera_en_oraciones_sueltas_y_con_minimo_no():
+    # cada oración trata un tema distinto: la similitud nunca llega al umbral
+    def distinta(frases):
+        return np.eye(len(frases), 16)[: len(frases)]
+
+    texto = " ".join(f"Oración número {i} sobre algo distinto." for i in range(12))
+    sin_minimo = chunk_semantic(texto, TOK, distinta, min_tokens=0)
+    con_minimo = chunk_semantic(texto, TOK, distinta, min_tokens=20)
+    assert len(sin_minimo) == 12
+    assert len(con_minimo) < len(sin_minimo)
+    assert all(c.num_tokens >= 20 for c in con_minimo[:-1])
+
+
+def test_semantic_une_la_cola_pequena_al_chunk_anterior():
+    def distinta(frases):
+        return np.eye(len(frases), 16)[: len(frases)]
+
+    texto = " ".join(f"Oración número {i} sobre algo distinto." for i in range(5))
+    chunks = chunk_semantic(texto, TOK, distinta, min_tokens=20)
+    assert all(c.num_tokens >= 20 for c in chunks)
+
+
+def test_semantic_minimo_mayor_que_el_tope_no_falla():
+    texto = " ".join(f"El café número {i} es muy rico." for i in range(20))
+    chunks = chunk_semantic(texto, TOK, embeber_por_tema, max_tokens=50, min_tokens=100)
+    assert chunks and all(c.num_tokens <= 50 for c in chunks)
 
 
 # --- despachador ----------------------------------------------------------
