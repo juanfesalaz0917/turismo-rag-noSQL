@@ -125,7 +125,7 @@ docker compose run --rm jupyter python scripts/ingestar_chunks.py --estrategias 
 |---|---|
 | `fixed-size` | 256 tokens, solapamiento de 32 |
 | `sentence-aware` | máximo 5 oraciones, solapamiento de 1 (tope de 250 tokens) |
-| `semantic` | umbral de similitud coseno 0.75, tope de 256 tokens |
+| `semantic` | umbral de similitud coseno 0.75, mínimo de 100 y tope de 256 tokens |
 
 Los tokens son los del tokenizador del modelo, así que `num_tokens` coincide con lo que el modelo ve.
 El script es idempotente y al final imprime la cantidad de chunks y la longitud promedio por estrategia.
