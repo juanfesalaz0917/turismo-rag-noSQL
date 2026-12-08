@@ -1,0 +1,1467 @@
+[
+  {
+    "_id": {
+      "$oid": "631f9ca4e5a93447c4fc5af6"
+    },
+    "nombre": "Museo del Oro",
+    "tipo": "museo",
+    "descripcion": "El Museo del Oro del Banco de la República de Colombia es una institución pública la cual tiene como principal objetivo la adquisición, conservación y exposición de piezas de orfebrería y alfarería de culturas indígenas del periodo precolombino de la actual Colombia, cuenta con más de 34.000 piezas hechas en oro, 20 000 de objetos líticos, cerámicos, piedras y textiles pertenecientes a las culturas Quimbaya, Calima, Tayrona, Zenú, Muisca, Tolima, Tumaco entre otros.\nEste museo se encuentra en…",
+    "id_ciudad": {
+      "$oid": "c8d2f280ffa98f8618d49191"
+    },
+    "imagenes": [
+      {
+        "$oid": "3993bd6554d7b31e824f51a7"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -74.072,
+        4.60191944
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "10ee4232213f3d1986892331"
+    },
+    "nombre": "Monserrate",
+    "tipo": "mirador",
+    "descripcion": "El cerro de Monserrate es el más conocido de los cerros Orientales de Bogotá. Junto a Guadalupe es uno de los cerros tutelares de la ciudad. Monserrate tiene una altitud de 3152 m y se ubica sobre la cordillera oriental.\nLos cerros de Bogotá, de origen sedimentario, tienen por lo menos 16 millones de años de antigüedad, con rocas de edad cretácica pertenecientes al Grupo guadalupe, en lo que se refiere al aspecto geológico. Hasta mediados del siglo XVII fue conocido como cerro de Las Nieves.",
+    "id_ciudad": {
+      "$oid": "c8d2f280ffa98f8618d49191"
+    },
+    "imagenes": [
+      {
+        "$oid": "e3314f106f82dbf513c442d1"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -74.056389,
+        4.605833
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "4d0e537f06364eb021537dd9"
+    },
+    "nombre": "Plaza de Bolívar",
+    "tipo": "plaza",
+    "descripcion": "La plaza de Bolívar es la plaza principal de la ciudad de Bogotá y de Colombia. Está ubicada en el centro histórico de la ciudad, entre las carreras Séptima y Octava con calles Décima y Once. A su alrededor se encuentran algunos de los principales edificios de la ciudad: al norte el Palacio de Justicia, al sur el Capitolio Nacional, al oriente la  Catedral Basílica Metropolitana de Bogotá y Primada de Colombia, la Casa del Cabildo Eclesiástico, la Capilla del Sagrario de Catedral Basílica…",
+    "id_ciudad": {
+      "$oid": "c8d2f280ffa98f8618d49191"
+    },
+    "imagenes": [
+      {
+        "$oid": "4ef8fce261a5f112c4c67bb7"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -74.0758,
+        4.59806
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "58cbbdd6442d96e9ef371986"
+    },
+    "nombre": "Museo Botero",
+    "tipo": "museo",
+    "descripcion": "El Museo Botero está situado en La Candelaria, el centro histórico y cultural de Bogotá (Colombia). Alberga una numerosa colección de obras donadas a Colombia por el artista Fernando Botero. De las obras, 87 corresponden a su colección personal de arte universal y el resto, cerca de 123 piezas, fueron realizadas por el mismo artista",
+    "id_ciudad": {
+      "$oid": "c8d2f280ffa98f8618d49191"
+    },
+    "imagenes": [
+      {
+        "$oid": "090f662d8b80e1bd5da6a1f7"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -74.07337091,
+        4.59670254
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "2d6dfd71fabafc5876fadcd2"
+    },
+    "nombre": "Museo Nacional de Colombia",
+    "tipo": "museo",
+    "descripcion": "El Museo Nacional de Colombia, comúnmente abreviado como Museo Nacional o MNC, es el primer museo fundado en Colombia. Cuenta con su sede en la capital, Bogotá. Fue creado en 1823 y abrió sus puertas en 1824 y desde 1948 ocupa el antiguo edificio del Panóptico, construcción de estilo neoclásico diseñada por Thomas Reed y actualmente Monumento Nacional.",
+    "id_ciudad": {
+      "$oid": "c8d2f280ffa98f8618d49191"
+    },
+    "imagenes": [
+      {
+        "$oid": "4f0cf5ed20e7d74b09429f22"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -74.0683,
+        4.6155
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "db8a47fbacf6ba4d283feaa4"
+    },
+    "nombre": "Catedral primada de Colombia",
+    "tipo": "iglesia",
+    "descripcion": "La Catedral Basílica Metropolitana y Primada de la Inmaculada Concepción o más conocida como la Catedral Basílica Metropolitana de Bogotá y Primada de Colombia, oficialmente Sacro Santo Templo Catedral Basílica Metropolitana y Primada de la Inmaculada Concepción de María, es una iglesia catedralicia de culto católico consagrada a la Inmaculada Concepción; es un edificio de estilo neoclásico localizado frente a la plaza de Bolívar en el centro histórico la Candelaria de Bogotá, capital del país.",
+    "id_ciudad": {
+      "$oid": "c8d2f280ffa98f8618d49191"
+    },
+    "imagenes": [
+      {
+        "$oid": "3eb6f70ff4dfdcff94122a1a"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -74.075238,
+        4.597955
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "0a9665b530a8e5a67afff521"
+    },
+    "nombre": "La Candelaria",
+    "tipo": "otro",
+    "descripcion": "La Candelaria es la localidad número 17 del Distrito Capital de Bogotá, capital de Colombia. Está ubicada en el centro-oriente de la metrópoli de Bogotá. En ella se fundó la ciudad por Gonzalo Jimenez de Quesada, el 6 de agosto de 1538, y se construyó la primera iglesia. Esta localidad abarca el centro histórico de Bogotá, además de un importante centro turístico, educativo, patrimonial y comercial.",
+    "id_ciudad": {
+      "$oid": "c8d2f280ffa98f8618d49191"
+    },
+    "imagenes": [
+      {
+        "$oid": "33eb5e8d18e7a5f65d8ee4dd"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -74.07413056,
+        4.59172222
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "f7cf5bea472523a2829b7dc8"
+    },
+    "nombre": "Jardín botánico de Bogotá",
+    "tipo": "parque",
+    "descripcion": "El Jardín Botánico de Bogotá, nombrado oficialmente Jardín Botánico José Celestino Mutis en honor al astrónomo y botánico José Celestino Mutis, es un centro de investigación, conservación y divulgación de la diversidad de las especies vegetales en Bogotá, capital de Colombia.",
+    "id_ciudad": {
+      "$oid": "c8d2f280ffa98f8618d49191"
+    },
+    "imagenes": [
+      {
+        "$oid": "c01ef9a8f8d3b0b2d007e762"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -74.100198,
+        4.668211
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "fda859e5ea845400fa27f340"
+    },
+    "nombre": "Salt Cathedral of Zipaquirá",
+    "tipo": "iglesia",
+    "descripcion": "The Salt Cathedral of Zipaquirá (Spanish: Catedral de Sal de Zipaquirá) is an underground Roman Catholic church built within the tunnels of a salt mine 200 metres (660 ft) underground in a halite mountain near the city of Zipaquirá, in Cundinamarca, Colombia. It is a tourist destination and place of pilgrimage in the country.\nThe temple at the bottom has three sections, representing the birth, life, and death of Jesus.",
+    "id_ciudad": {
+      "$oid": "dac4362bb89f1941c9b7877f"
+    },
+    "imagenes": [
+      {
+        "$oid": "3ccdfeecfe9509c6c5416950"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -74.0093,
+        5.01876
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "0052a54554c50fb0ec480fab"
+    },
+    "nombre": "Laguna de Guatavita",
+    "tipo": "reserva_natural",
+    "descripcion": "La laguna del cacique Guatavita es un cuerpo hídrico que se encuentra en la cordillera oriental de Colombia, en la vereda Tierra Negra del municipio de Sesquilé, provincia de Almeidas, departamento de Cundinamarca, 75 km al noreste de Bogotá.",
+    "id_ciudad": {
+      "$oid": "c8d2f280ffa98f8618d49191"
+    },
+    "imagenes": [
+      {
+        "$oid": "d62b0b4baf4063fa0be48f6e"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -73.77555556,
+        4.97722222
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "aad1c0800329bb4ba1972f0a"
+    },
+    "nombre": "Parque nacional natural Chingaza",
+    "tipo": "reserva_natural",
+    "descripcion": "El Parque Nacional Natural Chingaza se encuentra ubicado en la cordillera Oriental en la región andina en Colombia. Su superficie hace parte de los departamentos de Cundinamarca y Meta. Fue creado en mayo de 1977 y aprobado por la resolución n.º 154 del 6 de junio del mismo año. Se extiende en las jurisdicciones de los municipios de La Calera, Fómeque, Guasca, San Juanito,  y Gachalá.",
+    "id_ciudad": {
+      "$oid": "c8d2f280ffa98f8618d49191"
+    },
+    "imagenes": [
+      {
+        "$oid": "dedf31226ec855e1ec5df71b"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -73.7,
+        4.55
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "84db6c75986edacb5ad44dec"
+    },
+    "nombre": "Museo de Antioquia",
+    "tipo": "museo",
+    "descripcion": "El Museo de Antioquia, antiguo Palacio Municipal, es un museo situado en el centro de Medellín que alberga colecciones con relevancia internacional. Fue el primero fundado en el departamento de Antioquia y el segundo en Colombia. Se sitúa frente a la plaza Botero, cerca de la estación de metro Parque Berrío. En 1995 fue declarado monumento nacional.",
+    "id_ciudad": {
+      "$oid": "2fa9b258e11d8f03002d2b1d"
+    },
+    "imagenes": [
+      {
+        "$oid": "4bc77bc4d888e597408388c8"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -75.56916667,
+        6.2525
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "1b86d6f3d1b04c0f0e20ecae"
+    },
+    "nombre": "Plaza Botero",
+    "tipo": "plaza",
+    "descripcion": "La Plaza Botero es un espacio público al aire libre de aproximadamente 7 000 m², ubicada en el barrio La Candelaria de la comuna 10 La Candelaria, en el centro de Medellín. Está rodeada por el Museo de Antioquia y el Palacio de la Cultura Rafael Uribe Uribe. Alberga 23 esculturas monumentales del artista colombiano Fernando Botero, donadas en el año 2000 como parte del proceso de renovación del museo, que fue inaugurado en su nueva sede el 14 de octubre de ese año.",
+    "id_ciudad": {
+      "$oid": "2fa9b258e11d8f03002d2b1d"
+    },
+    "imagenes": [
+      {
+        "$oid": "8e4f7b5aa2a3f926d6ae3688"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -75.568333,
+        6.251944
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "28f792568697a6130bdf2425"
+    },
+    "nombre": "San Javier",
+    "tipo": "otro",
+    "descripcion": "La Comuna n.º 13 San Javier es una de las 16 comunas de la ciudad de Medellín, Colombia. Está ubicada al occidente de la Zona Centro Occidental de la ciudad. Limita por el norte con la comuna Robledo, por el oriente con La América y Laureles-Estadio, por el sur con el corregimiento de Altavista, y al occidente con los corregimientos de San Cristóbal y Altavista.",
+    "id_ciudad": {
+      "$oid": "2fa9b258e11d8f03002d2b1d"
+    },
+    "imagenes": [
+      {
+        "$oid": "2fdf59c5ad0eaf1e55f77e53"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -75.62139,
+        6.25635
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "e429a8651159bc3e23d7304c"
+    },
+    "nombre": "Parque ecoturístico Arví",
+    "tipo": "parque",
+    "descripcion": "El Parque Regional Ecoturístico Arví es un parque natural ecológico localizado en el nororiente de Medellín. Abarca territorios de los municipios de Bello, Copacabana, Guarne y Medellín. La inversión destinada a este parque, el mayor de su género en el país, está realizada en su totalidad por entidades estatales regionales, y con él se ha logrado la hazaña de ofrecerle 12 metros cuadrados de parque a cada habitante de Medellín, cuando antes de este proyecto solo contaba con 4 metros.\nCuenta con…",
+    "id_ciudad": {
+      "$oid": "2fa9b258e11d8f03002d2b1d"
+    },
+    "imagenes": [
+      {
+        "$oid": "c4b7742b48f935e0d90bde26"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -75.49694444,
+        6.26555556
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "0da5f1af9d45e03137b0b4d6"
+    },
+    "nombre": "Parque Explora",
+    "tipo": "museo",
+    "descripcion": "El Parque Explora es un centro de ciencias ubicado en la zona norte de Medellín, Colombia, junto al Jardín Botánico, la Universidad de Antioquia y la estación Universidad del Metro de Medellín. Está formado por un museo interactivo de ciencias, un vivario, un acuario con énfasis en la Amazonía, un taller público de experimentación —Exploratorio— y el Planetario de Medellín.",
+    "id_ciudad": {
+      "$oid": "2fa9b258e11d8f03002d2b1d"
+    },
+    "imagenes": [
+      {
+        "$oid": "f872811adbe7f676fef848ed"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -75.56555556,
+        6.27055556
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "d27a8497473f550fa2558d7d"
+    },
+    "nombre": "Cerro Nutibara",
+    "tipo": "mirador",
+    "descripcion": "El cerro Nutibara es una formación montañosa de 333 300 m² (33,3 ha) ubicada en el centro geográfico del Valle de Aburrá, sobre la margen occidental del río Medellín, dentro del área urbana de Medellín, Colombia.",
+    "id_ciudad": {
+      "$oid": "2fa9b258e11d8f03002d2b1d"
+    },
+    "imagenes": [
+      {
+        "$oid": "b8eff40bd46a11499dee6b36"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -75.58027778,
+        6.23666667
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "4e15856a675beb32d2e3c420"
+    },
+    "nombre": "Jardín botánico de Medellín",
+    "tipo": "parque",
+    "descripcion": "El Jardín Botánico de Medellín «Joaquín Antonio Uribe», es una fundación privada sin ánimo de lucro que toma su nombre en honor al naturalista antioqueño Joaquín Antonio Uribe. Se encuentra ubicado en la comuna 4 Aranjuez del distrito de Medellín. Tiene un área de 132 000 m² (13,2 ha). Cuenta con una colección viva de más de 1000 especies y 4500 individuos.",
+    "id_ciudad": {
+      "$oid": "2fa9b258e11d8f03002d2b1d"
+    },
+    "imagenes": [
+      {
+        "$oid": "6f3e319dfbf313970555e865"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -75.56416667,
+        6.27083333
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "8ccf8a0e16c29b5051bbb5d2"
+    },
+    "nombre": "Piedra del Peñol",
+    "tipo": "mirador",
+    "descripcion": "El peñón de Guatapé, o piedra del Peñol (lengua tahamí: Mojarrá), es un monolito de 220 metros de altura, localizado en el término municipal de Guatapé, Antioquia, Colombia.",
+    "id_ciudad": {
+      "$oid": "3fcbd0b12770311a23ac9d7b"
+    },
+    "imagenes": [
+      {
+        "$oid": "70b5d31ea4da343a2e83ab1c"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -75.1791552,
+        6.2194517
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "198881c6718b124ab5637c1e"
+    },
+    "nombre": "Castillo San Felipe de Barajas",
+    "tipo": "otro",
+    "descripcion": "The Castillo San Felipe de Barajas (San Felipe de Barajas Castle) is a fortress in the city of Cartagena, Colombia. Constructed in 1639, it is located on Cerro San Lázaro in a location that overlooks approaches to the city by land or sea. It was originally known as the Castillo de San Lázaro. It was built by African slave labor under Spanish supervision during the colonial era. The fortress was involved in several battles between the late 17th to early 19th centuries between European powers.",
+    "id_ciudad": {
+      "$oid": "666823ec4a4be12bd136c100"
+    },
+    "imagenes": [
+      {
+        "$oid": "485c797e3b5c0015b1ddb92b"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -75.5392,
+        10.4225
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "22f08fe4354468a081c02b16"
+    },
+    "nombre": "Parque nacional natural Corales del Rosario y de San Bernardo",
+    "tipo": "reserva_natural",
+    "descripcion": "El Parque Nacional Natural Corales del Rosario y de San Bernardo se encuentra ubicado en la Región Caribe en Colombia. Su superficie hace parte del departamento de Bolívar, a unos 45 kilómetros al suroeste de la bahía de Cartagena e incluido dentro de la jurisdicción de la misma.\nPor ser un parque mayoritariamente de área marina, pertenecen a él ecosistemas únicos tales como arrecife de coral, humedales, manglares, playa arenosa, litoral rocoso, fondo sedimentario, pradera de pastos marinos,…",
+    "id_ciudad": {
+      "$oid": "666823ec4a4be12bd136c100"
+    },
+    "imagenes": [
+      {
+        "$oid": "9cd222965be85e43eaa61d3c"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -75.792,
+        9.979
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "c5798250a86bcfc67a2d0235"
+    },
+    "nombre": "Palacio de la Inquisición",
+    "tipo": "museo",
+    "descripcion": "El Palacio de la Inquisición es un edificación colonial en la que funcionó el tribunal de la inquisición de la Iglesia católica en Cartagena de Indias.\nSituado en la Ciudad Amurallada, el edificio fue construido en 1770 en estilo barroco español. En 1953 se convirtió en la sede del Museo Histórico de Cartagena.",
+    "id_ciudad": {
+      "$oid": "666823ec4a4be12bd136c100"
+    },
+    "imagenes": [
+      {
+        "$oid": "8378b9bae7f0191744ec204e"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -75.55158333,
+        10.42316667
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "46d51eb84ff59b323c4b4c06"
+    },
+    "nombre": "Parque nacional natural Tayrona",
+    "tipo": "reserva_natural",
+    "descripcion": "El Parque Nacional Natural Tayrona se encuentra ubicado en las estribaciones de la Sierra Nevada de Santa Marta en la Región Caribe de Colombia. Políticamente, forma parte de Santa Marta.\nA 34 km del centro urbano de Santa Marta, es uno de los parques naturales más importantes de Colombia.",
+    "id_ciudad": {
+      "$oid": "7d76574035ec847342e86e2a"
+    },
+    "imagenes": [
+      {
+        "$oid": "56abaf05e3cca80a1fb65747"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -73.997,
+        11.31
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "70888de589fc20139182493c"
+    },
+    "nombre": "Ciudad Perdida",
+    "tipo": "otro",
+    "descripcion": "Ciudad Perdida, también conocida como Teyuna o Buritaca-200, es uno de los principales sitios arqueológicos de Colombia. Fue un antiguo poblado indígena tayrona construido alrededor del siglo VIII de nuestra era. Hace parte de uno de los más de 250 poblados antiguos de los cuatro grupos indígenas encontrados en las caras norte y suroeste de la Sierra Nevada de Santa Marta, departamento del Magdalena, jurisdicción de Santa Marta, en el norte de Colombia.",
+    "id_ciudad": {
+      "$oid": "7d76574035ec847342e86e2a"
+    },
+    "imagenes": [
+      {
+        "$oid": "70728ea109ddc802badc979f"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -73.92519167,
+        11.03799722
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "19e7893fa9538200ab17c6df"
+    },
+    "nombre": "Sierra Nevada de Santa Marta",
+    "tipo": "reserva_natural",
+    "descripcion": "La Sierra Nevada de Santa Marta es una cordillera de Colombia que constituye por sí misma un sistema aislado de la cordillera de los Andes, sobre la costa Caribe de Colombia. Esta se eleva abruptamente desde las costas del mar Caribe hasta alcanzar picos nevados a una altitud de 5.775m s. n. m.",
+    "id_ciudad": {
+      "$oid": "7d76574035ec847342e86e2a"
+    },
+    "imagenes": [
+      {
+        "$oid": "635d57c2d62709509cb6ae09"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -73.72,
+        10.86666667
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "e436b4c098d7e469b35ead98"
+    },
+    "nombre": "Quinta de San Pedro Alejandrino",
+    "tipo": "museo",
+    "descripcion": "La Quinta de San Pedro Alejandrino es una antigua hacienda situada en Santa Marta, en el norte de Colombia. Ocupa la casa y algunos terrenos de una hacienda del siglo XVII dedicada a la producción de ron, melaza, y panela. Simón Bolívar pasó allí sus últimos días y falleció el 17 de diciembre de 1830. Se encuentra ubicada en el barrio Mamatoco. Alberga el Altar de la Patria, un Museo de Arte Contemporáneo, un jardín botánico y las instalaciones coloniales de la hacienda propiamente dicha.",
+    "id_ciudad": {
+      "$oid": "7d76574035ec847342e86e2a"
+    },
+    "imagenes": [
+      {
+        "$oid": "976865f4b9313877fc228c8e"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -74.17916667,
+        11.22805556
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "cce65053d4952aab11ed7379"
+    },
+    "nombre": "Valle de Cocora",
+    "tipo": "reserva_natural",
+    "descripcion": "El valle de Cocora es un paisaje natural localizado en la cordillera central de los Andes colombianos, específicamente en el departamento del Quindío, en el área de influencia del Parque nacional natural Los Nevados. Cuenta con algunas poblaciones del árbol nacional de Colombia, la palma de cera del Quindío (Ceroxylon quindiuense), así como de una gran variedad de flora y fauna, mucha de ella en peligro de extinción, protegida bajo el estatus de parque nacional natural.",
+    "id_ciudad": {
+      "$oid": "f1ade458166614ef3dd121ba"
+    },
+    "imagenes": [
+      {
+        "$oid": "02dedd4cf7698d06835f77ec"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -75.54138889,
+        4.64111111
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "1b4028fbca49237236d73ae1"
+    },
+    "nombre": "Parque del Café",
+    "tipo": "parque",
+    "descripcion": "El Parque del Café es un parque temático colombiano ubicado en el corregimiento de Pueblo Tapao, municipio de Montenegro, Quindío. Se inauguró el 24 de febrero de 1995, y ha consolidado ser uno de los principales destinos turísticos del país, destacando la cultura cafetera de la región. El parque integra atracciones mecánicas de distinta capacidad y recorrido, zonas temáticas, senderos naturales y áreas destinadas a actividades culturales y educativas.",
+    "id_ciudad": {
+      "$oid": "e71cdf18c07a7894c5704d1a"
+    },
+    "imagenes": [
+      {
+        "$oid": "c87b890613d697c05bf22412"
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "05dcd71198bc0053c2ca72dc"
+    },
+    "nombre": "Parque nacional natural Los Nevados",
+    "tipo": "reserva_natural",
+    "descripcion": "El Parque Nacional Natural Los Nevados se encuentra ubicado en la Cordillera Central en la región Andina de los Andes colombianos. Su superficie hace parte de los departamentos de Tolima, Caldas, Risaralda y Quindío, estando repartido entre los municipios de Manizales, Villamaría, Santa Rosa de Cabal, Pereira, Salento, Villahermosa, Anzoátegui, Santa Isabel, Murillo, Ibagué y Casabianca.\nEl parque comprende los pisos térmicos correspondientes a frío, páramo, y gélido, por lo cual sus…",
+    "id_ciudad": {
+      "$oid": "648f7f327bc3095c31b76ef0"
+    },
+    "imagenes": [
+      {
+        "$oid": "32fb36e9c104e4801d02b922"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -75.366667,
+        4.8
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "65fa927c572ec22bc0374b1f"
+    },
+    "nombre": "Volcán Nevado del Ruiz",
+    "tipo": "otro",
+    "descripcion": "El volcán Nevado del Ruiz o Mesa de Herveo, en época precolombina conocido como Kumanday (Cerro Blanco), Tabuchía (Candela o Fuego) y Tama (Padre Mayor o Grande), también denominado \"del Ruiz\" (como homenaje a Alfonso Ruíz de Sahajosa, miembro del cabildo y persona notable de Ibagué )  es uno de los volcanes activos más septentrionales del cinturón volcánico de los Andes, ubicado entre los departamentos de Tolima y Caldas (Colombia).",
+    "id_ciudad": {
+      "$oid": "648f7f327bc3095c31b76ef0"
+    },
+    "imagenes": [
+      {
+        "$oid": "2209360a7ce9e92dba6a8a21"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -75.3225,
+        4.89527778
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6a7a136e6add010cfa5ea863"
+    },
+    "nombre": "Catedral basílica de Nuestra Señora del Rosario",
+    "tipo": "iglesia",
+    "descripcion": "La Catedral Basílica Metropolitana Nuestra Señora del Rosario de Manizales es un templo católico, emplazado frente a la Plaza de Bolívar, en el centro histórico de la ciudad de Manizales, Colombia. Con 119 m de altura (117 desde la base del templo) sobre la carrera 22, es la catedral más alta de Colombia y de Hispanoamérica, y el templo neogótico más alto de América. Alguna vez se asumió que compitió contra la Basílica del Voto Nacional en Quito, Ecuador, por este título.",
+    "id_ciudad": {
+      "$oid": "648f7f327bc3095c31b76ef0"
+    },
+    "imagenes": [
+      {
+        "$oid": "411b6b8af3549f51c77ab12e"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -75.5174,
+        5.06751
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "2f582789329c3a88943b7540"
+    },
+    "nombre": "Zoológico de Cali",
+    "tipo": "parque",
+    "descripcion": "El zoológico de Cali es un parque zoológico fundado en el año de 1969, ubicado en la ciudad colombiana de Santiago de Cali (Colombia). El parque, situado dentro del bosque municipal y a orillas del río Cali, cuenta con alrededor de 2500 animales de 233 especies, entre anfibios (7 %), mamíferos (21 %), reptiles (12 %), aves (30 %), peces (21 %) y mariposas (9 %).",
+    "id_ciudad": {
+      "$oid": "5a29ffd11f9e2d6fb5afe46b"
+    },
+    "imagenes": [
+      {
+        "$oid": "08c88d7400d6fdb80a01555b"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -76.55861111,
+        3.44861111
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "d95996c1c0de0fea3e834fe5"
+    },
+    "nombre": "Farallones de Cali",
+    "tipo": "reserva_natural",
+    "descripcion": "Los farallones de Cali son unas formaciones rocosas de 4100 m s. n. m. en la cordillera occidental de Colombia. En los bosques circundantes nacen varios ríos que, además de suministrar agua, sirven para generar electricidad en la ciudad de Cali y otras poblaciones del Valle del Cauca.\nEn la región se encuentra el parque nacional natural Farallones de Cali que se extiende por 206.503,8 ha, ocupando parte de los municipios de Cali, Jamundí, Dagua y Buenaventura, en el departamento del Valle del…",
+    "id_ciudad": {
+      "$oid": "5a29ffd11f9e2d6fb5afe46b"
+    },
+    "imagenes": [
+      {
+        "$oid": "eed4b321d0423a55fbc95b74"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -76.69583333,
+        3.34
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "607eea85e22c86e2e357324b"
+    },
+    "nombre": "Parque Arqueológico Nacional de Tierradentro",
+    "tipo": "otro",
+    "descripcion": "El Parque Arqueológico Nacional de Tierradentro es una reserva arqueológica de Colombia, declarada Patrimonio de la Humanidad por la Unesco en 1995, por ser un importante reservorio de la cultura precolombina. Está localizado en el departamento del Cauca, en inmediaciones de los municipios de Belalcázar e Inzá.\nLos vestigios se concentran especialmente en los alrededores de la población de San Andrés de Pisimbalá.",
+    "id_ciudad": {
+      "$oid": "b15a03daf675ad44af1521db"
+    },
+    "imagenes": [
+      {
+        "$oid": "a416368fa037b52068fd62b6"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -76.033,
+        2.583
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "c0e856ae0b73241e4d1b6418"
+    },
+    "nombre": "Parque arqueológico de San Agustín",
+    "tipo": "otro",
+    "descripcion": "El parque arqueológico de San Agustín es uno de los más importantes espacios arqueológicos de Colombia. Se ubica en el vértice que forman las cordilleras central y oriental, en el sur del Alto Magdalena, cerca del nacimiento del río Magdalena, en el sur del departamento del Huila, en el municipio de San Agustín. Es la necrópolis de mayor extensión a nivel mundial. Fue fundado el 20 de noviembre de 1935, durante el primer gobierno de Alfonso López Pumarejo.",
+    "id_ciudad": {
+      "$oid": "ed27f633b19909fa1c64e6b8"
+    },
+    "imagenes": [
+      {
+        "$oid": "cc85cbb58af8391ff54c3887"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -76.29611111,
+        1.88444444
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "18fbdadd9ca5341632106a8a"
+    },
+    "nombre": "Santuario de Las Lajas",
+    "tipo": "iglesia",
+    "descripcion": "El Santuario de Nuestra Señora del Rosario de Las Lajas es un templo y basílica para el culto católico  y veneración de Nuestra Señora de Las Lajas. Este santuario se ubica en el municipio de Ipiales, cerca de Potosí, en el departamento de Nariño, al sur de Colombia y es destino de peregrinación y turismo desde el siglo xviii.",
+    "id_ciudad": {
+      "$oid": "3ddfd5d03d43d597f61ad568"
+    },
+    "imagenes": [
+      {
+        "$oid": "8f23bc1ab67e5d0e967d4438"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -77.586,
+        0.8055
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "046d789363ecbf46ae5565de"
+    },
+    "nombre": "Parque nacional del Chicamocha",
+    "tipo": "parque",
+    "descripcion": "El Parque nacional del Chicamocha (también conocido por su acrónimo PANACHI) es un parque temático y área protegida ubicado en el departamento de Santander, Colombia. Inaugurado el 5 de diciembre de 1992, fue concebido como una iniciativa de ecoturismo y valorización cultural alrededor del Cañón del Chicamocha, uno de los accidentes geográficos más emblemáticos del país.\nEl parque ha sido diseñado para ofrecer una experiencia turística integral que combina el disfrute paisajístico del cañón con…",
+    "id_ciudad": {
+      "$oid": "c0914438ca32db36644413af"
+    },
+    "imagenes": [
+      {
+        "$oid": "9dcce2ab4d4bbd03bcd1652f"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -73.00398611,
+        6.7898
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "dd273060022c4fab68ef501f"
+    },
+    "nombre": "Cañón del Chicamocha",
+    "tipo": "mirador",
+    "descripcion": "El cañón del Chicamocha es un destacado accidente geográfico de Colombia, ubicado en el departamento de Santander, con una extensión parcial en Boyacá. Formado por la erosión del río Chicamocha, es considerado uno de los cañones más grandes y profundos del mundo, con aproximadamente 227 kilómetros de longitud y una profundidad media de 2000 metros, cubriendo así unas 108.000 hectáreas.\nSe encuentra a unos 54 km al sur de Bucaramanga, entre los municipios de Aratoca, Cepitá, Los Santos,…",
+    "id_ciudad": {
+      "$oid": "c0914438ca32db36644413af"
+    },
+    "imagenes": [
+      {
+        "$oid": "02684cb887eae224cb6fc07e"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -73.01,
+        6.816
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "ce2cef8f2f532725a1513bcf"
+    },
+    "nombre": "Lago de Tota",
+    "tipo": "otro",
+    "descripcion": "El lago de Tota es un cuerpo de agua natural situado en el departamento de Boyacá, Colombia, en jurisdicción de los municipios de Cuítiva, Tota y Aquitania. Se encuentra ubicado a 34 km al sur de Sogamoso, aproximadamente 200 km al noreste de Bogotá, la capital del país.\nCon una superficie cercana a los 55 km² es el lago más grande de Colombia. Además, después del Titicaca es el segundo lago navegable a mayor altitud de América del Sur, al estar ubicado a 3015 m s. n.",
+    "id_ciudad": {
+      "$oid": "a6319a9b318acb99c59dd669"
+    },
+    "imagenes": [
+      {
+        "$oid": "d1a13c6b4cefa84a3aadb41e"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -72.91666667,
+        5.55
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "089f05325619ed691717ffdf"
+    },
+    "nombre": "Puente de Boyacá",
+    "tipo": "otro",
+    "descripcion": "El puente de Boyacá es un monumento declarado Patrimonio Cultural de la Nación ubicado en el Campo de Boyacá, en el Distrito Histórico y Cultural de Tunja en el municipio de Ventaquemada, departamento de Boyacá, en el centro de Colombia.\nEstá situado sobre la cordillera Oriental de los Andes colombianos, a unos metros de la Ruta Nacional 50, 8 kilómetros al suroeste de la zona urbana de Tunja, en un valle atravesado por el río Teatinos.\nNumerosos monumentos se han erigido en los alrededores…",
+    "id_ciudad": {
+      "$oid": "a6319a9b318acb99c59dd669"
+    },
+    "imagenes": [
+      {
+        "$oid": "0c10fa99d6f6d3e977488d5d"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -73.43027778,
+        5.45055556
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "7a329d30c81aac46f9d8f41b"
+    },
+    "nombre": "Parque nacional natural El Cocuy",
+    "tipo": "reserva_natural",
+    "descripcion": "El Parque Nacional Natural El Cocuy, Güicán y Chita es uno de los 59 parques nacionales naturales de Colombia. Está ubicado al centro-oriente del país, en el límite entre los departamentos de Boyacá, Casanare y Arauca, con una extensión de 306 000 ha (3060 km²). El territorio del parque se ubica dentro de las jurisdicciones municipales de Güicán, Chita, El Cocuy, El Espino, Chiscas y Cubará en Boyacá, Sácama en Casanare, y Tame y Fortul en Arauca.",
+    "id_ciudad": {
+      "$oid": "a6319a9b318acb99c59dd669"
+    },
+    "imagenes": [
+      {
+        "$oid": "4acb3518fd7f8b4ed701feec"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -72.297709,
+        6.494351
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "30278411d4d8093ea317302e"
+    },
+    "nombre": "Parque nacional natural Amacayacu",
+    "tipo": "reserva_natural",
+    "descripcion": "El parque nacional natural Amacayacu ( PNN Amacayacu) es una de las 56 áreas protegidas del sistema de Parques Nacionales Naturales de Colombia cerca del río Amazonas, en el llamado \"trapecio amazónico\".",
+    "id_ciudad": {
+      "$oid": "52be7960a99a35b95e0c6ac4"
+    },
+    "imagenes": [
+      {
+        "$oid": "d33503fb32ef549db1a7c6bb"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -70.2,
+        -3.48333333
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "e0a495b33ac00c54eca22a5c"
+    },
+    "nombre": "Torre Eiffel",
+    "tipo": "otro",
+    "descripcion": "La torre Eiffel (en francés: Tour Eiffel, pronunciado /tuʁ ɛfɛl/; inicialmente llamada Tour de 300 mètres, «Torre de 300 metros») es una estructura de tipo torre de celosía de hierro pudelado, nombrada ante el ingeniero francés Gustave Eiffel, cuya empresa y sus colaboradores diseñaron y construyeron la torre para la Exposición Universal de 1889 en París (Francia).\nUbicada en el extremo del Campo de Marte a la orilla del río Sena, este monumento parisino, símbolo de Francia y de su capital, es…",
+    "id_ciudad": {
+      "$oid": "a8929a2827ccca0cf35b6b47"
+    },
+    "imagenes": [
+      {
+        "$oid": "a4a497b19afc04b103960c74"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        2.294479,
+        48.858296
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "79d80a591d38fbf2ba05b2d1"
+    },
+    "nombre": "Museo del Louvre",
+    "tipo": "museo",
+    "descripcion": "El museo del Louvre (pronuciación en español /lubre/ o /luv/; en francés musée du Louvre /myze dy luvʁ/ ) es el museo nacional de Francia consagrado tanto a las bellas artes como a la arqueología y las artes decorativas anteriores al impresionismo. Está ubicado en París, la capital del país, en el antiguo palacio real del Louvre.",
+    "id_ciudad": {
+      "$oid": "a8929a2827ccca0cf35b6b47"
+    },
+    "imagenes": [
+      {
+        "$oid": "fb53790bd88be807cc9fe7cd"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        2.33583333,
+        48.86111111
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "9761d89bed4df08b4eb2121f"
+    },
+    "nombre": "Catedral de Notre Dame de París",
+    "tipo": "iglesia",
+    "descripcion": "La catedral de Notre Dame (en francés: Cathédrale Notre-Dame, lit. Catedral de Nuestra Señora) es una catedral de culto católico, sede de la arquidiócesis de París, la capital de Francia. Dedicada a la Virgen María, en su advocación de Nuestra Señora de París, se sitúa en la pequeña isla de la Cité, rodeada por las aguas del río Sena.",
+    "id_ciudad": {
+      "$oid": "a8929a2827ccca0cf35b6b47"
+    },
+    "imagenes": [
+      {
+        "$oid": "12a596d416542ae7d645fed3"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        2.3498,
+        48.853
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "171a96a046bdb6c94c4413bb"
+    },
+    "nombre": "Coliseo",
+    "tipo": "otro",
+    "descripcion": "El Coliseo o Anfiteatro Flavio (en latín Colosseum, en italiano Colosseo) es un anfiteatro de la época del Imperio romano, construido en el siglo I. Está ubicado en el este del Foro Romano y fue el mayor de los que se construyeron en el Imperio romano.",
+    "id_ciudad": {
+      "$oid": "3245769271279a862632de06"
+    },
+    "imagenes": [
+      {
+        "$oid": "431632ae112ad1a19612bcae"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        12.49222222,
+        41.89027778
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "5bec0eee63337c49567db11f"
+    },
+    "nombre": "Fontana di Trevi",
+    "tipo": "otro",
+    "descripcion": "La Fontana de Trevi (en italiano Fontana di Trevi), con casi 50 metros de frente, es una de las mayores fuentes monumentales del Barroco en Roma (Italia). Según la actual división administrativa del centro de Roma, está situada en el rione de Trevi. Ubicada en la fachada trasera del Palacio Poli, está estructurada como un arco de triunfo.",
+    "id_ciudad": {
+      "$oid": "3245769271279a862632de06"
+    },
+    "imagenes": [
+      {
+        "$oid": "6a8c4885b3cdcaec87ba4a55"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        12.48331264,
+        41.90093225
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "fba433eeef9c80a4df92dedf"
+    },
+    "nombre": "Basílica de San Pedro",
+    "tipo": "iglesia",
+    "descripcion": "La basílica papal de San Pedro (en latín: Basilica Sancti Petri; en italiano: Basilica Papale di San Pietro), conocida comúnmente como basílica de San Pedro, es un templo católico situado en la Ciudad del Vaticano.\nLa basílica cuenta con el mayor espacio interior de una iglesia cristiana en el mundo, presenta 193 m de longitud, 44,5 m de altura, y abarca una superficie de 2,3 hectáreas.[cita requerida] La altura que le confiere su cúpula hace que su figura domine el horizonte de Roma.",
+    "id_ciudad": {
+      "$oid": "3245769271279a862632de06"
+    },
+    "imagenes": [
+      {
+        "$oid": "7f6170f27c9017137756215c"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        12.45341667,
+        41.90222222
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "8b4a2c5700626dd235c99d69"
+    },
+    "nombre": "Estatua de la Libertad",
+    "tipo": "otro",
+    "descripcion": "La Libertad iluminando el mundo (en inglés: Liberty Enlightening the World; en francés: La Liberté éclairant le monde), más conocida como la Estatua de la Libertad, es uno de los monumentos más famosos de Nueva York, de los Estados Unidos y de todo el mundo. Se encuentra en la isla de la Libertad al sur de la isla de Manhattan, junto a la desembocadura del río Hudson y cerca de la isla Ellis.",
+    "id_ciudad": {
+      "$oid": "527b29cea659c8e72fa4539c"
+    },
+    "imagenes": [
+      {
+        "$oid": "da3cde0f9e0c8acf8a508c26"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -74.04442528,
+        40.68920917
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "384e04938852cd7ff220fad3"
+    },
+    "nombre": "Central Park",
+    "tipo": "parque",
+    "descripcion": "Central Park es un parque urbano público situado en el distrito metropolitano de Manhattan, en la ciudad de Nueva York, Estados Unidos. El parque tiene forma rectangular y dimensiones aproximadas de 4000 x 800 m, siendo casi dos veces más grande que Mónaco y casi ocho veces más que la Ciudad del Vaticano.\nCon unos 37,5 millones de visitantes al año, Central Park es el parque más visitado de Estados Unidos (aunque el Fairmount Park de Filadelfia es diez veces más grande, Central Park tiene 2,5…",
+    "id_ciudad": {
+      "$oid": "527b29cea659c8e72fa4539c"
+    },
+    "imagenes": [
+      {
+        "$oid": "d94fcb6909ebd3986e0a5dc2"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -73.96611111,
+        40.7825
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "92de27ecf53058606229992d"
+    },
+    "nombre": "Museo Metropolitano de Arte",
+    "tipo": "museo",
+    "descripcion": "El Museo Metropolitano de Arte (en inglés: Metropolitan Museum of Art o simplemente Met) es uno de los museos de arte más destacados  del mundo. Situado en el distrito de Manhattan, en la ciudad de Nueva York (Estados Unidos), abrió sus puertas el 20 de febrero de 1872.\nLa colección del museo es de más de dos millones de obras de arte de todo el mundo.",
+    "id_ciudad": {
+      "$oid": "527b29cea659c8e72fa4539c"
+    },
+    "imagenes": [
+      {
+        "$oid": "01342f64959da48268ebf7a9"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -73.96333333,
+        40.77944444
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "f262775adbbc4f458e8cfb59"
+    },
+    "nombre": "Sensō-ji",
+    "tipo": "otro",
+    "descripcion": "Sensō-ji (金龍山浅草寺 Kinryū-zan Sensō-ji) es un templo budista localizado en Asakusa, Tokio, Japón. Es el templo más antiguo de Tokio y uno de los más importantes. Está asociado a la secta budista Tendai, de la que se independizó después de la Segunda Guerra Mundial. Junto al templo se encuentra el santuario sintoísta de Asakusa.\nEl templo está dedicado al bodisatva Kannon (Avalokitesvara).",
+    "id_ciudad": {
+      "$oid": "8d93935f3f3e1e684ddc15b7"
+    },
+    "imagenes": [
+      {
+        "$oid": "7eb863bf89e6bea3b2d05e08"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        139.79663889,
+        35.71455556
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "d141a390eed4ae1dbc7d5dca"
+    },
+    "nombre": "Plaza de la Constitución",
+    "tipo": "plaza",
+    "descripcion": "La plaza de la Constitución, informalmente conocida como el Zócalo, es la plaza principal de la Ciudad de México. Junto con las calles aledañas, ocupa una superficie casi rectangular de aproximadamente 46 800 m² (195 m × 240 m). Se le denominó así en honor a la Constitución de Cádiz promulgada en 1812.",
+    "id_ciudad": {
+      "$oid": "c7ade2b308e67f68f9216ae5"
+    },
+    "imagenes": [
+      {
+        "$oid": "88b13af6e978dcaae33df174"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -99.133333,
+        19.432778
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "2f93bcb1ee9a41fe88c9ac79"
+    },
+    "nombre": "Museo Nacional de Antropología",
+    "tipo": "museo",
+    "descripcion": "El Museo Nacional de Antropología (MNA) es uno de los recintos museográficos más importantes de México y de América. Está concebido para albergar y exhibir el legado arqueológico de los pueblos de Mesoamérica, así como para dar cuenta de la diversidad étnica actual del país.",
+    "id_ciudad": {
+      "$oid": "c7ade2b308e67f68f9216ae5"
+    },
+    "imagenes": [
+      {
+        "$oid": "39e5a98091d8bd73afb99703"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -99.18611111,
+        19.42611111
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "51816d8c1486b0c0c615e8aa"
+    },
+    "nombre": "Teotihuacán",
+    "tipo": "otro",
+    "descripcion": "Teotihuacan o Teotihuacán (en náhuatl: Teōtīhuacān, 'lugar donde los hombres se convierten en dioses, lugar de la apoteosis, lugar de los dioses', AFI: /te.oː.tiː.ˈwá.kaːn/, ), que, según nuevas investigaciones, también pudo haber sido conocida como Teohuacan (en náhuatl: Teōhuahcān, 'ciudad/lugar del sol, lugar de los sumos sacerdotes', AFI: /te.oː.ˈwáʔ.kaːn/), es el nombre que se le da al gran complejo arqueológico que fue uno de los mayores de Mesoamérica durante el clásico (c.",
+    "id_ciudad": {
+      "$oid": "c7ade2b308e67f68f9216ae5"
+    },
+    "imagenes": [
+      {
+        "$oid": "bd77ed04c0e812e11901ddc3"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -98.84388889,
+        19.6925
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "5e29f899db5fe524c7348b9c"
+    },
+    "nombre": "Machu Picchu",
+    "tipo": "otro",
+    "descripcion": "Machu Picchu (en quechua cuzqueño, Machu Pikchu 'pico anciano', pronunciado [ˈmɐt͡ʃʊ ˈpɪxt͡ʃʊ]) es el nombre contemporáneo que se da a una llacta (antiguo poblado incaico) construida antes del siglo XV, en la cordillera Oriental del sur del Perú, en la cadena montañosa de los Andes a 2.430 metros sobre el nivel del mar.",
+    "id_ciudad": {
+      "$oid": "3da216b569649c2f6f25fb19"
+    },
+    "imagenes": [
+      {
+        "$oid": "4a76dd671387113caab62d67"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -72.54555556,
+        -13.16333333
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "0d2f77abdbf1d3c58a350dc9"
+    },
+    "nombre": "Sacsayhuamán",
+    "tipo": "otro",
+    "descripcion": "Sacsayhuamán o Sacsahuamán (del quechua saksay waman (pukara), '(fortaleza) del águila real (lit. 'el águila repleta')') es un templo ceremonial usado por los incas, ubicado a dos kilómetros al norte de la ciudad de Cusco (Perú).",
+    "id_ciudad": {
+      "$oid": "3da216b569649c2f6f25fb19"
+    },
+    "imagenes": [
+      {
+        "$oid": "647d8df48fe0a553d052799a"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -71.982222,
+        -13.507778
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "cf6917d3a3a81c2d1748dc90"
+    },
+    "nombre": "Cristo Redentor",
+    "tipo": "mirador",
+    "descripcion": "El Cristo Redentor o Cristo del Corcovado (en portugués: Cristo do Corcovado) es una estatua art déco que representa a Jesús de Nazaret, con los brazos abiertos, mostrando a la ciudad de Río de Janeiro, Brasil. La estatua situada en la cima del cerro Corcovado se encuentra a 709 metros sobre el nivel del mar, dominando una parte considerable de la ciudad brasileña de Río de Janeiro.",
+    "id_ciudad": {
+      "$oid": "1bad3dc061424c378d5b8460"
+    },
+    "imagenes": [
+      {
+        "$oid": "f7970db47235d62632d47485"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -43.21046412,
+        -22.95191565
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "0ec6ae2a973467ca83bef26e"
+    },
+    "nombre": "Pan de Azúcar",
+    "tipo": "mirador",
+    "descripcion": "El Pan de Azúcar (en portugués: Pão de Açúcar) es un peñasco situado en Río de Janeiro, Brasil, en la boca de la bahía de Guanabara sobre una península que sobresale en el océano Atlántico.",
+    "id_ciudad": {
+      "$oid": "1bad3dc061424c378d5b8460"
+    },
+    "imagenes": [
+      {
+        "$oid": "658cc8a1c281657ac0c7dad5"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -43.15666667,
+        -22.94944444
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "73fb2b62a0b9b1c386135842"
+    },
+    "nombre": "Templo Expiatorio de la Sagrada Familia",
+    "tipo": "iglesia",
+    "descripcion": "El Templo Expiatorio de la Sagrada Familia (en catalán: Temple Expiatori de la Sagrada Família), conocido simplemente como la Sagrada Familia, es una basílica católica de Barcelona (España), diseñada por el arquitecto Antoni Gaudí. Iniciada en 1882, todavía está en construcción. Es la obra maestra de Gaudí y el máximo exponente de la arquitectura modernista catalana. Es el monumento más visitado de España, y es la iglesia más visitada de Europa tras la basílica de San Pedro del Vaticano.",
+    "id_ciudad": {
+      "$oid": "bff592e6363bbf7c5b00d8d4"
+    },
+    "imagenes": [
+      {
+        "$oid": "b3234b91700c44cd1732bf30"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        2.17433,
+        41.40369
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6282a34590316e61f44fbb1c"
+    },
+    "nombre": "Parque Güell",
+    "tipo": "parque",
+    "descripcion": "El parque Güell (en catalán: parc Güell), en su denominación original: Park Güell, es un parque público con jardines y elementos arquitectónicos situado en la parte superior de la ciudad de Barcelona (España), en las estribaciones de la sierra de Collserola. El parque se halla en la ladera sur del monte Carmelo (barrio de La Salud, en el distrito de Gracia) y colindante a la ladera norte donde se encuentra el parque del Carmelo (barrio de El Carmelo, del distrito de Horta-Guinardó).",
+    "id_ciudad": {
+      "$oid": "bff592e6363bbf7c5b00d8d4"
+    },
+    "imagenes": [
+      {
+        "$oid": "a4f4e212f2417712fcb8642b"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        2.15277778,
+        41.41361111
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "5d2da538520f26a50e36231b"
+    },
+    "nombre": "Santa Sofía",
+    "tipo": "iglesia",
+    "descripcion": "Santa Sofía o Hagia Sophia (del griego: Άγια Σοφία, «Santa Sabiduría»; en latín: Sancta Sophia o Sancta Sapientia; en turco: Ayasofya), oficialmente Gran Mezquita de Santa Sofía (en turco: Ayasofya-i Kebir Cami-i Şerifi), es una antigua basílica cristiana, posteriormente convertida en iglesia ortodoxa, más tarde en mezquita, luego en museo y, desde el 1 de agosto de 2020, nuevamente en una mezquita de la ciudad de Estambul, Turquía.\nDesde la fecha de su consagración en el año 537 y hasta 1453…",
+    "id_ciudad": {
+      "$oid": "cf6445a0c65fec77ca5a0d6c"
+    },
+    "imagenes": [
+      {
+        "$oid": "afc1e32bfeca60409f5095a2"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        28.98,
+        41.00833333
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "aab01e323bcc9266ef899cb5"
+    },
+    "nombre": "Mezquita Azul",
+    "tipo": "otro",
+    "descripcion": "La mezquita Azul o mezquita del Sultán Ahmed (en turco: Sultan Ahmet Camii) es una de las grandes mezquitas de Estambul, obra de Sedefkar Mehmet Ağa, discípulo del arquitecto Mimar Sinan. Está situada frente a la Gran Mezquita de Santa Sofía, separadas ambas por un jardín, y fue la única de la ciudad con seis alminares hasta la construcción de la mezquita de Çamlıca, inaugurada en 2016.",
+    "id_ciudad": {
+      "$oid": "cf6445a0c65fec77ca5a0d6c"
+    },
+    "imagenes": [
+      {
+        "$oid": "9042626be6ad83853c5e69f7"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        28.9768247,
+        41.0053851
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "4ebe34514be45eed89e435ac"
+    },
+    "nombre": "Necrópolis de Guiza",
+    "tipo": "otro",
+    "descripcion": "La Necrópolis de Guiza (Gizèh, Gîza, Guizèh)  se encuentra en la meseta de Guiza, al oeste de la población homónima, a unos veinte kilómetros de El Cairo, Egipto. Comenzó a utilizarse durante la segunda dinastía, habiéndose encontrado cerámica fechada en el reinado de Nynecher. En ella se encuentran las famosas pirámides construidas por los faraones de la cuarta dinastía Keops, Kefrén y Micerino.",
+    "id_ciudad": {
+      "$oid": "01f1ae4dded4e3a6cb72d792"
+    },
+    "imagenes": [
+      {
+        "$oid": "6efc9a4f3fd6a6b52b531b9a"
+      }
+    ],
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        31.133333,
+        29.983333
+      ]
+    }
+  }
+]

@@ -1,0 +1,2846 @@
+[
+  {
+    "_id": {
+      "$oid": "9d826c631899bafdad694dc7"
+    },
+    "ruta_archivo": "data/imagenes/ciudad_bogota.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Museo-del-Oro-Fachada_(27842494739).jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Museo-del-Oro-Fachada_%2827842494739%29.jpg/960px-Museo-del-Oro-Fachada_%2827842494739%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 2.0",
+    "autor": "Actividad Cultural Banco de la República",
+    "descripcion": "Bogotá. Estas fotos pueden ser utilizadas con fines de divulgación, incluyendo el Crédito: Divulgación, Subgerencia Cultural del Banco de la República.",
+    "etiquetas": [
+      "bogotá",
+      "colombia",
+      "ciudad"
+    ],
+    "id_ciudad": {
+      "$oid": "c8d2f280ffa98f8618d49191"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "Museo-del-Oro-Fachada (27842494739).jpg",
+    "ancho": 640,
+    "alto": 428
+  },
+  {
+    "_id": {
+      "$oid": "dc3ed1cbf9a2f826fc61ef68"
+    },
+    "ruta_archivo": "data/imagenes/ciudad_medellin.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_de_Medell%C3%ADn_desde_el_Cerro_El_Picacho.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Panor%C3%A1mica_de_Medell%C3%ADn_desde_el_Cerro_El_Picacho.jpg/960px-Panor%C3%A1mica_de_Medell%C3%ADn_desde_el_Cerro_El_Picacho.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Luis90f",
+    "descripcion": "Medellín. Panorámica del Valle del Aburrá y las montañas circundantes en una tarde soleada desde el Cerro El Picacho",
+    "etiquetas": [
+      "medellín",
+      "colombia",
+      "ciudad"
+    ],
+    "id_ciudad": {
+      "$oid": "2fa9b258e11d8f03002d2b1d"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "Panorámica de Medellín desde el Cerro El Picacho.jpg",
+    "ancho": 640,
+    "alto": 360
+  },
+  {
+    "_id": {
+      "$oid": "8d402a14b44cf4198b3edec7"
+    },
+    "ruta_archivo": "data/imagenes/ciudad_cartagena.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Cartagena_skyline,_Colombia.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Cartagena_skyline%2C_Colombia.jpg/960px-Cartagena_skyline%2C_Colombia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 2.0",
+    "autor": "poirpom",
+    "descripcion": "Cartagena de Indias. Cartagena skyline, Colombia",
+    "etiquetas": [
+      "cartagena de indias",
+      "colombia",
+      "ciudad"
+    ],
+    "id_ciudad": {
+      "$oid": "666823ec4a4be12bd136c100"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "Cartagena skyline, Colombia.jpg",
+    "ancho": 640,
+    "alto": 426
+  },
+  {
+    "_id": {
+      "$oid": "81dd1bb990bcba5fa160d32c"
+    },
+    "ruta_archivo": "data/imagenes/ciudad_cali.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_nocturna_de_Cali_2023.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Panor%C3%A1mica_nocturna_de_Cali_2023.jpg/960px-Panor%C3%A1mica_nocturna_de_Cali_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Futbolero",
+    "descripcion": "Cali. Panorámica nocturna de Cali diciembre de 2023.",
+    "etiquetas": [
+      "cali",
+      "colombia",
+      "ciudad"
+    ],
+    "id_ciudad": {
+      "$oid": "5a29ffd11f9e2d6fb5afe46b"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "Panorámica nocturna de Cali 2023.jpg",
+    "ancho": 640,
+    "alto": 360
+  },
+  {
+    "_id": {
+      "$oid": "2cb2bcd5d620202337b00a0e"
+    },
+    "ruta_archivo": "data/imagenes/ciudad_barranquilla.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Barranquilla_Catedral.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Barranquilla_Catedral.jpg/960px-Barranquilla_Catedral.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "Jdvillalobos",
+    "descripcion": "Barranquilla. Barranquilla Cathedral",
+    "etiquetas": [
+      "barranquilla",
+      "colombia",
+      "ciudad"
+    ],
+    "id_ciudad": {
+      "$oid": "8e21b20e4a1aebe913867abb"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "Barranquilla Catedral.jpg",
+    "ancho": 640,
+    "alto": 480
+  },
+  {
+    "_id": {
+      "$oid": "e0e607ed165aa198f2bd781e"
+    },
+    "ruta_archivo": "data/imagenes/ciudad_santa_marta.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Bah%C3%ADa_de_Santa_Marta.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Bah%C3%ADa_de_Santa_Marta.jpg/960px-Bah%C3%ADa_de_Santa_Marta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "CristhianVarela",
+    "descripcion": "Santa Marta. Bahía de Santa Marta desde Gaira",
+    "etiquetas": [
+      "santa marta",
+      "colombia",
+      "ciudad"
+    ],
+    "id_ciudad": {
+      "$oid": "7d76574035ec847342e86e2a"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "Bahía de Santa Marta.jpg",
+    "ancho": 640,
+    "alto": 360
+  },
+  {
+    "_id": {
+      "$oid": "16d2d58afaf5a02a2929c7b9"
+    },
+    "ruta_archivo": "data/imagenes/ciudad_bucaramanga.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Bucaramanga_desde_Torre_del_Vento.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Bucaramanga_desde_Torre_del_Vento.jpg/960px-Bucaramanga_desde_Torre_del_Vento.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 4.0",
+    "autor": "Ángel Páez",
+    "descripcion": "Bucaramanga. Bucaramanga desde Torre del Vento",
+    "etiquetas": [
+      "bucaramanga",
+      "colombia",
+      "ciudad"
+    ],
+    "id_ciudad": {
+      "$oid": "c0914438ca32db36644413af"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "Bucaramanga desde Torre del Vento.jpg",
+    "ancho": 640,
+    "alto": 360
+  },
+  {
+    "_id": {
+      "$oid": "b2ec88799aa9649f21d08f30"
+    },
+    "ruta_archivo": "data/imagenes/ciudad_pereira.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Skyline_Pereira.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Skyline_Pereira.jpg/960px-Skyline_Pereira.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "SebastianJPereira",
+    "descripcion": "Pereira. El sector Centro Pinares",
+    "etiquetas": [
+      "pereira",
+      "colombia",
+      "ciudad"
+    ],
+    "id_ciudad": {
+      "$oid": "0924dfebdfa0db30c9b488c5"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "Skyline Pereira.jpg",
+    "ancho": 640,
+    "alto": 360
+  },
+  {
+    "_id": {
+      "$oid": "727369883f11ad47f26086b7"
+    },
+    "ruta_archivo": "data/imagenes/ciudad_manizales.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Manizales_Montage_L.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Manizales_Montage_L.jpg/960px-Manizales_Montage_L.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 2.0",
+    "autor": "JSJS07 (compilation, sources to attribute see above)",
+    "descripcion": "Manizales. Manizales",
+    "etiquetas": [
+      "manizales",
+      "colombia",
+      "ciudad"
+    ],
+    "id_ciudad": {
+      "$oid": "648f7f327bc3095c31b76ef0"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "Manizales Montage L.jpg",
+    "ancho": 640,
+    "alto": 1277
+  },
+  {
+    "_id": {
+      "$oid": "5725c9ddaad63a37b8475f04"
+    },
+    "ruta_archivo": "data/imagenes/ciudad_armenia.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Armenia,_Quindio,_Colombia_-_panoramio_-_Jimmy_G%C3%B3mez_N_(5).jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Armenia%2C_Quindio%2C_Colombia_-_panoramio_-_Jimmy_G%C3%B3mez_N_%285%29.jpg/960px-Armenia%2C_Quindio%2C_Colombia_-_panoramio_-_Jimmy_G%C3%B3mez_N_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Jimmy Gómez N",
+    "descripcion": "Armenia (Quindío). Armenia, Quindio, Colombia",
+    "etiquetas": [
+      "armenia",
+      "colombia",
+      "ciudad"
+    ],
+    "id_ciudad": {
+      "$oid": "e71cdf18c07a7894c5704d1a"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "Armenia, Quindio, Colombia - panoramio - Jimmy Gómez N (5).jpg",
+    "ancho": 640,
+    "alto": 548
+  },
+  {
+    "_id": {
+      "$oid": "99c935b91fbd570c37d80e71"
+    },
+    "ruta_archivo": "data/imagenes/ciudad_san_andres.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_de_San_Andres.JPG",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Panor%C3%A1mica_de_San_Andres.JPG/960px-Panor%C3%A1mica_de_San_Andres.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Mr.Jhosimar",
+    "descripcion": "San Andrés (San Andrés y Providencia). Panorama de San Andrés Isla, Colombia",
+    "etiquetas": [
+      "san andrés",
+      "colombia",
+      "ciudad"
+    ],
+    "id_ciudad": {
+      "$oid": "1f2de29727369661ce496ce0"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "Panorámica de San Andres.JPG",
+    "ancho": 640,
+    "alto": 480
+  },
+  {
+    "_id": {
+      "$oid": "eccc5846d03e25de8ab3afef"
+    },
+    "ruta_archivo": "data/imagenes/ciudad_villa_de_leyva.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:20250219_VILLA_DE_LEYVA_CUMBRE_GOBERNADORES-JC00962.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/20250219_VILLA_DE_LEYVA_CUMBRE_GOBERNADORES-JC00962.jpg/960px-20250219_VILLA_DE_LEYVA_CUMBRE_GOBERNADORES-JC00962.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "Fotografía oficial de la Presidencia de Colombia",
+    "descripcion": "Villa de Leyva. Villa de Leyva in 2025",
+    "etiquetas": [
+      "villa de leyva",
+      "colombia",
+      "ciudad"
+    ],
+    "id_ciudad": {
+      "$oid": "864f0967d5f1a22c46893c52"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "20250219 VILLA DE LEYVA CUMBRE GOBERNADORES-JC00962.jpg",
+    "ancho": 640,
+    "alto": 427
+  },
+  {
+    "_id": {
+      "$oid": "69164146434c83a1c07a50e2"
+    },
+    "ruta_archivo": "data/imagenes/ciudad_popayan.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Catedralpopayan.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Catedralpopayan.jpg/960px-Catedralpopayan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Car710",
+    "descripcion": "Popayán. Cathedral of Popayán",
+    "etiquetas": [
+      "popayán",
+      "colombia",
+      "ciudad"
+    ],
+    "id_ciudad": {
+      "$oid": "b15a03daf675ad44af1521db"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "Catedralpopayan.jpg",
+    "ancho": 640,
+    "alto": 488
+  },
+  {
+    "_id": {
+      "$oid": "e72b7370de3040b86ed42c6c"
+    },
+    "ruta_archivo": "data/imagenes/ciudad_mompox.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Farmer_Market_Mompox.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Farmer_Market_Mompox.jpg/960px-Farmer_Market_Mompox.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Alfredodh",
+    "descripcion": "Santa Cruz de Mompox. The farmer market of Mompox is one of the main attractions in the city and it is part of the architecture heritage.",
+    "etiquetas": [
+      "santa cruz de mompox",
+      "colombia",
+      "ciudad"
+    ],
+    "id_ciudad": {
+      "$oid": "57176be9854c06cd7c427806"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "Farmer Market Mompox.jpg",
+    "ancho": 640,
+    "alto": 427
+  },
+  {
+    "_id": {
+      "$oid": "440a4744f9c754b406118d35"
+    },
+    "ruta_archivo": "data/imagenes/ciudad_leticia.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Bandeira_de_Santo_Ant%C3%B4nio_do_I%C3%A7%C3%A1,_Amazonas.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Bandeira_de_Santo_Ant%C3%B4nio_do_I%C3%A7%C3%A1%2C_Amazonas.jpg/960px-Bandeira_de_Santo_Ant%C3%B4nio_do_I%C3%A7%C3%A1%2C_Amazonas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "Prefeitura Municipal de Santo Antônio do Içá",
+    "descripcion": "Leticia (Colombia). Bandeira do município de Santo Antônio do Içá, Amazonas, Brasil.",
+    "etiquetas": [
+      "leticia",
+      "colombia",
+      "ciudad"
+    ],
+    "id_ciudad": {
+      "$oid": "52be7960a99a35b95e0c6ac4"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "Bandeira de Santo Antônio do Içá, Amazonas.jpg",
+    "ancho": 640,
+    "alto": 388
+  },
+  {
+    "_id": {
+      "$oid": "f98850083a9ef2032b07ed1c"
+    },
+    "ruta_archivo": "data/imagenes/ciudad_pasto.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Estampados-pasto-servicio-de-estampados-serigrafia-sublimados-pasto-camisetas-estampadas-bordados.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Estampados-pasto-servicio-de-estampados-serigrafia-sublimados-pasto-camisetas-estampadas-bordados.jpg/960px-Estampados-pasto-servicio-de-estampados-serigrafia-sublimados-pasto-camisetas-estampadas-bordados.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "EstampadosPasto",
+    "descripcion": "Pasto (Colombia). Estampados Pasto, es un emprendimiento 100% Pastuso, ubicado en el departamento de Nariño - Colombia, en el cual ofrece servicios de estampados y bordados en diferentes técnicas como la serigrafía, sublimación, DTF y bordados, ayudando a personalizar y plasmar diferentes diseños que requiera nuestros clientes.",
+    "etiquetas": [
+      "pasto",
+      "colombia",
+      "ciudad"
+    ],
+    "id_ciudad": {
+      "$oid": "3ddfd5d03d43d597f61ad568"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "Estampados-pasto-servicio-de-estampados-serigrafia-sublimados-pasto-camisetas-estampadas-bordados.jpg",
+    "ancho": 640,
+    "alto": 480
+  },
+  {
+    "_id": {
+      "$oid": "7db2ce3a52703942bf934e3f"
+    },
+    "ruta_archivo": "data/imagenes/ciudad_salento.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:View_of_Salento,_Colombia_01.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/View_of_Salento%2C_Colombia_01.jpg/960px-View_of_Salento%2C_Colombia_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Bernard Gagnon",
+    "descripcion": "Salento (Quindío). View of Salento from the Mirador Alto de la Cruz, Colombia",
+    "etiquetas": [
+      "salento",
+      "colombia",
+      "ciudad"
+    ],
+    "id_ciudad": {
+      "$oid": "f1ade458166614ef3dd121ba"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "View of Salento, Colombia 01.jpg",
+    "ancho": 640,
+    "alto": 427
+  },
+  {
+    "_id": {
+      "$oid": "dce7f54b50f570486b11f7f2"
+    },
+    "ruta_archivo": "data/imagenes/ciudad_barichara.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Sobrevolando_Colombia_-_Barichara_Santander_(8203504667).jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Sobrevolando_Colombia_-_Barichara_Santander_%288203504667%29.jpg/960px-Sobrevolando_Colombia_-_Barichara_Santander_%288203504667%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "GFDL 1.2",
+    "autor": "Pablo Andrés Ortega Chávez",
+    "descripcion": "Barichara. Sobrevolando Colombia - Barichara Santander.",
+    "etiquetas": [
+      "barichara",
+      "colombia",
+      "ciudad"
+    ],
+    "id_ciudad": {
+      "$oid": "28d46a4d750dc6ddc2605990"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "Sobrevolando Colombia - Barichara Santander (8203504667).jpg",
+    "ancho": 640,
+    "alto": 427
+  },
+  {
+    "_id": {
+      "$oid": "24b0bafb6b590fdfc7cdade8"
+    },
+    "ruta_archivo": "data/imagenes/ciudad_tunja.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:CatedralTunja1.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/CatedralTunja1.jpg/960px-CatedralTunja1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Edisonalv",
+    "descripcion": "Tunja. La catedral de Tunja, representa la arquitectura colonial de la ciudad de Tunja.",
+    "etiquetas": [
+      "tunja",
+      "colombia",
+      "ciudad"
+    ],
+    "id_ciudad": {
+      "$oid": "a6319a9b318acb99c59dd669"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "CatedralTunja1.jpg",
+    "ancho": 640,
+    "alto": 480
+  },
+  {
+    "_id": {
+      "$oid": "8366b9498af349d35b79a9b6"
+    },
+    "ruta_archivo": "data/imagenes/ciudad_guatape.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Guatape_-_Antioquia_-_camilogaleano(.)com.jpg",
+    "url_descarga": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Guatape_-_Antioquia_-_camilogaleano%28.%29com.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "camilogaleano.com",
+    "descripcion": "Guatapé. Guatape desde el aire y al fondo la Piedra del Peñol",
+    "etiquetas": [
+      "guatapé",
+      "colombia",
+      "ciudad"
+    ],
+    "id_ciudad": {
+      "$oid": "3fcbd0b12770311a23ac9d7b"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "Guatape - Antioquia - camilogaleano(.)com.jpg",
+    "ancho": 640,
+    "alto": 960
+  },
+  {
+    "_id": {
+      "$oid": "bac7db64f84afad788cb6ac2"
+    },
+    "ruta_archivo": "data/imagenes/ciudad_zipaquira.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Centro_Urbano_de_Zipaquir%C3%A1.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Centro_Urbano_de_Zipaquir%C3%A1.jpg/960px-Centro_Urbano_de_Zipaquir%C3%A1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Martinduquea",
+    "descripcion": "Zipaquirá. This is a photo of a Colombian monument identified by the ID",
+    "etiquetas": [
+      "zipaquirá",
+      "colombia",
+      "ciudad"
+    ],
+    "id_ciudad": {
+      "$oid": "dac4362bb89f1941c9b7877f"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "Centro Urbano de Zipaquirá.jpg",
+    "ancho": 640,
+    "alto": 427
+  },
+  {
+    "_id": {
+      "$oid": "830b78ec084741cf89422f2b"
+    },
+    "ruta_archivo": "data/imagenes/ciudad_santa_rosa_de_cabal.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Parque_las_araucarias_(Santa_Rosa_de_Cabal).jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Parque_las_araucarias_%28Santa_Rosa_de_Cabal%29.jpg/960px-Parque_las_araucarias_%28Santa_Rosa_de_Cabal%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 2.5",
+    "autor": "Desconocido",
+    "descripcion": "Santa Rosa de Cabal",
+    "etiquetas": [
+      "santa rosa de cabal",
+      "colombia",
+      "ciudad"
+    ],
+    "id_ciudad": {
+      "$oid": "245c3c1cf7d66adbf2c92838"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "Parque las araucarias (Santa Rosa de Cabal).jpg",
+    "ancho": 640,
+    "alto": 475
+  },
+  {
+    "_id": {
+      "$oid": "48ba9e3b49d1236836c7ae20"
+    },
+    "ruta_archivo": "data/imagenes/ciudad_jardin.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1micaJard%C3%ADnAntioquia.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Panor%C3%A1micaJard%C3%ADnAntioquia.jpg/960px-Panor%C3%A1micaJard%C3%ADnAntioquia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "No machine-readable author provided. Scabredon~commonswiki assumed (based on copyright claims).",
+    "descripcion": "Jardín (Antioquia). Image taken by uploader on October 2006",
+    "etiquetas": [
+      "jardín",
+      "colombia",
+      "ciudad"
+    ],
+    "id_ciudad": {
+      "$oid": "65b6834fa5f5dbffa247aa17"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "PanorámicaJardínAntioquia.jpg",
+    "ancho": 640,
+    "alto": 480
+  },
+  {
+    "_id": {
+      "$oid": "93fe3b921dc3e8def6888cf4"
+    },
+    "ruta_archivo": "data/imagenes/ciudad_san_agustin.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:San_Agust%C3%ADn_square_(Plaza_de_San_Agust%C3%ADn)_(4925133723).jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/San_Agust%C3%ADn_square_%28Plaza_de_San_Agust%C3%ADn%29_%284925133723%29.jpg/960px-San_Agust%C3%ADn_square_%28Plaza_de_San_Agust%C3%ADn%29_%284925133723%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 2.0",
+    "autor": "Jorge Láscar from Australia",
+    "descripcion": "San Agustín (Huila). San Agustín is a town and municipality in the southern Colombian Department of Huila. The town is located 227 km away from the capital of the Department, Neiva. Population is around 30,000. The village was originally founded in 1752 by Alejo Astudillo but attacks by indigenous people destroyed it. The present village was founded in 1790 by Lucas de Herazo y Mendigaña. The area",
+    "etiquetas": [
+      "san agustín",
+      "colombia",
+      "ciudad"
+    ],
+    "id_ciudad": {
+      "$oid": "ed27f633b19909fa1c64e6b8"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "San Agustín square (Plaza de San Agustín) (4925133723).jpg",
+    "ancho": 640,
+    "alto": 425
+  },
+  {
+    "_id": {
+      "$oid": "024a03ddb4b77fb2307e955c"
+    },
+    "ruta_archivo": "data/imagenes/ciudad_paris.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques,_Paris_ao%C3%BBt_2014_(2).jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg/960px-La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 2.0",
+    "autor": "Yann Caradec from Paris, France",
+    "descripcion": "París. La Tour Eiffel vue de la Tour Saint-Jacques, Paris.",
+    "etiquetas": [
+      "parís",
+      "francia",
+      "ciudad"
+    ],
+    "id_ciudad": {
+      "$oid": "a8929a2827ccca0cf35b6b47"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "La Tour Eiffel vue de la Tour Saint-Jacques, Paris août 2014 (2).jpg",
+    "ancho": 640,
+    "alto": 400
+  },
+  {
+    "_id": {
+      "$oid": "f7f684d6ad5bbae41ef3780a"
+    },
+    "ruta_archivo": "data/imagenes/ciudad_roma.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Colosseo_2020.jpg/960px-Colosseo_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "FeaturedPics",
+    "descripcion": "Roma. Colosseo 2020",
+    "etiquetas": [
+      "roma",
+      "italia",
+      "ciudad"
+    ],
+    "id_ciudad": {
+      "$oid": "3245769271279a862632de06"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "Colosseo 2020.jpg",
+    "ancho": 640,
+    "alto": 448
+  },
+  {
+    "_id": {
+      "$oid": "adcf67c29cfdcc8e24c53ba4"
+    },
+    "ruta_archivo": "data/imagenes/ciudad_nueva_york.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(cropped).jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg/960px-View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Dllu",
+    "descripcion": "Nueva York. View of the Empire State Building in New York City from the Top of the Rock at 30 Rockefeller Plaza during sunset. The tower was illuminated in green in honor of Climate Week NYC. [ 1 ]",
+    "etiquetas": [
+      "nueva york",
+      "estados unidos",
+      "ciudad"
+    ],
+    "id_ciudad": {
+      "$oid": "527b29cea659c8e72fa4539c"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "View of Empire State Building from Rockefeller Center New York City dllu (cropped).jpg",
+    "ancho": 640,
+    "alto": 360
+  },
+  {
+    "_id": {
+      "$oid": "1b0186f1358ff68f16b56c4f"
+    },
+    "ruta_archivo": "data/imagenes/ciudad_tokio.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Shinjuku_central_park_southwest.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Shinjuku_central_park_southwest.jpg/960px-Shinjuku_central_park_southwest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC0",
+    "autor": "鋸香具師",
+    "descripcion": "Tokio. 東京都新宿区西新宿にある新宿中央公園の南西端。奥に都庁（左が第一庁舎、右が第二庁舎）。",
+    "etiquetas": [
+      "tokio",
+      "japón",
+      "ciudad"
+    ],
+    "id_ciudad": {
+      "$oid": "8d93935f3f3e1e684ddc15b7"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "Shinjuku central park southwest.jpg",
+    "ancho": 640,
+    "alto": 411
+  },
+  {
+    "_id": {
+      "$oid": "e1e89764999ec1a601d1a104"
+    },
+    "ruta_archivo": "data/imagenes/ciudad_ciudad_de_mexico.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg/960px-Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "ProtoplasmaKid",
+    "descripcion": "Ciudad de México. Metropolitan Cathedral of Mexico City with its baroque facade, domes, and bell towers under a clear sky. The imposing stone structure dominates the urban landscape of the Zócalo.",
+    "etiquetas": [
+      "ciudad de méxico",
+      "méxico",
+      "ciudad"
+    ],
+    "id_ciudad": {
+      "$oid": "c7ade2b308e67f68f9216ae5"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "Catedral Metropolitana de la Ciudad de México 1.jpg",
+    "ancho": 640,
+    "alto": 360
+  },
+  {
+    "_id": {
+      "$oid": "58459442dac791e5c42f6a76"
+    },
+    "ruta_archivo": "data/imagenes/ciudad_cusco.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Plaza_de_Cusco_Allison_Bellido.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Plaza_de_Cusco_Allison_Bellido.jpg/960px-Plaza_de_Cusco_Allison_Bellido.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Allison Bellido",
+    "descripcion": "Cusco. Vista sudoeste de la Plaza de Armas de Cusco. A la izquierda la fachada de la Catedral de Cusco; a la derecha el Templo de la Compañía de Jesús.",
+    "etiquetas": [
+      "cusco",
+      "perú",
+      "ciudad"
+    ],
+    "id_ciudad": {
+      "$oid": "3da216b569649c2f6f25fb19"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "Plaza de Cusco Allison Bellido.jpg",
+    "ancho": 640,
+    "alto": 427
+  },
+  {
+    "_id": {
+      "$oid": "762f44e347455fd40d9b359b"
+    },
+    "ruta_archivo": "data/imagenes/ciudad_rio_de_janeiro.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Cidade_Maravilhosa.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Cidade_Maravilhosa.jpg/960px-Cidade_Maravilhosa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Rafael Rabello de Barros",
+    "descripcion": "Río de Janeiro. Rio !",
+    "etiquetas": [
+      "río de janeiro",
+      "brasil",
+      "ciudad"
+    ],
+    "id_ciudad": {
+      "$oid": "1bad3dc061424c378d5b8460"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "Cidade Maravilhosa.jpg",
+    "ancho": 640,
+    "alto": 342
+  },
+  {
+    "_id": {
+      "$oid": "f4c5a3334de63bec81d4e241"
+    },
+    "ruta_archivo": "data/imagenes/ciudad_barcelona.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:050529_Barcelona_060_edited.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/050529_Barcelona_060_edited.jpg/960px-050529_Barcelona_060_edited.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Sergi Larripa ( User:SergiL )",
+    "descripcion": "Barcelona. Barceloneta Beach, in Barcelona.",
+    "etiquetas": [
+      "barcelona",
+      "españa",
+      "ciudad"
+    ],
+    "id_ciudad": {
+      "$oid": "bff592e6363bbf7c5b00d8d4"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "050529 Barcelona 060 edited.jpg",
+    "ancho": 640,
+    "alto": 480
+  },
+  {
+    "_id": {
+      "$oid": "a2f545da1ae227627a1b0088"
+    },
+    "ruta_archivo": "data/imagenes/ciudad_estambul.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Bosphorus_Bridge_(235499411).jpeg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Bosphorus_Bridge_%28235499411%29.jpeg/960px-Bosphorus_Bridge_%28235499411%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Alexxx Malev",
+    "descripcion": "Estambul. The Bosphorus Bridge in Istanbul , Turkey , viewed from Çamlıca Hill on the Asian side of the Bosphorus strait.",
+    "etiquetas": [
+      "estambul",
+      "turquía",
+      "ciudad"
+    ],
+    "id_ciudad": {
+      "$oid": "cf6445a0c65fec77ca5a0d6c"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "Bosphorus Bridge (235499411).jpeg",
+    "ancho": 640,
+    "alto": 329
+  },
+  {
+    "_id": {
+      "$oid": "5faffac3a5b3f87951f264e3"
+    },
+    "ruta_archivo": "data/imagenes/ciudad_el_cairo.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Cairo_Opera_House,_Al_Hurriyah_Park_and_the_Nile_river_(14797782354).jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Cairo_Opera_House%2C_Al_Hurriyah_Park_and_the_Nile_river_%2814797782354%29.jpg/960px-Cairo_Opera_House%2C_Al_Hurriyah_Park_and_the_Nile_river_%2814797782354%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 2.0",
+    "autor": "Jorge Láscar from Melbourne, Australia",
+    "descripcion": "El Cairo. Zamalek (Egyptian Arabic: الزمالك pronounced [ez.zæˈmæːlek]) is an affluent district of western Cairo encompassing the northern portion of Gezira Island in the Nile River. The island is connected with the river banks through three bridges each on the east and west sides of the island, including the Qasr al-Nil Bridge and 6th October Bridge. It has witnessed many phases of growth affected",
+    "etiquetas": [
+      "el cairo",
+      "egipto",
+      "ciudad"
+    ],
+    "id_ciudad": {
+      "$oid": "01f1ae4dded4e3a6cb72d792"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "Cairo Opera House, Al Hurriyah Park and the Nile river (14797782354).jpg",
+    "ancho": 640,
+    "alto": 425
+  },
+  {
+    "_id": {
+      "$oid": "3993bd6554d7b31e824f51a7"
+    },
+    "ruta_archivo": "data/imagenes/museo_del_oro.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:BOG_Museo_del_Oro.JPG",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/BOG_Museo_del_Oro.JPG/960px-BOG_Museo_del_Oro.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Felipe Restrepo Acosta",
+    "descripcion": "Museo del Oro. Entrada del Museo del Oro en la calle 16, en el parque Santander.",
+    "etiquetas": [
+      "museo del oro",
+      "bogotá",
+      "colombia",
+      "museo"
+    ],
+    "id_ciudad": {
+      "$oid": "c8d2f280ffa98f8618d49191"
+    },
+    "id_lugar": {
+      "$oid": "631f9ca4e5a93447c4fc5af6"
+    },
+    "id_evento": null,
+    "archivo_original": "BOG Museo del Oro.JPG",
+    "ancho": 640,
+    "alto": 480
+  },
+  {
+    "_id": {
+      "$oid": "e3314f106f82dbf513c442d1"
+    },
+    "ruta_archivo": "data/imagenes/monserrate.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Monserrate_Sanctuary.JPG",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Monserrate_Sanctuary.JPG/960px-Monserrate_Sanctuary.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "pipeafcr",
+    "descripcion": "Monserrate. The Monserrate Sanctuary taken from the Guadalupe Monastery",
+    "etiquetas": [
+      "monserrate",
+      "bogotá",
+      "colombia",
+      "mirador"
+    ],
+    "id_ciudad": {
+      "$oid": "c8d2f280ffa98f8618d49191"
+    },
+    "id_lugar": {
+      "$oid": "10ee4232213f3d1986892331"
+    },
+    "id_evento": null,
+    "archivo_original": "Monserrate Sanctuary.JPG",
+    "ancho": 640,
+    "alto": 480
+  },
+  {
+    "_id": {
+      "$oid": "4ef8fce261a5f112c4c67bb7"
+    },
+    "ruta_archivo": "data/imagenes/plaza_bolivar_bogota.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Plaza_de_Bolivar,_Bogota,_Colombia_(5770632336).jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Plaza_de_Bolivar%2C_Bogota%2C_Colombia_%285770632336%29.jpg/960px-Plaza_de_Bolivar%2C_Bogota%2C_Colombia_%285770632336%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 2.0",
+    "autor": "Pedro Szekely from Los Angeles, USA",
+    "descripcion": "Plaza de Bolívar. The Plaza de Bolivar is the main square in Bogota, Colombia. I was fortunate to stay close by so I headed out to the plaza in the morning, in the early sun. The church is the main cathedral, Catedral Primada, and the buildng on the right the Congress building. ISO 100, 10mm, f9 (1/400, /1600, 1/400, 1/100) handheld. HDR processed in Photomatix Details Enhancer. Imagenomics Noisew",
+    "etiquetas": [
+      "plaza de bolívar",
+      "bogotá",
+      "colombia",
+      "plaza"
+    ],
+    "id_ciudad": {
+      "$oid": "c8d2f280ffa98f8618d49191"
+    },
+    "id_lugar": {
+      "$oid": "4d0e537f06364eb021537dd9"
+    },
+    "id_evento": null,
+    "archivo_original": "Plaza de Bolivar, Bogota, Colombia (5770632336).jpg",
+    "ancho": 640,
+    "alto": 429
+  },
+  {
+    "_id": {
+      "$oid": "090f662d8b80e1bd5da6a1f7"
+    },
+    "ruta_archivo": "data/imagenes/museo_botero.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Lascar_Museo_Botero_(4587575468).jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Lascar_Museo_Botero_%284587575468%29.jpg/960px-Lascar_Museo_Botero_%284587575468%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 2.0",
+    "autor": "Jorge Láscar from Australia",
+    "descripcion": "Museo Botero. Museo Botero",
+    "etiquetas": [
+      "museo botero",
+      "bogotá",
+      "colombia",
+      "museo"
+    ],
+    "id_ciudad": {
+      "$oid": "c8d2f280ffa98f8618d49191"
+    },
+    "id_lugar": {
+      "$oid": "58cbbdd6442d96e9ef371986"
+    },
+    "id_evento": null,
+    "archivo_original": "Lascar Museo Botero (4587575468).jpg",
+    "ancho": 640,
+    "alto": 480
+  },
+  {
+    "_id": {
+      "$oid": "4f0cf5ed20e7d74b09429f22"
+    },
+    "ruta_archivo": "data/imagenes/museo_nacional_colombia.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Vista_a%C3%A9rea_de_Bogot%C3%A1_desde_el_Museo_Nacional_-_6.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Vista_a%C3%A9rea_de_Bogot%C3%A1_desde_el_Museo_Nacional_-_6.jpg/960px-Vista_a%C3%A9rea_de_Bogot%C3%A1_desde_el_Museo_Nacional_-_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Own work",
+    "descripcion": "Museo Nacional de Colombia. Aerial view of Bogota from the area of the National Museum of Colombia.",
+    "etiquetas": [
+      "museo nacional de colombia",
+      "bogotá",
+      "colombia",
+      "museo"
+    ],
+    "id_ciudad": {
+      "$oid": "c8d2f280ffa98f8618d49191"
+    },
+    "id_lugar": {
+      "$oid": "2d6dfd71fabafc5876fadcd2"
+    },
+    "id_evento": null,
+    "archivo_original": "Vista aérea de Bogotá desde el Museo Nacional - 6.jpg",
+    "ancho": 640,
+    "alto": 360
+  },
+  {
+    "_id": {
+      "$oid": "3eb6f70ff4dfdcff94122a1a"
+    },
+    "ruta_archivo": "data/imagenes/catedral_primada.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Catedral_Primada_de_Colombia-Bogota.JPG",
+    "url_descarga": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Catedral_Primada_de_Colombia-Bogota.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY-SA 2.5",
+    "autor": "SajoR",
+    "descripcion": "Catedral primada de Colombia. Central Primada de Colombia, Bogotá D.C., Colombia",
+    "etiquetas": [
+      "catedral primada de colombia",
+      "bogotá",
+      "colombia",
+      "iglesia"
+    ],
+    "id_ciudad": {
+      "$oid": "c8d2f280ffa98f8618d49191"
+    },
+    "id_lugar": {
+      "$oid": "db8a47fbacf6ba4d283feaa4"
+    },
+    "id_evento": null,
+    "archivo_original": "Catedral Primada de Colombia-Bogota.JPG",
+    "ancho": 640,
+    "alto": 771
+  },
+  {
+    "_id": {
+      "$oid": "33eb5e8d18e7a5f65d8ee4dd"
+    },
+    "ruta_archivo": "data/imagenes/la_candelaria.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:BOG_Eje_Ambiental_Parque_Tercer_Milenio.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/BOG_Eje_Ambiental_Parque_Tercer_Milenio.jpg/960px-BOG_Eje_Ambiental_Parque_Tercer_Milenio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Felipe Restrepo Acosta",
+    "descripcion": "La Candelaria. Vista del centro de Bogotá, en primer plano iglesia de San Francisco en el Eje ambiental; detrás el parque del Tercer Milenio.",
+    "etiquetas": [
+      "la candelaria",
+      "bogotá",
+      "colombia",
+      "otro"
+    ],
+    "id_ciudad": {
+      "$oid": "c8d2f280ffa98f8618d49191"
+    },
+    "id_lugar": {
+      "$oid": "0a9665b530a8e5a67afff521"
+    },
+    "id_evento": null,
+    "archivo_original": "BOG Eje Ambiental Parque Tercer Milenio.jpg",
+    "ancho": 640,
+    "alto": 480
+  },
+  {
+    "_id": {
+      "$oid": "c01ef9a8f8d3b0b2d007e762"
+    },
+    "ruta_archivo": "data/imagenes/jardin_botanico_bogota.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Domos_del_Tropicario_de_Bogot%C3%A1.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Domos_del_Tropicario_de_Bogot%C3%A1.jpg/960px-Domos_del_Tropicario_de_Bogot%C3%A1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Jardín Botánico José Celestino Mutis",
+    "descripcion": "Jardín botánico de Bogotá. Domos del Tropicario de Bogotá",
+    "etiquetas": [
+      "jardín botánico de bogotá",
+      "bogotá",
+      "colombia",
+      "parque"
+    ],
+    "id_ciudad": {
+      "$oid": "c8d2f280ffa98f8618d49191"
+    },
+    "id_lugar": {
+      "$oid": "f7cf5bea472523a2829b7dc8"
+    },
+    "id_evento": null,
+    "archivo_original": "Domos del Tropicario de Bogotá.jpg",
+    "ancho": 640,
+    "alto": 360
+  },
+  {
+    "_id": {
+      "$oid": "a240b40960ce9d0e6b43dc5b"
+    },
+    "ruta_archivo": "data/imagenes/festival_teatro_bogota.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:FITB.jpg",
+    "url_descarga": "https://upload.wikimedia.org/wikipedia/commons/a/a4/FITB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY-SA 2.5",
+    "autor": "Felipe Chavez",
+    "descripcion": "Festival Iberoamericano de Teatro de Bogotá. Comparsa Umbral Imaginario en el desfile del Festival Iberoamericano de Teatro de Bogotá del año 2000.",
+    "etiquetas": [
+      "festival iberoamericano de teatro de bogotá",
+      "bogotá",
+      "colombia",
+      "evento"
+    ],
+    "id_ciudad": {
+      "$oid": "c8d2f280ffa98f8618d49191"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "FITB.jpg",
+    "ancho": 640,
+    "alto": 881
+  },
+  {
+    "_id": {
+      "$oid": "3ccdfeecfe9509c6c5416950"
+    },
+    "ruta_archivo": "data/imagenes/catedral_sal.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:The_creation_of_man_-_Zipaquira.JPG",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/The_creation_of_man_-_Zipaquira.JPG/960px-The_creation_of_man_-_Zipaquira.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Novoaparra",
+    "descripcion": "Salt Cathedral of Zipaquirá. Sculpture of the creation of man in the central nave of the Salt Cathedral",
+    "etiquetas": [
+      "salt cathedral of zipaquirá",
+      "zipaquirá",
+      "colombia",
+      "iglesia"
+    ],
+    "id_ciudad": {
+      "$oid": "dac4362bb89f1941c9b7877f"
+    },
+    "id_lugar": {
+      "$oid": "fda859e5ea845400fa27f340"
+    },
+    "id_evento": null,
+    "archivo_original": "The creation of man - Zipaquira.JPG",
+    "ancho": 640,
+    "alto": 853
+  },
+  {
+    "_id": {
+      "$oid": "d62b0b4baf4063fa0be48f6e"
+    },
+    "ruta_archivo": "data/imagenes/laguna_guatavita.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Laguna_Guatavita_Yuri_Romero_Picon.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Laguna_Guatavita_Yuri_Romero_Picon.jpg/960px-Laguna_Guatavita_Yuri_Romero_Picon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "Yrp",
+    "descripcion": "Laguna de Guatavita. Laguna de la leyenda El Dorado, Guatavita, Colombia",
+    "etiquetas": [
+      "laguna de guatavita",
+      "bogotá",
+      "colombia",
+      "reserva_natural"
+    ],
+    "id_ciudad": {
+      "$oid": "c8d2f280ffa98f8618d49191"
+    },
+    "id_lugar": {
+      "$oid": "0052a54554c50fb0ec480fab"
+    },
+    "id_evento": null,
+    "archivo_original": "Laguna Guatavita Yuri Romero Picon.jpg",
+    "ancho": 640,
+    "alto": 480
+  },
+  {
+    "_id": {
+      "$oid": "dedf31226ec855e1ec5df71b"
+    },
+    "ruta_archivo": "data/imagenes/chingaza.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Presencia_sagrada_en_las_alturas_(3377493789).jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Presencia_sagrada_en_las_alturas_%283377493789%29.jpg/960px-Presencia_sagrada_en_las_alturas_%283377493789%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 2.0",
+    "autor": "Luis Alejandro Bernal Romero http://aztlek.com",
+    "descripcion": "Parque nacional natural Chingaza. Fausto and Siecha-Mitov Lagoons. Siecha is the sacred lake of the Muiscas. In the National Park Chingaza, near Bogota, Colombia. Lagunas de Fausto y Siecha-Mitov. Esta Ultima laguna sagrada de los Muiscas En el Parque Nacional NAtural Chingaza, cerca de Bogota, Colombia.",
+    "etiquetas": [
+      "parque nacional natural chingaza",
+      "bogotá",
+      "colombia",
+      "reserva_natural"
+    ],
+    "id_ciudad": {
+      "$oid": "c8d2f280ffa98f8618d49191"
+    },
+    "id_lugar": {
+      "$oid": "aad1c0800329bb4ba1972f0a"
+    },
+    "id_evento": null,
+    "archivo_original": "Presencia sagrada en las alturas (3377493789).jpg",
+    "ancho": 640,
+    "alto": 429
+  },
+  {
+    "_id": {
+      "$oid": "4bc77bc4d888e597408388c8"
+    },
+    "ruta_archivo": "data/imagenes/museo_antioquia.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:2018_Medell%C3%ADn_Museo_de_Antioquia.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/2018_Medell%C3%ADn_Museo_de_Antioquia.jpg/960px-2018_Medell%C3%ADn_Museo_de_Antioquia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Felipe Restrepo Acosta",
+    "descripcion": "Museo de Antioquia. Medellín",
+    "etiquetas": [
+      "museo de antioquia",
+      "medellín",
+      "colombia",
+      "museo"
+    ],
+    "id_ciudad": {
+      "$oid": "2fa9b258e11d8f03002d2b1d"
+    },
+    "id_lugar": {
+      "$oid": "84db6c75986edacb5ad44dec"
+    },
+    "id_evento": null,
+    "archivo_original": "2018 Medellín Museo de Antioquia.jpg",
+    "ancho": 640,
+    "alto": 853
+  },
+  {
+    "_id": {
+      "$oid": "8e4f7b5aa2a3f926d6ae3688"
+    },
+    "ruta_archivo": "data/imagenes/plaza_botero.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Plaza_Botero_-_Medell%C3%ADn.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Plaza_Botero_-_Medell%C3%ADn.jpg/960px-Plaza_Botero_-_Medell%C3%ADn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Yimicorrea",
+    "descripcion": "Plaza Botero. This is a photo of a Colombian monument with location ID",
+    "etiquetas": [
+      "plaza botero",
+      "medellín",
+      "colombia",
+      "plaza"
+    ],
+    "id_ciudad": {
+      "$oid": "2fa9b258e11d8f03002d2b1d"
+    },
+    "id_lugar": {
+      "$oid": "1b86d6f3d1b04c0f0e20ecae"
+    },
+    "id_evento": null,
+    "archivo_original": "Plaza Botero - Medellín.jpg",
+    "ancho": 640,
+    "alto": 428
+  },
+  {
+    "_id": {
+      "$oid": "2c532a5f23d62ba94ca02832"
+    },
+    "ruta_archivo": "data/imagenes/metrocable.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:2018_Medell%C3%ADn_,_Metrocable_estaci%C3%B3n_Villa_Sierra_de_la_L%C3%ADnea_H.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/2018_Medell%C3%ADn_%2C_Metrocable_estaci%C3%B3n_Villa_Sierra_de_la_L%C3%ADnea_H.jpg/960px-2018_Medell%C3%ADn_%2C_Metrocable_estaci%C3%B3n_Villa_Sierra_de_la_L%C3%ADnea_H.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Felipe Restrepo Acosta",
+    "descripcion": "Metrocable de Medellín. Medellín",
+    "etiquetas": [
+      "metrocable de medellín",
+      "medellín",
+      "colombia",
+      "tema"
+    ],
+    "id_ciudad": {
+      "$oid": "2fa9b258e11d8f03002d2b1d"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "2018 Medellín , Metrocable estación Villa Sierra de la Línea H.jpg",
+    "ancho": 640,
+    "alto": 480
+  },
+  {
+    "_id": {
+      "$oid": "db885d252ce513a758ddb54a"
+    },
+    "ruta_archivo": "data/imagenes/metro_medellin.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:01-26-2026_-_Tren_CAF_Metro_de_Medell%C3%ADn_(segunda_orden).jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/01-26-2026_-_Tren_CAF_Metro_de_Medell%C3%ADn_%28segunda_orden%29.jpg/960px-01-26-2026_-_Tren_CAF_Metro_de_Medell%C3%ADn_%28segunda_orden%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 4.0",
+    "autor": "Minoh09",
+    "descripcion": "Metro de Medellín. 01-26-2026 - Medellin metro CAF train (second batch)",
+    "etiquetas": [
+      "metro de medellín",
+      "medellín",
+      "colombia",
+      "tema"
+    ],
+    "id_ciudad": {
+      "$oid": "2fa9b258e11d8f03002d2b1d"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "01-26-2026 - Tren CAF Metro de Medellín (segunda orden).jpg",
+    "ancho": 640,
+    "alto": 480
+  },
+  {
+    "_id": {
+      "$oid": "fcaaf083d9279edbdd1dda80"
+    },
+    "ruta_archivo": "data/imagenes/feria_flores.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Desfile_de_Silleteros2007-(21)Medellin.JPG",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Desfile_de_Silleteros2007-%2821%29Medellin.JPG/960px-Desfile_de_Silleteros2007-%2821%29Medellin.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 2.5",
+    "autor": "SajoR",
+    "descripcion": "Feria de las Flores. Desfile de Silleteros 2007, silletas expuestas después del desfile. Medellín, Colombia.",
+    "etiquetas": [
+      "feria de las flores",
+      "medellín",
+      "colombia",
+      "evento"
+    ],
+    "id_ciudad": {
+      "$oid": "2fa9b258e11d8f03002d2b1d"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "Desfile de Silleteros2007-(21)Medellin.JPG",
+    "ancho": 640,
+    "alto": 853
+  },
+  {
+    "_id": {
+      "$oid": "2fdf59c5ad0eaf1e55f77e53"
+    },
+    "ruta_archivo": "data/imagenes/comuna_13.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:San_Javier,_Medell%C3%ADn,_Colombia.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/San_Javier%2C_Medell%C3%ADn%2C_Colombia.jpg/960px-San_Javier%2C_Medell%C3%ADn%2C_Colombia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 2.0",
+    "autor": "I.D. R.J.",
+    "descripcion": "San Javier (Medellín). San Javier, Medellín, Colombia",
+    "etiquetas": [
+      "san javier",
+      "medellín",
+      "colombia",
+      "otro"
+    ],
+    "id_ciudad": {
+      "$oid": "2fa9b258e11d8f03002d2b1d"
+    },
+    "id_lugar": {
+      "$oid": "28f792568697a6130bdf2425"
+    },
+    "id_evento": null,
+    "archivo_original": "San Javier, Medellín, Colombia.jpg",
+    "ancho": 640,
+    "alto": 480
+  },
+  {
+    "_id": {
+      "$oid": "c4b7742b48f935e0d90bde26"
+    },
+    "ruta_archivo": "data/imagenes/parque_arvi.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:MetrocableArv%C3%AD1.JPG",
+    "url_descarga": "https://upload.wikimedia.org/wikipedia/commons/e/e1/MetrocableArv%C3%AD1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "Public domain",
+    "autor": "Sebas1000",
+    "descripcion": "Parque ecoturístico Arví. Inmensidad Parque Arví, Medellín",
+    "etiquetas": [
+      "parque ecoturístico arví",
+      "medellín",
+      "colombia",
+      "parque"
+    ],
+    "id_ciudad": {
+      "$oid": "2fa9b258e11d8f03002d2b1d"
+    },
+    "id_lugar": {
+      "$oid": "e429a8651159bc3e23d7304c"
+    },
+    "id_evento": null,
+    "archivo_original": "MetrocableArví1.JPG",
+    "ancho": 640,
+    "alto": 457
+  },
+  {
+    "_id": {
+      "$oid": "f872811adbe7f676fef848ed"
+    },
+    "ruta_archivo": "data/imagenes/parque_explora.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Parque_Explora_(Medell%C3%ADn,_Colombia).JPG",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Parque_Explora_%28Medell%C3%ADn%2C_Colombia%29.JPG/960px-Parque_Explora_%28Medell%C3%ADn%2C_Colombia%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Averpues",
+    "descripcion": "Parque Explora. Park Explora, an interactive science museum located in Medellin, Colombia. It was open to the public in 2007",
+    "etiquetas": [
+      "parque explora",
+      "medellín",
+      "colombia",
+      "museo"
+    ],
+    "id_ciudad": {
+      "$oid": "2fa9b258e11d8f03002d2b1d"
+    },
+    "id_lugar": {
+      "$oid": "0da5f1af9d45e03137b0b4d6"
+    },
+    "id_evento": null,
+    "archivo_original": "Parque Explora (Medellín, Colombia).JPG",
+    "ancho": 640,
+    "alto": 427
+  },
+  {
+    "_id": {
+      "$oid": "b8eff40bd46a11499dee6b36"
+    },
+    "ruta_archivo": "data/imagenes/cerro_nutibara.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Nutibara.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Nutibara.jpg/960px-Nutibara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Jorge Gomez ( Kroyf )",
+    "descripcion": "Cerro Nutibara. Cerro Nutibara, Medellín (Colombia)",
+    "etiquetas": [
+      "cerro nutibara",
+      "medellín",
+      "colombia",
+      "mirador"
+    ],
+    "id_ciudad": {
+      "$oid": "2fa9b258e11d8f03002d2b1d"
+    },
+    "id_lugar": {
+      "$oid": "d27a8497473f550fa2558d7d"
+    },
+    "id_evento": null,
+    "archivo_original": "Nutibara.jpg",
+    "ancho": 640,
+    "alto": 480
+  },
+  {
+    "_id": {
+      "$oid": "6f3e319dfbf313970555e865"
+    },
+    "ruta_archivo": "data/imagenes/jardin_botanico_medellin.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Orchidiarium_-_Medellin_Botanical_Gardens.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Orchidiarium_-_Medellin_Botanical_Gardens.jpg/960px-Orchidiarium_-_Medellin_Botanical_Gardens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Jorge Láscar",
+    "descripcion": "Jardín botánico de Medellín. Orchidiarium - Medellin Botanical Gardens (Colombia)",
+    "etiquetas": [
+      "jardín botánico de medellín",
+      "medellín",
+      "colombia",
+      "parque"
+    ],
+    "id_ciudad": {
+      "$oid": "2fa9b258e11d8f03002d2b1d"
+    },
+    "id_lugar": {
+      "$oid": "4e15856a675beb32d2e3c420"
+    },
+    "id_evento": null,
+    "archivo_original": "Orchidiarium - Medellin Botanical Gardens.jpg",
+    "ancho": 640,
+    "alto": 425
+  },
+  {
+    "_id": {
+      "$oid": "70b5d31ea4da343a2e83ab1c"
+    },
+    "ruta_archivo": "data/imagenes/piedra_penol.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:El_Pe%C3%B1ol_de_Guatap%C3%A9_(The_Rock_of_Guatape)_2017-04-10.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/El_Pe%C3%B1ol_de_Guatap%C3%A9_%28The_Rock_of_Guatape%29_2017-04-10.jpg/960px-El_Pe%C3%B1ol_de_Guatap%C3%A9_%28The_Rock_of_Guatape%29_2017-04-10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC0",
+    "autor": "Sebastian Reategui",
+    "descripcion": "Piedra del Peñol. El Peñon de Guatapé (The Rock of Guatape), from the north side; Guatapé, Antioquia department, Colombia.",
+    "etiquetas": [
+      "piedra del peñol",
+      "guatapé",
+      "colombia",
+      "mirador"
+    ],
+    "id_ciudad": {
+      "$oid": "3fcbd0b12770311a23ac9d7b"
+    },
+    "id_lugar": {
+      "$oid": "8ccf8a0e16c29b5051bbb5d2"
+    },
+    "id_evento": null,
+    "archivo_original": "El Peñol de Guatapé (The Rock of Guatape) 2017-04-10.jpg",
+    "ancho": 640,
+    "alto": 960
+  },
+  {
+    "_id": {
+      "$oid": "485c797e3b5c0015b1ddb92b"
+    },
+    "ruta_archivo": "data/imagenes/castillo_san_felipe.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:62_-_Carthag%C3%A8ne_-_D%C3%A9cembre_2008.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/62_-_Carthag%C3%A8ne_-_D%C3%A9cembre_2008.jpg/960px-62_-_Carthag%C3%A8ne_-_D%C3%A9cembre_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Martin St-Amant ( S23678 )",
+    "descripcion": "Castillo San Felipe de Barajas. San Felipe de Barajas’s fortress in Cartagena, Colombia",
+    "etiquetas": [
+      "castillo san felipe de barajas",
+      "cartagena de indias",
+      "colombia",
+      "otro"
+    ],
+    "id_ciudad": {
+      "$oid": "666823ec4a4be12bd136c100"
+    },
+    "id_lugar": {
+      "$oid": "198881c6718b124ab5637c1e"
+    },
+    "id_evento": null,
+    "archivo_original": "62 - Carthagène - Décembre 2008.jpg",
+    "ancho": 640,
+    "alto": 361
+  },
+  {
+    "_id": {
+      "$oid": "9cd222965be85e43eaa61d3c"
+    },
+    "ruta_archivo": "data/imagenes/islas_rosario.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Tintip%C3%A1n_island.JPG",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Tintip%C3%A1n_island.JPG/960px-Tintip%C3%A1n_island.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Ulughmuztagh",
+    "descripcion": "Parque nacional natural Corales del Rosario y de San Bernardo. isla tintipan en el caribe colombiano",
+    "etiquetas": [
+      "parque nacional natural corales del rosario y de san bernardo",
+      "cartagena de indias",
+      "colombia",
+      "reserva_natural"
+    ],
+    "id_ciudad": {
+      "$oid": "666823ec4a4be12bd136c100"
+    },
+    "id_lugar": {
+      "$oid": "22f08fe4354468a081c02b16"
+    },
+    "id_evento": null,
+    "archivo_original": "Tintipán island.JPG",
+    "ancho": 640,
+    "alto": 427
+  },
+  {
+    "_id": {
+      "$oid": "8378b9bae7f0191744ec204e"
+    },
+    "ruta_archivo": "data/imagenes/palacio_inquisicion.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Casa_Inquisicion_CTG_11_2019_1674.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Casa_Inquisicion_CTG_11_2019_1674.jpg/960px-Casa_Inquisicion_CTG_11_2019_1674.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Mariordo (Mario Roberto Durán Ortiz)",
+    "descripcion": "Palacio de la Inquisición (Cartagena de Indias). Vista exterior del Palacio de la Inquisición de Cartagena de Indias, Colombia",
+    "etiquetas": [
+      "palacio de la inquisición",
+      "cartagena de indias",
+      "colombia",
+      "museo"
+    ],
+    "id_ciudad": {
+      "$oid": "666823ec4a4be12bd136c100"
+    },
+    "id_lugar": {
+      "$oid": "c5798250a86bcfc67a2d0235"
+    },
+    "id_evento": null,
+    "archivo_original": "Casa Inquisicion CTG 11 2019 1674.jpg",
+    "ancho": 640,
+    "alto": 960
+  },
+  {
+    "_id": {
+      "$oid": "ac4b18986b547aaa3175702a"
+    },
+    "ruta_archivo": "data/imagenes/arroz_con_coco.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Arroz_con_coco.JPG",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Arroz_con_coco.JPG/960px-Arroz_con_coco.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Adriblanco",
+    "descripcion": "Arroz con coco. Arroz con coco, típico costeño, Colombiano.",
+    "etiquetas": [
+      "arroz con coco",
+      "cartagena de indias",
+      "colombia",
+      "gastronomia"
+    ],
+    "id_ciudad": {
+      "$oid": "666823ec4a4be12bd136c100"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "Arroz con coco.JPG",
+    "ancho": 640,
+    "alto": 480
+  },
+  {
+    "_id": {
+      "$oid": "15555e5a1e7541507f41943e"
+    },
+    "ruta_archivo": "data/imagenes/carnaval_barranquilla.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Africano_-_Carnaval_de_Barranquilla.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Africano_-_Carnaval_de_Barranquilla.jpg/960px-Africano_-_Carnaval_de_Barranquilla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 3.0",
+    "autor": "Jdvillalobos",
+    "descripcion": "Carnaval de Barranquilla. African warrior - Barranquilla's Carnival",
+    "etiquetas": [
+      "carnaval de barranquilla",
+      "barranquilla",
+      "colombia",
+      "evento"
+    ],
+    "id_ciudad": {
+      "$oid": "8e21b20e4a1aebe913867abb"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "Africano - Carnaval de Barranquilla.jpg",
+    "ancho": 640,
+    "alto": 480
+  },
+  {
+    "_id": {
+      "$oid": "56abaf05e3cca80a1fb65747"
+    },
+    "ruta_archivo": "data/imagenes/tayrona.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Cabo_San_Juan,_Colombia.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Cabo_San_Juan%2C_Colombia.jpg/960px-Cabo_San_Juan%2C_Colombia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "OpenAperture",
+    "descripcion": "Parque nacional natural Tayrona. Cabo San Juan beach in Tayrona National Parque, Colombia",
+    "etiquetas": [
+      "parque nacional natural tayrona",
+      "santa marta",
+      "colombia",
+      "reserva_natural"
+    ],
+    "id_ciudad": {
+      "$oid": "7d76574035ec847342e86e2a"
+    },
+    "id_lugar": {
+      "$oid": "46d51eb84ff59b323c4b4c06"
+    },
+    "id_evento": null,
+    "archivo_original": "Cabo San Juan, Colombia.jpg",
+    "ancho": 640,
+    "alto": 427
+  },
+  {
+    "_id": {
+      "$oid": "70728ea109ddc802badc979f"
+    },
+    "ruta_archivo": "data/imagenes/ciudad_perdida.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:CIUDAD_PERDIDA_2.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/CIUDAD_PERDIDA_2.jpg/960px-CIUDAD_PERDIDA_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Giancarlos1234",
+    "descripcion": "Ciudad Perdida. imagen de las terrazas de ciudad perdida",
+    "etiquetas": [
+      "ciudad perdida",
+      "santa marta",
+      "colombia",
+      "otro"
+    ],
+    "id_ciudad": {
+      "$oid": "7d76574035ec847342e86e2a"
+    },
+    "id_lugar": {
+      "$oid": "70888de589fc20139182493c"
+    },
+    "id_evento": null,
+    "archivo_original": "CIUDAD PERDIDA 2.jpg",
+    "ancho": 640,
+    "alto": 966
+  },
+  {
+    "_id": {
+      "$oid": "635d57c2d62709509cb6ae09"
+    },
+    "ruta_archivo": "data/imagenes/sierra_nevada_santa_marta.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Amanecer_en_la_Sierra.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Amanecer_en_la_Sierra.jpg/960px-Amanecer_en_la_Sierra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Lobocordero5",
+    "descripcion": "Sierra Nevada de Santa Marta. This is an image of the Biosphere Reserve or a Geopark :",
+    "etiquetas": [
+      "sierra nevada de santa marta",
+      "santa marta",
+      "colombia",
+      "reserva_natural"
+    ],
+    "id_ciudad": {
+      "$oid": "7d76574035ec847342e86e2a"
+    },
+    "id_lugar": {
+      "$oid": "19e7893fa9538200ab17c6df"
+    },
+    "id_evento": null,
+    "archivo_original": "Amanecer en la Sierra.jpg",
+    "ancho": 640,
+    "alto": 480
+  },
+  {
+    "_id": {
+      "$oid": "976865f4b9313877fc228c8e"
+    },
+    "ruta_archivo": "data/imagenes/quinta_san_pedro.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Llegada_a_la_Quinta_de_San_Pedro_Alejandrino.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Llegada_a_la_Quinta_de_San_Pedro_Alejandrino.jpg/960px-Llegada_a_la_Quinta_de_San_Pedro_Alejandrino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "SALOMON BERMUDEZ",
+    "descripcion": "Quinta de San Pedro Alejandrino. This is a photo of a Colombian monument identified by the ID",
+    "etiquetas": [
+      "quinta de san pedro alejandrino",
+      "santa marta",
+      "colombia",
+      "museo"
+    ],
+    "id_ciudad": {
+      "$oid": "7d76574035ec847342e86e2a"
+    },
+    "id_lugar": {
+      "$oid": "e436b4c098d7e469b35ead98"
+    },
+    "id_evento": null,
+    "archivo_original": "Llegada a la Quinta de San Pedro Alejandrino.jpg",
+    "ancho": 640,
+    "alto": 469
+  },
+  {
+    "_id": {
+      "$oid": "19d3fca565aaeca5c5743173"
+    },
+    "ruta_archivo": "data/imagenes/archipielago_san_andres.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Acuario_SAI.JPG",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Acuario_SAI.JPG/960px-Acuario_SAI.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Mr.Jhosimar",
+    "descripcion": "Archipiélago de San Andrés, Providencia y Santa Catalina. San Andres Island Aquarium",
+    "etiquetas": [
+      "archipiélago de san andrés, providencia y santa catalina",
+      "san andrés",
+      "colombia",
+      "region"
+    ],
+    "id_ciudad": {
+      "$oid": "1f2de29727369661ce496ce0"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "Acuario SAI.JPG",
+    "ancho": 640,
+    "alto": 526
+  },
+  {
+    "_id": {
+      "$oid": "02dedd4cf7698d06835f77ec"
+    },
+    "ruta_archivo": "data/imagenes/valle_cocora.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Palmas_de_cera,_Valle_del_c%C3%B3cora.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Palmas_de_cera%2C_Valle_del_c%C3%B3cora.jpg/960px-Palmas_de_cera%2C_Valle_del_c%C3%B3cora.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Tefalifenature",
+    "descripcion": "Valle de Cocora",
+    "etiquetas": [
+      "valle de cocora",
+      "salento",
+      "colombia",
+      "reserva_natural"
+    ],
+    "id_ciudad": {
+      "$oid": "f1ade458166614ef3dd121ba"
+    },
+    "id_lugar": {
+      "$oid": "cce65053d4952aab11ed7379"
+    },
+    "id_evento": null,
+    "archivo_original": "Palmas de cera, Valle del cócora.jpg",
+    "ancho": 640,
+    "alto": 797
+  },
+  {
+    "_id": {
+      "$oid": "c87b890613d697c05bf22412"
+    },
+    "ruta_archivo": "data/imagenes/parque_cafe.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Colombian_National_Coffee_Park_195.JPG",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Colombian_National_Coffee_Park_195.JPG/960px-Colombian_National_Coffee_Park_195.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 2.5",
+    "autor": "Uria Ashkenazy",
+    "descripcion": "Parque del Café. Colombian National Coffee Park",
+    "etiquetas": [
+      "parque del café",
+      "armenia",
+      "colombia",
+      "parque"
+    ],
+    "id_ciudad": {
+      "$oid": "e71cdf18c07a7894c5704d1a"
+    },
+    "id_lugar": {
+      "$oid": "1b4028fbca49237236d73ae1"
+    },
+    "id_evento": null,
+    "archivo_original": "Colombian National Coffee Park 195.JPG",
+    "ancho": 640,
+    "alto": 480
+  },
+  {
+    "_id": {
+      "$oid": "32fb36e9c104e4801d02b922"
+    },
+    "ruta_archivo": "data/imagenes/los_nevados.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Losnevados.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Losnevados.jpg/960px-Losnevados.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "No machine-readable author provided. Mauricioagudelo~commonswiki assumed (based on copyright claims).",
+    "descripcion": "Parque nacional natural Los Nevados. Parque Nacional Los Nevados 2007",
+    "etiquetas": [
+      "parque nacional natural los nevados",
+      "manizales",
+      "colombia",
+      "reserva_natural"
+    ],
+    "id_ciudad": {
+      "$oid": "648f7f327bc3095c31b76ef0"
+    },
+    "id_lugar": {
+      "$oid": "05dcd71198bc0053c2ca72dc"
+    },
+    "id_evento": null,
+    "archivo_original": "Losnevados.jpg",
+    "ancho": 640,
+    "alto": 480
+  },
+  {
+    "_id": {
+      "$oid": "2209360a7ce9e92dba6a8a21"
+    },
+    "ruta_archivo": "data/imagenes/nevado_ruiz.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Nevado_del_Ruiz_nos_saludo_4.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Nevado_del_Ruiz_nos_saludo_4.jpg/960px-Nevado_del_Ruiz_nos_saludo_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 2.0",
+    "autor": "Dr EG",
+    "descripcion": "Volcán Nevado del Ruiz. Nevado del Ruiz en el Parque Nacional Natural Los Nevados, Colombia.",
+    "etiquetas": [
+      "volcán nevado del ruiz",
+      "manizales",
+      "colombia",
+      "otro"
+    ],
+    "id_ciudad": {
+      "$oid": "648f7f327bc3095c31b76ef0"
+    },
+    "id_lugar": {
+      "$oid": "65fa927c572ec22bc0374b1f"
+    },
+    "id_evento": null,
+    "archivo_original": "Nevado del Ruiz nos saludo 4.jpg",
+    "ancho": 640,
+    "alto": 427
+  },
+  {
+    "_id": {
+      "$oid": "9e3f5649a3dbb6d003df7789"
+    },
+    "ruta_archivo": "data/imagenes/feria_manizales.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:FeriadeManizales.jpg",
+    "url_descarga": "https://upload.wikimedia.org/wikipedia/commons/5/53/FeriadeManizales.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "Public domain",
+    "autor": "Sos1992",
+    "descripcion": "Feria de Manizales. Toreros realizando el paseillo previo a la corrida en una plaza de Colombia.",
+    "etiquetas": [
+      "feria de manizales",
+      "manizales",
+      "colombia",
+      "evento"
+    ],
+    "id_ciudad": {
+      "$oid": "648f7f327bc3095c31b76ef0"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "FeriadeManizales.jpg",
+    "ancho": 640,
+    "alto": 374
+  },
+  {
+    "_id": {
+      "$oid": "411b6b8af3549f51c77ab12e"
+    },
+    "ruta_archivo": "data/imagenes/catedral_manizales.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:2007-06-12_catedral_de_manizales-pablo_andres_toro_arias.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/2007-06-12_catedral_de_manizales-pablo_andres_toro_arias.jpg/960px-2007-06-12_catedral_de_manizales-pablo_andres_toro_arias.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Pablo toro",
+    "descripcion": "Catedral basílica de Nuestra Señora del Rosario (Manizales). Vista de la Catedral de Manizales en el departamento de Caldas, Colombia.",
+    "etiquetas": [
+      "catedral basílica de nuestra señora del rosario",
+      "manizales",
+      "colombia",
+      "iglesia"
+    ],
+    "id_ciudad": {
+      "$oid": "648f7f327bc3095c31b76ef0"
+    },
+    "id_lugar": {
+      "$oid": "6a7a136e6add010cfa5ea863"
+    },
+    "id_evento": null,
+    "archivo_original": "2007-06-12 catedral de manizales-pablo andres toro arias.jpg",
+    "ancho": 640,
+    "alto": 1153
+  },
+  {
+    "_id": {
+      "$oid": "08c88d7400d6fdb80a01555b"
+    },
+    "ruta_archivo": "data/imagenes/zoologico_cali.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Oleg_Litvin_-_Meerkat_(Suricata).jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Oleg_Litvin_-_Meerkat_%28Suricata%29.jpg/960px-Oleg_Litvin_-_Meerkat_%28Suricata%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Oleg Valentinovich Litvin",
+    "descripcion": "Zoológico de Cali. Meerkat in the Cali, Colombia Zoo.",
+    "etiquetas": [
+      "zoológico de cali",
+      "cali",
+      "colombia",
+      "parque"
+    ],
+    "id_ciudad": {
+      "$oid": "5a29ffd11f9e2d6fb5afe46b"
+    },
+    "id_lugar": {
+      "$oid": "2f582789329c3a88943b7540"
+    },
+    "id_evento": null,
+    "archivo_original": "Oleg Litvin - Meerkat (Suricata).jpg",
+    "ancho": 640,
+    "alto": 640
+  },
+  {
+    "_id": {
+      "$oid": "5026f277308ad546772da34c"
+    },
+    "ruta_archivo": "data/imagenes/feria_cali.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Cali_viejo.jpg",
+    "url_descarga": "https://upload.wikimedia.org/wikipedia/commons/0/06/Cali_viejo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Marisol Ferreira",
+    "descripcion": "Feria de Cali. Cali Viejo",
+    "etiquetas": [
+      "feria de cali",
+      "cali",
+      "colombia",
+      "evento"
+    ],
+    "id_ciudad": {
+      "$oid": "5a29ffd11f9e2d6fb5afe46b"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "Cali viejo.jpg",
+    "ancho": 640,
+    "alto": 427
+  },
+  {
+    "_id": {
+      "$oid": "eed4b321d0423a55fbc95b74"
+    },
+    "ruta_archivo": "data/imagenes/farallones_cali.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Bosque_de_Niebla-_Farrallones_Cali.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Bosque_de_Niebla-_Farrallones_Cali.jpg/960px-Bosque_de_Niebla-_Farrallones_Cali.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Janer Eduardo Cubillos",
+    "descripcion": "Farallones de Cali. Paque Nacional Natural Farrallones de Cali- Sendero Peñas Blancas \"Camino al Cielo\" La Peña a 2850 msnm",
+    "etiquetas": [
+      "farallones de cali",
+      "cali",
+      "colombia",
+      "reserva_natural"
+    ],
+    "id_ciudad": {
+      "$oid": "5a29ffd11f9e2d6fb5afe46b"
+    },
+    "id_lugar": {
+      "$oid": "d95996c1c0de0fea3e834fe5"
+    },
+    "id_evento": null,
+    "archivo_original": "Bosque de Niebla- Farrallones Cali.jpg",
+    "ancho": 640,
+    "alto": 1139
+  },
+  {
+    "_id": {
+      "$oid": "43570baee2806201e1f3a3f6"
+    },
+    "ruta_archivo": "data/imagenes/semana_santa_popayan.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Semana_santa_Popayan_2016.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Semana_santa_Popayan_2016.jpg/960px-Semana_santa_Popayan_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Diego Mera",
+    "descripcion": "Semana Santa en Popayán. Salida procesional de la iglesia de San Francisco (Popayán Colombia) año 2016. Imagen de Maria Magdalena (imagen española siglo XVIII)",
+    "etiquetas": [
+      "semana santa en popayán",
+      "popayán",
+      "colombia",
+      "evento"
+    ],
+    "id_ciudad": {
+      "$oid": "b15a03daf675ad44af1521db"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "Semana santa Popayan 2016.jpg",
+    "ancho": 640,
+    "alto": 853
+  },
+  {
+    "_id": {
+      "$oid": "a416368fa037b52068fd62b6"
+    },
+    "ruta_archivo": "data/imagenes/tierradentro.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Tombs_in_Tierra_Dentro.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Tombs_in_Tierra_Dentro.jpg/960px-Tombs_in_Tierra_Dentro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 2.0",
+    "autor": "inyucho",
+    "descripcion": "Parque Arqueológico Nacional de Tierradentro. Tumba Tierradentro. Colombia Tombs in Tierra Dentro",
+    "etiquetas": [
+      "parque arqueológico nacional de tierradentro",
+      "popayán",
+      "colombia",
+      "otro"
+    ],
+    "id_ciudad": {
+      "$oid": "b15a03daf675ad44af1521db"
+    },
+    "id_lugar": {
+      "$oid": "607eea85e22c86e2e357324b"
+    },
+    "id_evento": null,
+    "archivo_original": "Tombs in Tierra Dentro.jpg",
+    "ancho": 640,
+    "alto": 480
+  },
+  {
+    "_id": {
+      "$oid": "cc85cbb58af8391ff54c3887"
+    },
+    "ruta_archivo": "data/imagenes/san_agustin_parque.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Puente_sobre_Fuente_del_Lavapatas,_Parque_Arqueol%C3%B3gico_de_San_Agust%C3%ADn.JPG",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Puente_sobre_Fuente_del_Lavapatas%2C_Parque_Arqueol%C3%B3gico_de_San_Agust%C3%ADn.JPG/960px-Puente_sobre_Fuente_del_Lavapatas%2C_Parque_Arqueol%C3%B3gico_de_San_Agust%C3%ADn.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Karolynaroca",
+    "descripcion": "Parque arqueológico de San Agustín. Puente sobre Fuente del Lavapatas, Parque Arqueológico de San Agustín",
+    "etiquetas": [
+      "parque arqueológico de san agustín",
+      "san agustín",
+      "colombia",
+      "otro"
+    ],
+    "id_ciudad": {
+      "$oid": "ed27f633b19909fa1c64e6b8"
+    },
+    "id_lugar": {
+      "$oid": "c0e856ae0b73241e4d1b6418"
+    },
+    "id_evento": null,
+    "archivo_original": "Puente sobre Fuente del Lavapatas, Parque Arqueológico de San Agustín.JPG",
+    "ancho": 640,
+    "alto": 480
+  },
+  {
+    "_id": {
+      "$oid": "8f23bc1ab67e5d0e967d4438"
+    },
+    "ruta_archivo": "data/imagenes/las_lajas.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Santuario_de_Las_Lajas,_Ipiales,_Colombia,_2015-07-21,_DD_21-23_HDR.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Santuario_de_Las_Lajas%2C_Ipiales%2C_Colombia%2C_2015-07-21%2C_DD_21-23_HDR.jpg/960px-Santuario_de_Las_Lajas%2C_Ipiales%2C_Colombia%2C_2015-07-21%2C_DD_21-23_HDR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Diego Delso",
+    "descripcion": "Santuario de Las Lajas. Las Lajas Sanctuary is a basilica church located in the southern Department of Nariño , municipality of Ipiales , Colombia. The place is a popular pilgrimage location since the apparition of the Virgin Mary in 1754. The first shrine was built by 1750 and was replaced by a bigger one in 1802 including a bridge over the canyon of the Guáitara River . The present temple, of Go",
+    "etiquetas": [
+      "santuario de las lajas",
+      "pasto",
+      "colombia",
+      "iglesia"
+    ],
+    "id_ciudad": {
+      "$oid": "3ddfd5d03d43d597f61ad568"
+    },
+    "id_lugar": {
+      "$oid": "18fbdadd9ca5341632106a8a"
+    },
+    "id_evento": null,
+    "archivo_original": "Santuario de Las Lajas, Ipiales, Colombia, 2015-07-21, DD 21-23 HDR.jpg",
+    "ancho": 640,
+    "alto": 446
+  },
+  {
+    "_id": {
+      "$oid": "9dcce2ab4d4bbd03bcd1652f"
+    },
+    "ruta_archivo": "data/imagenes/chicamocha.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Parque_Nacional_Chicamocha.jpg",
+    "url_descarga": "https://upload.wikimedia.org/wikipedia/commons/5/52/Parque_Nacional_Chicamocha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Docfon",
+    "descripcion": "Parque nacional del Chicamocha. Main entrance of Chicamocha National Park. Santander - Colombia",
+    "etiquetas": [
+      "parque nacional del chicamocha",
+      "bucaramanga",
+      "colombia",
+      "parque"
+    ],
+    "id_ciudad": {
+      "$oid": "c0914438ca32db36644413af"
+    },
+    "id_lugar": {
+      "$oid": "046d789363ecbf46ae5565de"
+    },
+    "id_evento": null,
+    "archivo_original": "Parque Nacional Chicamocha.jpg",
+    "ancho": 640,
+    "alto": 426
+  },
+  {
+    "_id": {
+      "$oid": "02684cb887eae224cb6fc07e"
+    },
+    "ruta_archivo": "data/imagenes/canon_chicamocha.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Ca%C3%B1on_del_Chicamocha.jpeg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Ca%C3%B1on_del_Chicamocha.jpeg/960px-Ca%C3%B1on_del_Chicamocha.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Docfon",
+    "descripcion": "Cañón del Chicamocha. Chicamocha Cannon. Near Chicamocha National Park - Colombia. South America",
+    "etiquetas": [
+      "cañón del chicamocha",
+      "bucaramanga",
+      "colombia",
+      "mirador"
+    ],
+    "id_ciudad": {
+      "$oid": "c0914438ca32db36644413af"
+    },
+    "id_lugar": {
+      "$oid": "dd273060022c4fab68ef501f"
+    },
+    "id_evento": null,
+    "archivo_original": "Cañon del Chicamocha.jpeg",
+    "ancho": 640,
+    "alto": 426
+  },
+  {
+    "_id": {
+      "$oid": "d1a13c6b4cefa84a3aadb41e"
+    },
+    "ruta_archivo": "data/imagenes/lago_tota.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Tota_Lake_8.JPG",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Tota_Lake_8.JPG/960px-Tota_Lake_8.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC0",
+    "autor": "Petruss",
+    "descripcion": "Lago de Tota. Tota Lake in Boyacá Departament, Colombia",
+    "etiquetas": [
+      "lago de tota",
+      "tunja",
+      "colombia",
+      "otro"
+    ],
+    "id_ciudad": {
+      "$oid": "a6319a9b318acb99c59dd669"
+    },
+    "id_lugar": {
+      "$oid": "ce2cef8f2f532725a1513bcf"
+    },
+    "id_evento": null,
+    "archivo_original": "Tota Lake 8.JPG",
+    "ancho": 640,
+    "alto": 480
+  },
+  {
+    "_id": {
+      "$oid": "0c10fa99d6f6d3e977488d5d"
+    },
+    "ruta_archivo": "data/imagenes/puente_boyaca.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Puente_Boyaca_Nov_09_2005.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Puente_Boyaca_Nov_09_2005.jpg/960px-Puente_Boyaca_Nov_09_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "Néstor Daza",
+    "descripcion": "Puente de Boyacá. Puente de Boyacá (Bridge of Boyaca) as of today. The original bridge was just a plattform to cross the river and its exact location is unknown.",
+    "etiquetas": [
+      "puente de boyacá",
+      "tunja",
+      "colombia",
+      "otro"
+    ],
+    "id_ciudad": {
+      "$oid": "a6319a9b318acb99c59dd669"
+    },
+    "id_lugar": {
+      "$oid": "089f05325619ed691717ffdf"
+    },
+    "id_evento": null,
+    "archivo_original": "Puente Boyaca Nov 09 2005.jpg",
+    "ancho": 640,
+    "alto": 480
+  },
+  {
+    "_id": {
+      "$oid": "4acb3518fd7f8b4ed701feec"
+    },
+    "ruta_archivo": "data/imagenes/cocuy.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Ritacuba_.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Ritacuba_.jpg/960px-Ritacuba_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Davemor",
+    "descripcion": "Parque nacional natural El Cocuy. Sierra Nevada de Güican",
+    "etiquetas": [
+      "parque nacional natural el cocuy",
+      "tunja",
+      "colombia",
+      "reserva_natural"
+    ],
+    "id_ciudad": {
+      "$oid": "a6319a9b318acb99c59dd669"
+    },
+    "id_lugar": {
+      "$oid": "7a329d30c81aac46f9d8f41b"
+    },
+    "id_evento": null,
+    "archivo_original": "Ritacuba .jpg",
+    "ancho": 640,
+    "alto": 427
+  },
+  {
+    "_id": {
+      "$oid": "d33503fb32ef549db1a7c6bb"
+    },
+    "ruta_archivo": "data/imagenes/amacayacu.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Riverguama1.jpg",
+    "url_descarga": "https://upload.wikimedia.org/wikipedia/commons/6/62/Riverguama1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Original uploader was Wagnermeier (Wagner Meier) at en.wikipedia",
+    "descripcion": "Parque nacional natural Amacayacu. Guamá River (a branch of the Amazon river discharging into the mouth of the Amazon at the city of Belém )",
+    "etiquetas": [
+      "parque nacional natural amacayacu",
+      "leticia",
+      "colombia",
+      "reserva_natural"
+    ],
+    "id_ciudad": {
+      "$oid": "52be7960a99a35b95e0c6ac4"
+    },
+    "id_lugar": {
+      "$oid": "30278411d4d8093ea317302e"
+    },
+    "id_evento": null,
+    "archivo_original": "Riverguama1.jpg",
+    "ancho": 640,
+    "alto": 480
+  },
+  {
+    "_id": {
+      "$oid": "baab7aa5d828af1979939c2b"
+    },
+    "ruta_archivo": "data/imagenes/bandeja_paisa.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Bandepaisabog.JPG",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Bandepaisabog.JPG/960px-Bandepaisabog.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Jdvillalobos",
+    "descripcion": "Bandeja paisa. bandeja paisa",
+    "etiquetas": [
+      "bandeja paisa",
+      "medellín",
+      "colombia",
+      "gastronomia"
+    ],
+    "id_ciudad": {
+      "$oid": "2fa9b258e11d8f03002d2b1d"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "Bandepaisabog.JPG",
+    "ancho": 640,
+    "alto": 480
+  },
+  {
+    "_id": {
+      "$oid": "4550d6c265a67a74c1e550bf"
+    },
+    "ruta_archivo": "data/imagenes/ajiaco.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Ajiaco.jpg",
+    "url_descarga": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Ajiaco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY-SA 2.0",
+    "autor": "Mauricio Giraldo from Bogotá, Colombia",
+    "descripcion": "Ajiaco. Ajiaco",
+    "etiquetas": [
+      "ajiaco",
+      "bogotá",
+      "colombia",
+      "gastronomia"
+    ],
+    "id_ciudad": {
+      "$oid": "c8d2f280ffa98f8618d49191"
+    },
+    "id_lugar": null,
+    "id_evento": null,
+    "archivo_original": "Ajiaco.jpg",
+    "ancho": 640,
+    "alto": 480
+  },
+  {
+    "_id": {
+      "$oid": "a4a497b19afc04b103960c74"
+    },
+    "ruta_archivo": "data/imagenes/torre_eiffel.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons_(cropped).jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Tour_Eiffel_Wikimedia_Commons_%28cropped%29.jpg/960px-Tour_Eiffel_Wikimedia_Commons_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "Benh LIEU SONG",
+    "descripcion": "Torre Eiffel. Eiffel Tower, Paris France",
+    "etiquetas": [
+      "torre eiffel",
+      "parís",
+      "francia",
+      "otro"
+    ],
+    "id_ciudad": {
+      "$oid": "a8929a2827ccca0cf35b6b47"
+    },
+    "id_lugar": {
+      "$oid": "e0a495b33ac00c54eca22a5c"
+    },
+    "id_evento": null,
+    "archivo_original": "Tour Eiffel Wikimedia Commons (cropped).jpg",
+    "ancho": 640,
+    "alto": 1066
+  },
+  {
+    "_id": {
+      "$oid": "fb53790bd88be807cc9fe7cd"
+    },
+    "ruta_archivo": "data/imagenes/louvre.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Louvre_Museum_Wikimedia_Commons.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Louvre_Museum_Wikimedia_Commons.jpg/960px-Louvre_Museum_Wikimedia_Commons.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Benh LIEU SONG ( Flickr )",
+    "descripcion": "Museo del Louvre. Courtyard of the Museum of Louvre , and its pyramid.",
+    "etiquetas": [
+      "museo del louvre",
+      "parís",
+      "francia",
+      "museo"
+    ],
+    "id_ciudad": {
+      "$oid": "a8929a2827ccca0cf35b6b47"
+    },
+    "id_lugar": {
+      "$oid": "79d80a591d38fbf2ba05b2d1"
+    },
+    "id_evento": null,
+    "archivo_original": "Louvre Museum Wikimedia Commons.jpg",
+    "ancho": 640,
+    "alto": 269
+  },
+  {
+    "_id": {
+      "$oid": "12a596d416542ae7d645fed3"
+    },
+    "ruta_archivo": "data/imagenes/notre_dame.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris_2013-07-24.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Notre-Dame_de_Paris_2013-07-24.jpg/960px-Notre-Dame_de_Paris_2013-07-24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "P e z i",
+    "descripcion": "Catedral de Notre Dame de París. Cathedral Notre Dame de Paris, West view, Paris, France",
+    "etiquetas": [
+      "catedral de notre dame de parís",
+      "parís",
+      "francia",
+      "iglesia"
+    ],
+    "id_ciudad": {
+      "$oid": "a8929a2827ccca0cf35b6b47"
+    },
+    "id_lugar": {
+      "$oid": "9761d89bed4df08b4eb2121f"
+    },
+    "id_evento": null,
+    "archivo_original": "Notre-Dame de Paris 2013-07-24.jpg",
+    "ancho": 640,
+    "alto": 864
+  },
+  {
+    "_id": {
+      "$oid": "431632ae112ad1a19612bcae"
+    },
+    "ruta_archivo": "data/imagenes/coliseo.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Europe_Day_2024_-_53718129954.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Europe_Day_2024_-_53718129954.jpg/960px-Europe_Day_2024_-_53718129954.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY 2.0",
+    "autor": "European Parliament",
+    "descripcion": "Coliseo. A file from the European Parliament Flickr stream",
+    "etiquetas": [
+      "coliseo",
+      "roma",
+      "italia",
+      "otro"
+    ],
+    "id_ciudad": {
+      "$oid": "3245769271279a862632de06"
+    },
+    "id_lugar": {
+      "$oid": "171a96a046bdb6c94c4413bb"
+    },
+    "id_evento": null,
+    "archivo_original": "Europe Day 2024 - 53718129954.jpg",
+    "ancho": 640,
+    "alto": 491
+  },
+  {
+    "_id": {
+      "$oid": "6a8c4885b3cdcaec87ba4a55"
+    },
+    "ruta_archivo": "data/imagenes/fontana_trevi.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Trevi_Fountain_-_Roma.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Trevi_Fountain_-_Roma.jpg/960px-Trevi_Fountain_-_Roma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "NikonZ7II",
+    "descripcion": "Fontana di Trevi. Trevi Fountain, Rome",
+    "etiquetas": [
+      "fontana di trevi",
+      "roma",
+      "italia",
+      "otro"
+    ],
+    "id_ciudad": {
+      "$oid": "3245769271279a862632de06"
+    },
+    "id_lugar": {
+      "$oid": "5bec0eee63337c49567db11f"
+    },
+    "id_evento": null,
+    "archivo_original": "Trevi Fountain - Roma.jpg",
+    "ancho": 640,
+    "alto": 347
+  },
+  {
+    "_id": {
+      "$oid": "7f6170f27c9017137756215c"
+    },
+    "ruta_archivo": "data/imagenes/basilica_san_pedro.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Saint_Peter%27s_Basilica_facade,_Rome,_Italy.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Saint_Peter%27s_Basilica_facade%2C_Rome%2C_Italy.jpg/960px-Saint_Peter%27s_Basilica_facade%2C_Rome%2C_Italy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC0",
+    "autor": "Jebulon",
+    "descripcion": "Basílica de San Pedro. Facing Saint Peter's basilica, Rome, Italy, Vatican City.",
+    "etiquetas": [
+      "basílica de san pedro",
+      "roma",
+      "italia",
+      "iglesia"
+    ],
+    "id_ciudad": {
+      "$oid": "3245769271279a862632de06"
+    },
+    "id_lugar": {
+      "$oid": "fba433eeef9c80a4df92dedf"
+    },
+    "id_evento": null,
+    "archivo_original": "Saint Peter's Basilica facade, Rome, Italy.jpg",
+    "ancho": 640,
+    "alto": 426
+  },
+  {
+    "_id": {
+      "$oid": "da3cde0f9e0c8acf8a508c26"
+    },
+    "ruta_archivo": "data/imagenes/estatua_libertad.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty_7.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Statue_of_Liberty_7.jpg/960px-Statue_of_Liberty_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Public domain",
+    "autor": "Elcobbola",
+    "descripcion": "Estatua de la Libertad. Statue of Liberty",
+    "etiquetas": [
+      "estatua de la libertad",
+      "nueva york",
+      "estados unidos",
+      "otro"
+    ],
+    "id_ciudad": {
+      "$oid": "527b29cea659c8e72fa4539c"
+    },
+    "id_lugar": {
+      "$oid": "8b4a2c5700626dd235c99d69"
+    },
+    "id_evento": null,
+    "archivo_original": "Statue of Liberty 7.jpg",
+    "ancho": 640,
+    "alto": 884
+  },
+  {
+    "_id": {
+      "$oid": "d94fcb6909ebd3986e0a5dc2"
+    },
+    "ruta_archivo": "data/imagenes/central_park.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Manhattan02_ST_07_crop.JPG",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Manhattan02_ST_07_crop.JPG/960px-Manhattan02_ST_07_crop.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "Attribution",
+    "autor": "This file is a work by Ester Inbar ( user:ST or he:user:ST ). More of my work can be found in Category:Files by User:ST . If you use my work outside Wikimedia I would appreciate being notified and referred to site where used here .; cropped by Beyond My Ken ( talk ) 05:01, 3 June 2016 (UTC)",
+    "descripcion": "Central Park. Central park , Manhattan , New York city , New York. An aerial view from west. North Meadow, Jacqueline Kennedy Onassis Reservoir, The Lake and Sheep Meadow.",
+    "etiquetas": [
+      "central park",
+      "nueva york",
+      "estados unidos",
+      "parque"
+    ],
+    "id_ciudad": {
+      "$oid": "527b29cea659c8e72fa4539c"
+    },
+    "id_lugar": {
+      "$oid": "384e04938852cd7ff220fad3"
+    },
+    "id_evento": null,
+    "archivo_original": "Manhattan02 ST 07 crop.JPG",
+    "ancho": 640,
+    "alto": 405
+  },
+  {
+    "_id": {
+      "$oid": "01342f64959da48268ebf7a9"
+    },
+    "ruta_archivo": "data/imagenes/museo_met.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Metropolitan_Museum_of_Art_(The_Met)_-_Central_Park,_NYC.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Metropolitan_Museum_of_Art_%28The_Met%29_-_Central_Park%2C_NYC.jpg/960px-Metropolitan_Museum_of_Art_%28The_Met%29_-_Central_Park%2C_NYC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 2.0",
+    "autor": "Hugo Schneider",
+    "descripcion": "Museo Metropolitano de Arte. The Metropolitan Museum of Art (The Met) entrance façade in Upper East Side, Manhattan, New York City",
+    "etiquetas": [
+      "museo metropolitano de arte",
+      "nueva york",
+      "estados unidos",
+      "museo"
+    ],
+    "id_ciudad": {
+      "$oid": "527b29cea659c8e72fa4539c"
+    },
+    "id_lugar": {
+      "$oid": "92de27ecf53058606229992d"
+    },
+    "id_evento": null,
+    "archivo_original": "Metropolitan Museum of Art (The Met) - Central Park, NYC.jpg",
+    "ancho": 640,
+    "alto": 357
+  },
+  {
+    "_id": {
+      "$oid": "7eb863bf89e6bea3b2d05e08"
+    },
+    "ruta_archivo": "data/imagenes/sensoji.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Sensoji_2023.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Sensoji_2023.jpg/960px-Sensoji_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC0",
+    "autor": "Akonnchiroll",
+    "descripcion": "Sensō-ji. Sensoji Main Hall in November 2023",
+    "etiquetas": [
+      "sensō-ji",
+      "tokio",
+      "japón",
+      "otro"
+    ],
+    "id_ciudad": {
+      "$oid": "8d93935f3f3e1e684ddc15b7"
+    },
+    "id_lugar": {
+      "$oid": "f262775adbbc4f458e8cfb59"
+    },
+    "id_evento": null,
+    "archivo_original": "Sensoji 2023.jpg",
+    "ancho": 640,
+    "alto": 457
+  },
+  {
+    "_id": {
+      "$oid": "88b13af6e978dcaae33df174"
+    },
+    "ruta_archivo": "data/imagenes/zocalo.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:MX_MM_PANOR%C3%81MICAS_DESFILE_Z%C3%93CALO.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/MX_MM_PANOR%C3%81MICAS_DESFILE_Z%C3%93CALO.jpg/960px-MX_MM_PANOR%C3%81MICAS_DESFILE_Z%C3%93CALO.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 2.0",
+    "autor": "Secretaría de Cultura Ciudad de México",
+    "descripcion": "Plaza de la Constitución (Ciudad de México). Sábado 28 de octubre de 2017Inicio del desfile de la Celebración de Muertos 2017, que partió de la Estela de Luz hacía el Zócalo de la Ciudad de México. Con la presencia de Miguel Ángel Mancera Espinosa, jefe de Gobierno de la Ciudad de México, Eduardo Vázquez Martín, Secretario de Cultura de la Ciudad de México y Enrique de la Madrid Cordero, Secretari",
+    "etiquetas": [
+      "plaza de la constitución",
+      "ciudad de méxico",
+      "méxico",
+      "plaza"
+    ],
+    "id_ciudad": {
+      "$oid": "c7ade2b308e67f68f9216ae5"
+    },
+    "id_lugar": {
+      "$oid": "d141a390eed4ae1dbc7d5dca"
+    },
+    "id_evento": null,
+    "archivo_original": "MX MM PANORÁMICAS DESFILE ZÓCALO.jpg",
+    "ancho": 640,
+    "alto": 427
+  },
+  {
+    "_id": {
+      "$oid": "39e5a98091d8bd73afb99703"
+    },
+    "ruta_archivo": "data/imagenes/museo_antropologia.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Musee_National_Anthropologie-Entree.jpg",
+    "url_descarga": "https://upload.wikimedia.org/wikipedia/commons/9/94/Musee_National_Anthropologie-Entree.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "kornemuz",
+    "descripcion": "Museo Nacional de Antropología (México). Entry of the National Museum of Anthropology",
+    "etiquetas": [
+      "museo nacional de antropología",
+      "ciudad de méxico",
+      "méxico",
+      "museo"
+    ],
+    "id_ciudad": {
+      "$oid": "c7ade2b308e67f68f9216ae5"
+    },
+    "id_lugar": {
+      "$oid": "2f93bcb1ee9a41fe88c9ac79"
+    },
+    "id_evento": null,
+    "archivo_original": "Musee National Anthropologie-Entree.jpg",
+    "ancho": 640,
+    "alto": 480
+  },
+  {
+    "_id": {
+      "$oid": "bd77ed04c0e812e11901ddc3"
+    },
+    "ruta_archivo": "data/imagenes/teotihuacan.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:ZA77_Teotihuac%C3%A1n_edo_de_mex_Herberto_de_la_rosa.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/ZA77_Teotihuac%C3%A1n_edo_de_mex_Herberto_de_la_rosa.jpg/960px-ZA77_Teotihuac%C3%A1n_edo_de_mex_Herberto_de_la_rosa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Hdlrosa",
+    "descripcion": "Teotihuacán. This is a photo of a monument in Mexico, identified by ID",
+    "etiquetas": [
+      "teotihuacán",
+      "ciudad de méxico",
+      "méxico",
+      "otro"
+    ],
+    "id_ciudad": {
+      "$oid": "c7ade2b308e67f68f9216ae5"
+    },
+    "id_lugar": {
+      "$oid": "51816d8c1486b0c0c615e8aa"
+    },
+    "id_evento": null,
+    "archivo_original": "ZA77 Teotihuacán edo de mex Herberto de la rosa.jpg",
+    "ancho": 640,
+    "alto": 426
+  },
+  {
+    "_id": {
+      "$oid": "4a76dd671387113caab62d67"
+    },
+    "ruta_archivo": "data/imagenes/machu_picchu.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Peru_(2018).jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Machu_Picchu%2C_Peru_%282018%29.jpg/960px-Machu_Picchu%2C_Peru_%282018%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 2.0",
+    "autor": "Zielonamapa.pl",
+    "descripcion": "Machu Picchu. If you want to use this image on your website please credit to zielonamapa.pl with a „do-follow” attribute. Please be respectful to my terms and conditions.",
+    "etiquetas": [
+      "machu picchu",
+      "cusco",
+      "perú",
+      "otro"
+    ],
+    "id_ciudad": {
+      "$oid": "3da216b569649c2f6f25fb19"
+    },
+    "id_lugar": {
+      "$oid": "5e29f899db5fe524c7348b9c"
+    },
+    "id_evento": null,
+    "archivo_original": "Machu Picchu, Peru (2018).jpg",
+    "ancho": 640,
+    "alto": 480
+  },
+  {
+    "_id": {
+      "$oid": "647d8df48fe0a553d052799a"
+    },
+    "ruta_archivo": "data/imagenes/sacsayhuaman.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Sacsayhuam%C3%A1n,_Cusco,_Per%C3%BA,_2015-07-31,_DD_01.JPG",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Sacsayhuam%C3%A1n%2C_Cusco%2C_Per%C3%BA%2C_2015-07-31%2C_DD_01.JPG/960px-Sacsayhuam%C3%A1n%2C_Cusco%2C_Per%C3%BA%2C_2015-07-31%2C_DD_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Diego Delso",
+    "descripcion": "Sacsayhuamán. Sacsayhuamán, Cusco, Peru",
+    "etiquetas": [
+      "sacsayhuamán",
+      "cusco",
+      "perú",
+      "otro"
+    ],
+    "id_ciudad": {
+      "$oid": "3da216b569649c2f6f25fb19"
+    },
+    "id_lugar": {
+      "$oid": "0d2f77abdbf1d3c58a350dc9"
+    },
+    "id_evento": null,
+    "archivo_original": "Sacsayhuamán, Cusco, Perú, 2015-07-31, DD 01.JPG",
+    "ancho": 640,
+    "alto": 354
+  },
+  {
+    "_id": {
+      "$oid": "f7970db47235d62632d47485"
+    },
+    "ruta_archivo": "data/imagenes/cristo_redentor.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Christ_the_Redeemer_-_Cristo_Redentor.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Christ_the_Redeemer_-_Cristo_Redentor.jpg/960px-Christ_the_Redeemer_-_Cristo_Redentor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0 de",
+    "autor": "Arne Müseler",
+    "descripcion": "Cristo Redentor. Cristo Redentor, Rio de Janeiro, Brasil",
+    "etiquetas": [
+      "cristo redentor",
+      "río de janeiro",
+      "brasil",
+      "mirador"
+    ],
+    "id_ciudad": {
+      "$oid": "1bad3dc061424c378d5b8460"
+    },
+    "id_lugar": {
+      "$oid": "cf6917d3a3a81c2d1748dc90"
+    },
+    "id_evento": null,
+    "archivo_original": "Christ the Redeemer - Cristo Redentor.jpg",
+    "ancho": 640,
+    "alto": 960
+  },
+  {
+    "_id": {
+      "$oid": "658cc8a1c281657ac0c7dad5"
+    },
+    "ruta_archivo": "data/imagenes/pan_de_azucar.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:P%C3%A3o_de_A%C3%A7ucar_-_Sugarloaf_Mountain_-_Zuckerhut_-_2022.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/P%C3%A3o_de_A%C3%A7ucar_-_Sugarloaf_Mountain_-_Zuckerhut_-_2022.jpg/960px-P%C3%A3o_de_A%C3%A7ucar_-_Sugarloaf_Mountain_-_Zuckerhut_-_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0 de",
+    "autor": "Arne Müseler",
+    "descripcion": "Pan de Azúcar (Brasil). Sugarloaf Mountain, Rio de Janeiro, Brasil",
+    "etiquetas": [
+      "pan de azúcar",
+      "río de janeiro",
+      "brasil",
+      "mirador"
+    ],
+    "id_ciudad": {
+      "$oid": "1bad3dc061424c378d5b8460"
+    },
+    "id_lugar": {
+      "$oid": "0ec6ae2a973467ca83bef26e"
+    },
+    "id_evento": null,
+    "archivo_original": "Pão de Açucar - Sugarloaf Mountain - Zuckerhut - 2022.jpg",
+    "ancho": 640,
+    "alto": 360
+  },
+  {
+    "_id": {
+      "$oid": "b3234b91700c44cd1732bf30"
+    },
+    "ruta_archivo": "data/imagenes/sagrada_familia.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:SF_octubre_26.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/SF_octubre_26.jpg/960px-SF_octubre_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Canaan",
+    "descripcion": "Templo Expiatorio de la Sagrada Familia. Sagrada Familia",
+    "etiquetas": [
+      "templo expiatorio de la sagrada familia",
+      "barcelona",
+      "españa",
+      "iglesia"
+    ],
+    "id_ciudad": {
+      "$oid": "bff592e6363bbf7c5b00d8d4"
+    },
+    "id_lugar": {
+      "$oid": "73fb2b62a0b9b1c386135842"
+    },
+    "id_evento": null,
+    "archivo_original": "SF octubre 26.jpg",
+    "ancho": 640,
+    "alto": 448
+  },
+  {
+    "_id": {
+      "$oid": "a4f4e212f2417712fcb8642b"
+    },
+    "ruta_archivo": "data/imagenes/park_guell.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:G%C3%BCell_BCN_edited.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/G%C3%BCell_BCN_edited.jpg/960px-G%C3%BCell_BCN_edited.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 4.0",
+    "autor": "Canaan",
+    "descripcion": "Parque Güell. Escalinata del parque Güell",
+    "etiquetas": [
+      "parque güell",
+      "barcelona",
+      "españa",
+      "parque"
+    ],
+    "id_ciudad": {
+      "$oid": "bff592e6363bbf7c5b00d8d4"
+    },
+    "id_lugar": {
+      "$oid": "6282a34590316e61f44fbb1c"
+    },
+    "id_evento": null,
+    "archivo_original": "Güell BCN edited.jpg",
+    "ancho": 640,
+    "alto": 427
+  },
+  {
+    "_id": {
+      "$oid": "afc1e32bfeca60409f5095a2"
+    },
+    "ruta_archivo": "data/imagenes/santa_sofia.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Mars_2013.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Hagia_Sophia_Mars_2013.jpg/960px-Hagia_Sophia_Mars_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Arild Vågen",
+    "descripcion": "Santa Sofía. Hagia Sophia",
+    "etiquetas": [
+      "santa sofía",
+      "estambul",
+      "turquía",
+      "iglesia"
+    ],
+    "id_ciudad": {
+      "$oid": "cf6445a0c65fec77ca5a0d6c"
+    },
+    "id_lugar": {
+      "$oid": "5d2da538520f26a50e36231b"
+    },
+    "id_evento": null,
+    "archivo_original": "Hagia Sophia Mars 2013.jpg",
+    "ancho": 640,
+    "alto": 427
+  },
+  {
+    "_id": {
+      "$oid": "9042626be6ad83853c5e69f7"
+    },
+    "ruta_archivo": "data/imagenes/mezquita_azul.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:Exterior_of_Sultan_Ahmed_I_Mosque_in_Istanbul,_Turkey_002.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Exterior_of_Sultan_Ahmed_I_Mosque_in_Istanbul%2C_Turkey_002.jpg/960px-Exterior_of_Sultan_Ahmed_I_Mosque_in_Istanbul%2C_Turkey_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 3.0",
+    "autor": "Moonik",
+    "descripcion": "Mezquita Azul. View of Blue Mosque in Istanbul , Turkey .",
+    "etiquetas": [
+      "mezquita azul",
+      "estambul",
+      "turquía",
+      "otro"
+    ],
+    "id_ciudad": {
+      "$oid": "cf6445a0c65fec77ca5a0d6c"
+    },
+    "id_lugar": {
+      "$oid": "aab01e323bcc9266ef899cb5"
+    },
+    "id_evento": null,
+    "archivo_original": "Exterior of Sultan Ahmed I Mosque in Istanbul, Turkey 002.jpg",
+    "ancho": 640,
+    "alto": 418
+  },
+  {
+    "_id": {
+      "$oid": "6efc9a4f3fd6a6b52b531b9a"
+    },
+    "ruta_archivo": "data/imagenes/piramides_giza.jpg",
+    "url_origen": "https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids-2.jpg",
+    "url_descarga": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/All_Gizah_Pyramids-2.jpg/960px-All_Gizah_Pyramids-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licencia": "CC BY-SA 2.0",
+    "autor": "Ricardo Liberato",
+    "descripcion": "Necrópolis de Guiza. All Gizah Pyramids in one shot.",
+    "etiquetas": [
+      "necrópolis de guiza",
+      "el cairo",
+      "egipto",
+      "otro"
+    ],
+    "id_ciudad": {
+      "$oid": "01f1ae4dded4e3a6cb72d792"
+    },
+    "id_lugar": {
+      "$oid": "4ebe34514be45eed89e435ac"
+    },
+    "id_evento": null,
+    "archivo_original": "All Gizah Pyramids-2.jpg",
+    "ancho": 640,
+    "alto": 336
+  }
+]

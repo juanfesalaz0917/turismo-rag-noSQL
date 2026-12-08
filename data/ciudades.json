@@ -1,0 +1,648 @@
+[
+  {
+    "_id": {
+      "$oid": "c8d2f280ffa98f8618d49191"
+    },
+    "nombre": "Bogotá",
+    "departamento": "Bogotá D.C.",
+    "pais": "Colombia",
+    "descripcion": "Bogotá, oficialmente Bogotá, Distrito Capital (antiguamente conocida como Santafé de Bogotá), es la capital de la República de Colombia y del departamento de Cundinamarca. Está administrada como distrito capital, y goza de autonomía para la gestión de sus intereses dentro de los límites de la Constitución y la ley. A diferencia de los demás distritos de Colombia, Bogotá es una entidad territorial de primer orden, con las atribuciones administrativas que la ley confiere a los departamentos.",
+    "fecha_actualizacion": {
+      "$date": "2026-12-08T02:43:41.360Z"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -74.08175,
+        4.60971
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "2fa9b258e11d8f03002d2b1d"
+    },
+    "nombre": "Medellín",
+    "departamento": "Antioquia",
+    "pais": "Colombia",
+    "descripcion": "Medellín, oficialmente Medellín, Distrito Especial de Ciencia, Tecnología e Innovación, es la capital del departamento de Antioquia, Colombia. Está ubicada en la parte más ancha de la región natural conocida como Valle de Aburrá, en la cordillera central de los Andes. Se extiende por ambas orillas del río Medellín, que la atraviesa de sur a norte, y es el municipio principal del área metropolitana del Valle de Aburrá. Es la ciudad más poblada del departamento y la segunda más poblada del país después de Bogotá.",
+    "fecha_actualizacion": {
+      "$date": "2026-12-08T02:43:41.360Z"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -75.5675845,
+        6.25020015
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "666823ec4a4be12bd136c100"
+    },
+    "nombre": "Cartagena de Indias",
+    "departamento": "Bolívar",
+    "pais": "Colombia",
+    "descripcion": "Cartagena de Indias, oficialmente Distrito Turístico y Cultural de Cartagena de Indias (abreviado como Cartagena de Indias, D. T. y C.) o simplemente Cartagena, es la capital del departamento de Bolívar, en Colombia, desde 1991. Ubicada a orillas del mar Caribe.  Fue fundada el 1 de junio de 1533 por Pedro de Heredia. Su centro histórico, llamado «Ciudad Amurallada», fue declarado Patrimonio Nacional de Colombia en 1959 y por la UNESCO como Patrimonio de la Humanidad en 1984.",
+    "fecha_actualizacion": {
+      "$date": "2026-12-08T02:43:41.360Z"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -75.52527778,
+        10.42361111
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "5a29ffd11f9e2d6fb5afe46b"
+    },
+    "nombre": "Cali",
+    "departamento": "Valle del Cauca",
+    "pais": "Colombia",
+    "descripcion": "Cali, oficialmente Santiago de Cali, es un distrito de Colombia y capital del departamento de Valle del Cauca. Es la tercera ciudad más poblada y el tercer centro económico de Colombia.\nEstá ubicada en la región Sur del Valle del Cauca. Geográficamente, la ciudad se ubica en el valle del río Cauca, formado por la cordillera occidental y la cordillera central de la Región Andina, con una altitud promedio de 1000 m s. n. m.",
+    "fecha_actualizacion": {
+      "$date": "2026-12-08T02:43:41.360Z"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -76.51972222,
+        3.44
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "8e21b20e4a1aebe913867abb"
+    },
+    "nombre": "Barranquilla",
+    "departamento": "Atlántico",
+    "pais": "Colombia",
+    "descripcion": "Barranquilla (oficialmente Distrito Especial, Industrial y Portuario de Barranquilla) es la capital del departamento del Atlántico, Colombia. Está ubicada sobre la margen occidental del río Magdalena a 7,5 km de su desembocadura en el mar Caribe. En 1993 fue organizada constitucionalmente en distrito especial, industrial y portuario.",
+    "fecha_actualizacion": {
+      "$date": "2026-12-08T02:43:41.360Z"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -74.80194444,
+        10.98333333
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "7d76574035ec847342e86e2a"
+    },
+    "nombre": "Santa Marta",
+    "departamento": "Magdalena",
+    "pais": "Colombia",
+    "descripcion": "Santa Marta (Spanish pronunciation: [ˌsanta ˈmaɾta]), officially the Distrito Turístico, Cultural e Histórico de Santa Marta (English: Historic, Cultural & Tourist District of Santa Marta), is a port city on the coast of the Caribbean Sea in northern Colombia. It is renowned in Latin American as the place of death of Simón Bolívar.\nSanta Marta is the capital of Magdalena Department and the fourth-largest urban city of the Caribbean Region of Colombia, after Barranquilla, Cartagena, and Soledad.",
+    "fecha_actualizacion": {
+      "$date": "2026-12-08T02:43:41.360Z"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -74.20527778,
+        11.24194444
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "c0914438ca32db36644413af"
+    },
+    "nombre": "Bucaramanga",
+    "departamento": "Santander",
+    "pais": "Colombia",
+    "descripcion": "Bucaramanga () es un municipio colombiano, capital del departamento de Santander. Está ubicada al nororiente del país sobre la Cordillera Oriental, una rama de la cordillera de los Andes, a orillas del río de Oro. Bucaramanga cuenta con 625 114 habitantes y, junto con Floridablanca, Girón y Piedecuesta, conforma el área metropolitana de Bucaramanga con un total de 1 304 288 habitantes, siendo la quinta aglomeración urbana más poblada del país.",
+    "fecha_actualizacion": {
+      "$date": "2026-12-08T02:43:41.360Z"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -73.11611111,
+        7.11861111
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "0924dfebdfa0db30c9b488c5"
+    },
+    "nombre": "Pereira",
+    "departamento": "Risaralda",
+    "pais": "Colombia",
+    "descripcion": "Pereira es un municipio colombiano, capital del departamento de Risaralda. Es la ciudad más poblada de la región del Eje Cafetero, integra el Área Metropolitana de Centro Occidente junto con los municipios de Dosquebradas y La Virginia. Está ubicada en la región centro-occidente del país, en el valle del río Otún en la Cordillera Central de los Andes colombianos.\nComo capital del departamento de Risaralda, Pereira alberga las sedes de la Gobernación de Risaralda, la Asamblea Departamental, el Tribunal Departamental, el Área Metropolitana y la Fiscalía General.",
+    "fecha_actualizacion": {
+      "$date": "2026-12-08T02:43:41.360Z"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -75.69472222,
+        4.81444444
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "648f7f327bc3095c31b76ef0"
+    },
+    "nombre": "Manizales",
+    "departamento": "Caldas",
+    "pais": "Colombia",
+    "descripcion": "Manizales es un municipio colombiano, capital del departamento de Caldas. Está ubicada en el centro occidente de Colombia en la región paisa, haciendo parte del Eje Cafetero, sobre la Cordillera Central de los Andes y cerca del Nevado del Ruiz. Tiene una población de 475 690 habitantes (2026) y hace parte del Área metropolitana Centro Sur de Caldas junto con Neira, Palestina y Villamaría, siendo la región más poblada y competitiva del departamento con un aporte del 68 % de su PIB total.",
+    "fecha_actualizacion": {
+      "$date": "2026-12-08T02:43:41.360Z"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -75.51,
+        5.0675
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "e71cdf18c07a7894c5704d1a"
+    },
+    "nombre": "Armenia",
+    "departamento": "Quindío",
+    "pais": "Colombia",
+    "descripcion": "Armenia es un municipio colombiano, capital del departamento del Quindío y núcleo económico de su área metropolitana. Es una de las principales ciudades del Eje Cafetero Colombiano, la Región Paisa y el Paisaje Cultural Cafetero. Fue fundada por una junta exploradora liderada por Jesús María Ocampo el 14 de octubre de 1889 durante la colonización antioqueña, basando su economía en la agricultura, principalmente cultivos de café y plátano.",
+    "fecha_actualizacion": {
+      "$date": "2026-12-08T02:43:41.360Z"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -75.6725,
+        4.53888889
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "1f2de29727369661ce496ce0"
+    },
+    "nombre": "San Andrés",
+    "departamento": "San Andrés y Providencia",
+    "pais": "Colombia",
+    "descripcion": "San Andrés, conocido localmente como North End o Sector del Centro es un centro poblado de la área no municipalizada de San Andrés Isla, que funge como capital administrativa y comercial del departamento colombiano de San Andrés, Providencia y Santa Catalina.\nEste centro urbano surge como capital de facto del departamento, ya que en su organización política no cuenta con un alcalde, ya que todo es administrado directamente por el gobernador.\nNorth End está situado en el extremo norte de la isla de San Andrés, en el Mar Caribe.",
+    "fecha_actualizacion": {
+      "$date": "2026-12-08T02:43:41.360Z"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -81.70055556,
+        12.58472222
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "864f0967d5f1a22c46893c52"
+    },
+    "nombre": "Villa de Leyva",
+    "departamento": "Boyacá",
+    "pais": "Colombia",
+    "descripcion": "Villa de Leyva es un municipio colombiano ubicado en la provincia de Ricaurte del departamento de Boyacá. Está ubicado a 40 km al occidente de Tunja, capital del departamento, y a 165 km de Bogotá, capital del país. Fue fundado en 1572 con el nombre de Villa de Santa María de Leyva, reconocido como monumento nacional en 1954, Pueblo Patrimonio en 2010, y está en la lista tentativa de sitios Patrimonio de la Humanidad de UNESCO.\nSe caracteriza por conservar una arquitectura de estilo colonial, por la variedad de sus paisajes rurales que van desde la zona de páramo, con sus nacimientos y…",
+    "fecha_actualizacion": {
+      "$date": "2026-12-08T02:43:41.360Z"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -73.52555556,
+        5.63305556
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "b15a03daf675ad44af1521db"
+    },
+    "nombre": "Popayán",
+    "departamento": "Cauca",
+    "pais": "Colombia",
+    "descripcion": "Asunción de Popayán es un municipio colombiano y la capital del departamento del Cauca. Se encuentra localizado en el Valle de Pubenza, entre la Cordillera Occidental y Central al suroccidente del país. Su extensión territorial es de 512 km², su altitud media es de 1760 m sobre el nivel del mar, su precipitación media anual de 1941 mm, su temperatura promedio de 14/19 °C y distancia aproximada de 600 km a Bogotá, capital de Colombia.\nEs una de las ciudades más antiguas y mejor conservadas de América, lo que se ve reflejado en su arquitectura y tradiciones religiosas, reconocida por su…",
+    "fecha_actualizacion": {
+      "$date": "2026-12-08T02:43:41.360Z"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -76.60916667,
+        2.45416667
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "57176be9854c06cd7c427806"
+    },
+    "nombre": "Santa Cruz de Mompox",
+    "departamento": "Bolívar",
+    "pais": "Colombia",
+    "descripcion": "Santa Cruz de Mompós o Mompox es un distrito de Colombia, en el departamento de Bolívar. En mérito del estado de conservación de su centro histórico fue declarada Monumento Nacional en 1959 y Patrimonio de la Humanidad por las Unesco en 1995. Su cabecera municipal está a 248 km de Cartagena de Indias. Hace parte de la Red de pueblos patrimonio de Colombia.\nFue declarado por ley de la república 1875 de 2017 como Distrito especial, turístico, histórico y cultural.",
+    "fecha_actualizacion": {
+      "$date": "2026-12-08T02:43:41.360Z"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -74.425,
+        9.23944444
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "52be7960a99a35b95e0c6ac4"
+    },
+    "nombre": "Leticia",
+    "departamento": "Amazonas",
+    "pais": "Colombia",
+    "descripcion": "Leticia es un municipio fronterizo colombiano, es la capital del departamento del Amazonas. Se encuentra localizado en el extremo sur del país sobre las márgenes del río Amazonas, al sur del área no municipalizada de Tarapacá y al oriente del municipio de Puerto Nariño. Su extensión territorial es de 5968 km², su altura de 82 metros sobre el nivel del mar y su temperatura media entre 25.º a 38 °C.\nSe ha consolidado como el principal destino turístico de selva del país, a pesar de estar alejada de los principales centros urbanos de Colombia, sin comunicación por carretera.",
+    "fecha_actualizacion": {
+      "$date": "2026-12-08T02:43:41.360Z"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -69.94111111,
+        -4.215
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "3ddfd5d03d43d597f61ad568"
+    },
+    "nombre": "Pasto",
+    "departamento": "Nariño",
+    "pais": "Colombia",
+    "descripcion": "Pasto, oficialmente San Juan de Pasto, es un municipio colombiano, capital del departamento de Nariño. Se ubica en el suroccidente de la nación, en la región Andina.\nFue el centro administrativo, militar, cultural y religioso de la región en la época virreinal. Durante el siglo xix, debido a la aguerrida defensa de la ciudad que protagonizaron sus habitantes en la Independencia de Colombia, se le conoció como «La Leona de los Andes».",
+    "fecha_actualizacion": {
+      "$date": "2026-12-08T02:43:41.360Z"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -77.27472222,
+        1.21
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "f1ade458166614ef3dd121ba"
+    },
+    "nombre": "Salento",
+    "departamento": "Quindío",
+    "pais": "Colombia",
+    "descripcion": "Salento es un municipio colombiano ubicado en el departamento del Quindío. Es conocido como el Municipio Padre del Quindío por ser el más antiguo de la región, y como la Cuna de la Palma de Cera, árbol nacional de Colombia.\nEl municipio es uno de los principales destinos turísticos del departamento, reconocido por sus paisajes naturales, su arquitectura colonial y su tradición cafetera.",
+    "fecha_actualizacion": {
+      "$date": "2026-12-08T02:43:41.360Z"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -75.57083333,
+        4.63722222
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "28d46a4d750dc6ddc2605990"
+    },
+    "nombre": "Barichara",
+    "departamento": "Santander",
+    "pais": "Colombia",
+    "descripcion": "Barichara es un municipio colombiano ubicado en el departamento de Santander, en la provincia de Guanentá. Es reconocido por la conservación de su arquitectura colonial de finales del siglo xviii. Su centro histórico fue declarado Monumento Nacional y Patrimonio Cultural de la Nación mediante el Decreto 1654 de 1978.\nLa localidad ha sido destacada por su preservación arquitectónica y su atractivo turístico, siendo frecuentemente mencionada en medios nacionales como “el pueblo más lindo de Colombia”, denominación de carácter popular.",
+    "fecha_actualizacion": {
+      "$date": "2026-12-08T02:43:41.360Z"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -73.22361111,
+        6.63611111
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a6319a9b318acb99c59dd669"
+    },
+    "nombre": "Tunja",
+    "departamento": "Boyacá",
+    "pais": "Colombia",
+    "descripcion": "Tunja es un municipio colombiano, capital del departamento de Boyacá, ubicado en la Cordillera Oriental de la Región Andina, a 115 km al noreste de Bogotá. Con una altitud promedio de 2820 metros sobre el nivel del mar, es la capital departamental más alta de Colombia.\nLa ciudad fue fundada el 6 de agosto de 1539 por el capitán Gonzalo Suárez Rendón sobre el asentamiento indígena de Hunza, antigua capital de la Confederación Muisca.",
+    "fecha_actualizacion": {
+      "$date": "2026-12-08T02:43:41.360Z"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -73.36138889,
+        5.54027778
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "3fcbd0b12770311a23ac9d7b"
+    },
+    "nombre": "Guatapé",
+    "departamento": "Antioquia",
+    "pais": "Colombia",
+    "descripcion": "Guatapé es un municipio de Colombia, localizado en la subregión Oriente del departamento de Antioquia. Limita por el norte con el municipio de Alejandría y Concepción, por el este con los municipios de  San Rafael y San Carlos, por el sur con los municipios de  Granada y El Peñol y por el Oeste con El Peñol. Su cabecera dista 79 kilómetros de la ciudad de Medellín, capital del departamento de Antioquia. El municipio posee una extensión de 76 kilómetros cuadrados.",
+    "fecha_actualizacion": {
+      "$date": "2026-12-08T02:43:41.360Z"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -75.15861111,
+        6.2325
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "dac4362bb89f1941c9b7877f"
+    },
+    "nombre": "Zipaquirá",
+    "departamento": "Cundinamarca",
+    "pais": "Colombia",
+    "descripcion": "Zipaquirá es un municipio de Colombia ubicado en el departamento de Cundinamarca, en la provincia de Sabana Centro, de la que es capital y sede de su diócesis. Se encuentra a 29 kilómetros de Bogotá, hace parte de su área metropolitana; a 450 kilómetros de Medellín, a 467 kilómetros de Cali y a 117 kilómetros de Tunja.\nEs el segundo municipio más grande y poblado de la provincia.",
+    "fecha_actualizacion": {
+      "$date": "2026-12-08T02:43:41.360Z"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -74.00138889,
+        5.02472222
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "245c3c1cf7d66adbf2c92838"
+    },
+    "nombre": "Santa Rosa de Cabal",
+    "departamento": "Risaralda",
+    "pais": "Colombia",
+    "descripcion": "Santa Rosa de Cabal es un municipio colombiano ubicado en el departamento de Risaralda.  La Ciudad de las Araucarias como es conocida tiene una superficie de 564 km² y se sitúa en la región andina colombiana, específicamente la región cafetera. Tiene un clima templado de montaña, con temperatura promedio de 19 °C.",
+    "fecha_actualizacion": {
+      "$date": "2026-12-08T02:43:41.360Z"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -75.62111111,
+        4.86722222
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "65b6834fa5f5dbffa247aa17"
+    },
+    "nombre": "Jardín",
+    "departamento": "Antioquia",
+    "pais": "Colombia",
+    "descripcion": "Jardín es un municipio colombiano ubicado en el departamento de Antioquia. Se sitúa a 134 kilómetros de Medellín, la capital del departamento. Posee una extensión de 230 kilómetros cuadrados. Hace parte de la Red de pueblos patrimonio de Colombia.",
+    "fecha_actualizacion": {
+      "$date": "2026-12-08T02:43:41.360Z"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -75.81972222,
+        5.59833333
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "ed27f633b19909fa1c64e6b8"
+    },
+    "nombre": "San Agustín",
+    "departamento": "Huila",
+    "pais": "Colombia",
+    "descripcion": "San Agustín es un municipio colombiano ubicado en el sur del departamento de Huila. Hace parte de la región del Sur del Alto Magdalena, donde se encuentra el más alto valle del río Magdalena, resguardado por las primeras estribaciones de las cordilleras central y oriental. Yace sobre la parte oriental del macizo colombiano. Su extensión territorial es de 1.574 km², su altura es de 1.730 m s. n. m. y su temperatura promedio es de 18 °C.\nCuenta con una población de 34.120 habitantes de acuerdo con proyección del DANE para año 2019. Hace parte de la región Subsur del departamento del Huila.",
+    "fecha_actualizacion": {
+      "$date": "2026-12-08T02:43:41.360Z"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -76.26833333,
+        1.87916667
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a8929a2827ccca0cf35b6b47"
+    },
+    "nombre": "París",
+    "departamento": "Isla de Francia",
+    "pais": "Francia",
+    "descripcion": "París (en francés: Paris, pronunciado /paʁi/ ()) es la capital de Francia y de la región de Isla de Francia. Es la ciudad más poblada del país y el único departamento unicomunal de Francia. Su área metropolitana es la más grande en población de toda la Unión Europea.\nEstá situada en el centro de la cuenca de París, en un bucle del río Sena, entre las confluencias del Marne y del Oise. Fue ocupada desde el siglo III a. C. por el pueblo galo de los Parisii, en el sitio original de Lutecia, del cual toma el nombre de París alrededor del año 310, para irse extendiendo en su área circundante.",
+    "fecha_actualizacion": {
+      "$date": "2026-12-08T02:43:41.360Z"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        2.35222222,
+        48.85666667
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "3245769271279a862632de06"
+    },
+    "nombre": "Roma",
+    "departamento": "Lacio",
+    "pais": "Italia",
+    "descripcion": "Roma es una ciudad, capital de la región del Lacio y de Italia. Con una población de 2 857 321 habitantes, es el municipio más poblado de Italia y la tercera ciudad más poblada de la Unión Europea. Por antonomasia, se la conoce desde la Antigüedad como la Urbe (Urbs). También es llamada «La Ciudad Eterna» (en italiano: Città Eterna).\nEn el transcurso de su historia, que abarca tres milenios, llegó a extender sus dominios sobre toda la cuenca del Mediterráneo y gran parte de Europa, Oriente Próximo y África del Norte.",
+    "fecha_actualizacion": {
+      "$date": "2026-12-08T02:43:41.360Z"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        12.48277778,
+        41.89305556
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "527b29cea659c8e72fa4539c"
+    },
+    "nombre": "Nueva York",
+    "departamento": "Nueva York",
+    "pais": "Estados Unidos",
+    "descripcion": "Nueva York (en inglés: ), a menudo llamada Ciudad de Nueva York (New York City, NYC), es la ciudad más poblada y visitada de los Estados Unidos y una de las más densamente pobladas a nivel mundial. Desde finales del siglo xix es uno de los centros de la política y la economía mundial, albergando la sede de la Organización de las Naciones Unidas y de numerosas empresas e instituciones financieras de importancia global, entre ellas Wall Street.",
+    "fecha_actualizacion": {
+      "$date": "2026-12-08T02:43:41.360Z"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -74.00611111,
+        40.71277778
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "8d93935f3f3e1e684ddc15b7"
+    },
+    "nombre": "Tokio",
+    "departamento": "Región de Kantō",
+    "pais": "Japón",
+    "descripcion": "Tokio (東京, ?), oficialmente Metrópolis de Tokio (東京都, Tōkyō-to), es la capital de facto de Japón, ubicada en el centro este de la isla de Honshu, concretamente en la región de Kantō. Es una de las ciudades más pobladas del mundo, en conjunto es una de las 47 prefecturas de Japón. Es el centro de la política, economía, educación, comunicación y cultura del país.",
+    "fecha_actualizacion": {
+      "$date": "2026-12-08T02:43:41.360Z"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        139.69166667,
+        35.68944444
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "c7ade2b308e67f68f9216ae5"
+    },
+    "nombre": "Ciudad de México",
+    "departamento": "Ciudad de México",
+    "pais": "México",
+    "descripcion": "La Ciudad de México, antes denominada también México, Distrito Federal (México, D. F.), es la capital de los Estados Unidos Mexicanos, sede de los Poderes de la Unión y una de las entidades federativas que, junto con los treinta y un estados, conforman el país. Está dividida en dieciséis demarcaciones territoriales. Se localiza en el valle de México en la región centro sur del país; colinda al norte, oeste y este con el Estado de México y al sur con Morelos.",
+    "fecha_actualizacion": {
+      "$date": "2026-12-08T02:43:41.360Z"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -99.13589,
+        19.353773
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "3da216b569649c2f6f25fb19"
+    },
+    "nombre": "Cusco",
+    "departamento": "Cusco",
+    "pais": "Perú",
+    "descripcion": "El Cusco o Cuzco (en quechua cusqueño: Qusqu o Qosqo pronunciado [ˈqo̝s.qɔ])  es una ciudad del sureste del Perú ubicada en la vertiente oriental de la cordillera de los Andes, en la cuenca del río Huatanay, afluente del Vilcanota. Es la capital del departamento del Cusco y, además, según está declarado en la Constitución peruana, es la «capital histórica» del país.",
+    "fecha_actualizacion": {
+      "$date": "2026-12-08T02:43:41.360Z"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -71.97861111,
+        -13.51694444
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "1bad3dc061424c378d5b8460"
+    },
+    "nombre": "Río de Janeiro",
+    "departamento": "Río de Janeiro",
+    "pais": "Brasil",
+    "descripcion": "Río de Janeiro (en portugués: Rio de Janeiro, pronunciado /ˈχiw d(ʒi) ʒɐˈne(j)ɾu/ ()), fundada como São Sebastião do Rio de Janeiro, es una ciudad y municipio brasileño, capital del estado homónimo, ubicada en el sureste del país. Es la segunda ciudad más poblada de Brasil después de São Paulo. Es considerada la ciudad de Brasil más conocida a nivel Internacional.\nFue la capital del Imperio portugués entre 1808 y 1822 y, más tarde, la capital de Brasil desde 1822, cuando la nación declaró su independencia del país luso.",
+    "fecha_actualizacion": {
+      "$date": "2026-12-08T02:43:41.360Z"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -43.20555556,
+        -22.91111111
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "bff592e6363bbf7c5b00d8d4"
+    },
+    "nombre": "Barcelona",
+    "departamento": "Cataluña",
+    "pais": "España",
+    "descripcion": "Barcelona (en catalán pronunciado /bərs̺ə'ɫonə/) es una ciudad de España, capital de Cataluña, de la provincia de Barcelona y de la comarca del Barcelonés. Con una población de 1 717 247  habitantes (INE 2025), es la segunda ciudad más poblada de España y de la península ibérica después de Madrid, y la décima de la Unión Europea.",
+    "fecha_actualizacion": {
+      "$date": "2026-12-08T02:43:41.360Z"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        2.17694444,
+        41.3825
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "cf6445a0c65fec77ca5a0d6c"
+    },
+    "nombre": "Estambul",
+    "departamento": "Provincia de Estambul",
+    "pais": "Turquía",
+    "descripcion": "Estambul (en turco: İstanbul; pronunciado /isˈtanbuɫ/ ()), históricamente conocida como Bizancio o Constantinopla, es la ciudad más poblada de Turquía y el centro histórico, cultural y económico del país. Es una ciudad transcontinental, ubicada en el estrecho del Bósforo, que separa Europa y Asia, entre el mar de Mármara y el mar Negro. Con más de 15 millones de habitantes, es una de las ciudades más pobladas del mundo y la más poblada de Europa.",
+    "fecha_actualizacion": {
+      "$date": "2026-12-08T02:43:41.360Z"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        28.96027778,
+        41.01
+      ]
+    }
+  },
+  {
+    "_id": {
+      "$oid": "01f1ae4dded4e3a6cb72d792"
+    },
+    "nombre": "El Cairo",
+    "departamento": "Gobernación de El Cairo",
+    "pais": "Egipto",
+    "descripcion": "El Cairo (en árabe egipcio: القاهرة‎, Al-Qāhirah, pronunciado ) es la capital y ciudad más poblada de Egipto y de su gobernación (muhafazah o provincia), y alberga una población de más de 10 millones de habitantes. Su área metropolitana es la más poblada de África, de todo el mundo árabe y de Oriente Medio, con más de 25,5 millones de habitantes.\nEs conocida por los egipcios como la \"madre de todas ciudades\" y la \"ciudad de los mil minaretes\".",
+    "fecha_actualizacion": {
+      "$date": "2026-12-08T02:43:41.360Z"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        31.23583333,
+        30.04444444
+      ]
+    }
+  }
+]
