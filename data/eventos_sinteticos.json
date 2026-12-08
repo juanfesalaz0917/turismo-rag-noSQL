@@ -1,0 +1,212 @@
+[
+  {
+    "_id": {
+      "$oid": "99088461f1d9e10d1ce0abae"
+    },
+    "nombre": "Feria de las Flores",
+    "tipo_evento": "festival cultural",
+    "fecha_inicio": {
+      "$date": "2027-08-01T00:00:00Z"
+    },
+    "fecha_fin": {
+      "$date": "2027-08-10T00:00:00Z"
+    },
+    "descripcion": "Fiesta anual de Medellín cuyo acto central es el Desfile de Silleteros, con silletas de flores.",
+    "id_ciudad": {
+      "$oid": "2fa9b258e11d8f03002d2b1d"
+    },
+    "id_lugar": null,
+    "precio_entrada": 0,
+    "imagenes": [],
+    "origen": "sintetico"
+  },
+  {
+    "_id": {
+      "$oid": "04f48fc9627fdc396d9de2e4"
+    },
+    "nombre": "Carnaval de Barranquilla",
+    "tipo_evento": "carnaval",
+    "fecha_inicio": {
+      "$date": "2027-02-06T00:00:00Z"
+    },
+    "fecha_fin": {
+      "$date": "2027-02-09T00:00:00Z"
+    },
+    "descripcion": "Carnaval del Caribe colombiano con la Batalla de Flores, comparsas, danzas y música folclórica.",
+    "id_ciudad": {
+      "$oid": "8e21b20e4a1aebe913867abb"
+    },
+    "id_lugar": null,
+    "precio_entrada": 0,
+    "imagenes": [],
+    "origen": "sintetico"
+  },
+  {
+    "_id": {
+      "$oid": "f9428ce1bdc8e0710382cdb1"
+    },
+    "nombre": "Feria de Cali",
+    "tipo_evento": "feria",
+    "fecha_inicio": {
+      "$date": "2026-12-25T00:00:00Z"
+    },
+    "fecha_fin": {
+      "$date": "2026-12-30T00:00:00Z"
+    },
+    "descripcion": "Feria de fin de año con salsa, el Salsódromo y desfiles de cabalgata.",
+    "id_ciudad": {
+      "$oid": "5a29ffd11f9e2d6fb5afe46b"
+    },
+    "id_lugar": null,
+    "precio_entrada": 0,
+    "imagenes": [],
+    "origen": "sintetico"
+  },
+  {
+    "_id": {
+      "$oid": "c5f17c4ae2fd017f1f30c249"
+    },
+    "nombre": "Feria de Manizales",
+    "tipo_evento": "feria",
+    "fecha_inicio": {
+      "$date": "2027-01-02T00:00:00Z"
+    },
+    "fecha_fin": {
+      "$date": "2027-01-10T00:00:00Z"
+    },
+    "descripcion": "Feria de enero con corridas, desfiles, conciertos y la elección de la reina.",
+    "id_ciudad": {
+      "$oid": "648f7f327bc3095c31b76ef0"
+    },
+    "id_lugar": null,
+    "precio_entrada": 0,
+    "imagenes": [],
+    "origen": "sintetico"
+  },
+  {
+    "_id": {
+      "$oid": "fe190a8f2de9ec4871d3d7d5"
+    },
+    "nombre": "Semana Santa en Popayán",
+    "tipo_evento": "religioso",
+    "fecha_inicio": {
+      "$date": "2027-03-21T00:00:00Z"
+    },
+    "fecha_fin": {
+      "$date": "2027-03-28T00:00:00Z"
+    },
+    "descripcion": "Procesiones declaradas Patrimonio Inmaterial de la Humanidad, con pasos que recorren el centro histórico.",
+    "id_ciudad": {
+      "$oid": "b15a03daf675ad44af1521db"
+    },
+    "id_lugar": null,
+    "precio_entrada": 0,
+    "imagenes": [],
+    "origen": "sintetico"
+  },
+  {
+    "_id": {
+      "$oid": "48a82273a907a76e5e651839"
+    },
+    "nombre": "Hay Festival Cartagena",
+    "tipo_evento": "festival literario",
+    "fecha_inicio": {
+      "$date": "2027-01-28T00:00:00Z"
+    },
+    "fecha_fin": {
+      "$date": "2027-01-31T00:00:00Z"
+    },
+    "descripcion": "Encuentro de escritores, periodistas y artistas con charlas y conciertos en la ciudad amurallada.",
+    "id_ciudad": {
+      "$oid": "666823ec4a4be12bd136c100"
+    },
+    "id_lugar": null,
+    "precio_entrada": 60000,
+    "imagenes": [],
+    "origen": "sintetico"
+  },
+  {
+    "_id": {
+      "$oid": "bfc51b0a415645d61c383388"
+    },
+    "nombre": "Festival Internacional de Cine de Cartagena",
+    "tipo_evento": "festival de cine",
+    "fecha_inicio": {
+      "$date": "2027-03-03T00:00:00Z"
+    },
+    "fecha_fin": {
+      "$date": "2027-03-08T00:00:00Z"
+    },
+    "descripcion": "Muestra de cine iberoamericano con proyecciones y encuentros con directores.",
+    "id_ciudad": {
+      "$oid": "666823ec4a4be12bd136c100"
+    },
+    "id_lugar": null,
+    "precio_entrada": 20000,
+    "imagenes": [],
+    "origen": "sintetico"
+  },
+  {
+    "_id": {
+      "$oid": "afdee9392c0a4840034256f9"
+    },
+    "nombre": "Festival de Música del Pacífico Petronio Álvarez",
+    "tipo_evento": "festival de música",
+    "fecha_inicio": {
+      "$date": "2027-08-11T00:00:00Z"
+    },
+    "fecha_fin": {
+      "$date": "2027-08-16T00:00:00Z"
+    },
+    "descripcion": "Festival de músicas del Pacífico colombiano, con gastronomía y artesanías de la región.",
+    "id_ciudad": {
+      "$oid": "5a29ffd11f9e2d6fb5afe46b"
+    },
+    "id_lugar": null,
+    "precio_entrada": 30000,
+    "imagenes": [],
+    "origen": "sintetico"
+  },
+  {
+    "_id": {
+      "$oid": "f1eb050a4ca6e7f328e7d646"
+    },
+    "nombre": "Fiesta del Mar",
+    "tipo_evento": "festival cultural",
+    "fecha_inicio": {
+      "$date": "2027-07-24T00:00:00Z"
+    },
+    "fecha_fin": {
+      "$date": "2027-07-31T00:00:00Z"
+    },
+    "descripcion": "Fiestas de la ciudad con desfiles, música y deportes acuáticos frente a la bahía.",
+    "id_ciudad": {
+      "$oid": "7d76574035ec847342e86e2a"
+    },
+    "id_lugar": null,
+    "precio_entrada": 0,
+    "imagenes": [],
+    "origen": "sintetico"
+  },
+  {
+    "_id": {
+      "$oid": "d140051d767393958756a620"
+    },
+    "nombre": "Rock al Parque",
+    "tipo_evento": "festival de música",
+    "fecha_inicio": {
+      "$date": "2027-10-09T00:00:00Z"
+    },
+    "fecha_fin": {
+      "$date": "2027-10-11T00:00:00Z"
+    },
+    "descripcion": "Festival gratuito de rock al aire libre con bandas locales e internacionales.",
+    "id_ciudad": {
+      "$oid": "c8d2f280ffa98f8618d49191"
+    },
+    "id_lugar": null,
+    "precio_entrada": 0,
+    "imagenes": [],
+    "origen": "sintetico"
+  }
+]

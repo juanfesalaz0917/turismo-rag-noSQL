@@ -120,3 +120,12 @@ def test_una_dependencia_faltante_falla_una_vez_y_claro(tmp_path):
     preparar_carpeta(tmp_path, ["a.jpg", "bb.jpg"])
     with pytest.raises(ImportError, match="PIL"):
         preparar_imagenes([registro("a.jpg"), registro("bb.jpg")], tmp_path, SinPillow())
+
+
+def test_cargar_dataset_carga_los_sinteticos_si_existen(tmp_path):
+    for n in ("ciudades", "lugares", "lugares_sinteticos", "eventos_sinteticos", "documentos"):
+        (tmp_path / f"{n}.json").write_text(
+            json_util.dumps([{"_id": oid_estable(n), "nombre": n}]), encoding="utf-8")
+    resultados, ausentes = cargar_dataset(BDFalsa(), tmp_path)
+    assert [r.coleccion for r in resultados] == ["ciudades", "lugares", "lugares", "eventos", "documentos"]
+    assert len(ausentes) == 1  # solo falta imagenes.json

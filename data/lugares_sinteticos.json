@@ -1,0 +1,582 @@
+[
+  {
+    "_id": {
+      "$oid": "73b457c7a95f2878c0f58eed"
+    },
+    "nombre": "Hotel Mirador del Parque",
+    "tipo": "hotel",
+    "descripcion": "Hotel de 5 estrellas en Medellín (dato sintético).",
+    "id_ciudad": {
+      "$oid": "2fa9b258e11d8f03002d2b1d"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -75.5716,
+        6.2412
+      ]
+    },
+    "precio_promedio": 420000,
+    "estrellas": 5,
+    "servicios": [
+      "spa",
+      "piscina",
+      "gimnasio",
+      "desayuno"
+    ],
+    "imagenes": [],
+    "origen": "sintetico"
+  },
+  {
+    "_id": {
+      "$oid": "bdd9ead4c8b387dd815dd15d"
+    },
+    "nombre": "Hotel Casa Botánica",
+    "tipo": "hotel",
+    "descripcion": "Hotel de 3 estrellas en Medellín (dato sintético).",
+    "id_ciudad": {
+      "$oid": "2fa9b258e11d8f03002d2b1d"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -75.5676,
+        6.2442
+      ]
+    },
+    "precio_promedio": 180000,
+    "estrellas": 3,
+    "servicios": [
+      "wifi",
+      "desayuno"
+    ],
+    "imagenes": [],
+    "origen": "sintetico"
+  },
+  {
+    "_id": {
+      "$oid": "cca3e68d183d542cda5485d7"
+    },
+    "nombre": "Hotel Torre Andina",
+    "tipo": "hotel",
+    "descripcion": "Hotel de 4 estrellas en Bogotá (dato sintético).",
+    "id_ciudad": {
+      "$oid": "c8d2f280ffa98f8618d49191"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -74.0721,
+        4.714
+      ]
+    },
+    "precio_promedio": 310000,
+    "estrellas": 4,
+    "servicios": [
+      "gimnasio",
+      "salones de eventos",
+      "wifi"
+    ],
+    "imagenes": [],
+    "origen": "sintetico"
+  },
+  {
+    "_id": {
+      "$oid": "30b12d0e76f99636122abcba"
+    },
+    "nombre": "Hostal La Candelaria Viva",
+    "tipo": "hotel",
+    "descripcion": "Hotel de 2 estrellas en Bogotá (dato sintético).",
+    "id_ciudad": {
+      "$oid": "c8d2f280ffa98f8618d49191"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -74.0681,
+        4.708
+      ]
+    },
+    "precio_promedio": 95000,
+    "estrellas": 2,
+    "servicios": [
+      "wifi",
+      "cocina compartida"
+    ],
+    "imagenes": [],
+    "origen": "sintetico"
+  },
+  {
+    "_id": {
+      "$oid": "feb1ed5cb209bcebb7a5d47b"
+    },
+    "nombre": "Hotel Murallas del Caribe",
+    "tipo": "hotel",
+    "descripcion": "Hotel de 5 estrellas en Cartagena de Indias (dato sintético).",
+    "id_ciudad": {
+      "$oid": "666823ec4a4be12bd136c100"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -75.5064,
+        10.391
+      ]
+    },
+    "precio_promedio": 650000,
+    "estrellas": 5,
+    "servicios": [
+      "piscina",
+      "spa",
+      "restaurante",
+      "playa privada"
+    ],
+    "imagenes": [],
+    "origen": "sintetico"
+  },
+  {
+    "_id": {
+      "$oid": "0d16064f8dc3760c4acb793d"
+    },
+    "nombre": "Hotel Plaza Colonial",
+    "tipo": "hotel",
+    "descripcion": "Hotel de 3 estrellas en Cartagena de Indias (dato sintético).",
+    "id_ciudad": {
+      "$oid": "666823ec4a4be12bd136c100"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -75.5224,
+        10.394
+      ]
+    },
+    "precio_promedio": 240000,
+    "estrellas": 3,
+    "servicios": [
+      "aire acondicionado",
+      "desayuno"
+    ],
+    "imagenes": [],
+    "origen": "sintetico"
+  },
+  {
+    "_id": {
+      "$oid": "4d52320348c65ed51d358fdf"
+    },
+    "nombre": "Hotel Valle del Cauca Centro",
+    "tipo": "hotel",
+    "descripcion": "Hotel de 4 estrellas en Cali (dato sintético).",
+    "id_ciudad": {
+      "$oid": "5a29ffd11f9e2d6fb5afe46b"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -76.536,
+        3.4486
+      ]
+    },
+    "precio_promedio": 275000,
+    "estrellas": 4,
+    "servicios": [
+      "piscina",
+      "gimnasio",
+      "wifi"
+    ],
+    "imagenes": [],
+    "origen": "sintetico"
+  },
+  {
+    "_id": {
+      "$oid": "b05a56ab28359db560770fca"
+    },
+    "nombre": "Hotel Malecón Río",
+    "tipo": "hotel",
+    "descripcion": "Hotel de 3 estrellas en Barranquilla (dato sintético).",
+    "id_ciudad": {
+      "$oid": "8e21b20e4a1aebe913867abb"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -74.7813,
+        10.9685
+      ]
+    },
+    "precio_promedio": 200000,
+    "estrellas": 3,
+    "servicios": [
+      "piscina",
+      "wifi"
+    ],
+    "imagenes": [],
+    "origen": "sintetico"
+  },
+  {
+    "_id": {
+      "$oid": "77541b445623ed013e4152fa"
+    },
+    "nombre": "Hotel Brisa de la Sierra",
+    "tipo": "hotel",
+    "descripcion": "Hotel de 4 estrellas en Santa Marta (dato sintético).",
+    "id_ciudad": {
+      "$oid": "7d76574035ec847342e86e2a"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -74.195,
+        11.2438
+      ]
+    },
+    "precio_promedio": 330000,
+    "estrellas": 4,
+    "servicios": [
+      "piscina",
+      "playa cercana",
+      "desayuno"
+    ],
+    "imagenes": [],
+    "origen": "sintetico"
+  },
+  {
+    "_id": {
+      "$oid": "ebf27eaa962b6f9a9822a572"
+    },
+    "nombre": "Posada Cafetal",
+    "tipo": "hotel",
+    "descripcion": "Hotel de 2 estrellas en Pereira (dato sintético).",
+    "id_ciudad": {
+      "$oid": "0924dfebdfa0db30c9b488c5"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -75.6881,
+        4.8103
+      ]
+    },
+    "precio_promedio": 120000,
+    "estrellas": 2,
+    "servicios": [
+      "wifi",
+      "desayuno típico"
+    ],
+    "imagenes": [],
+    "origen": "sintetico"
+  },
+  {
+    "_id": {
+      "$oid": "4303c265873df13895a5fc7a"
+    },
+    "nombre": "Hotel Cumbres de Caldas",
+    "tipo": "hotel",
+    "descripcion": "Hotel de 3 estrellas en Manizales (dato sintético).",
+    "id_ciudad": {
+      "$oid": "648f7f327bc3095c31b76ef0"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -75.5218,
+        5.0703
+      ]
+    },
+    "precio_promedio": 190000,
+    "estrellas": 3,
+    "servicios": [
+      "calefacción",
+      "desayuno"
+    ],
+    "imagenes": [],
+    "origen": "sintetico"
+  },
+  {
+    "_id": {
+      "$oid": "0d9a6e837d94f657c8e6c0c3"
+    },
+    "nombre": "Hotel Isla Coral",
+    "tipo": "hotel",
+    "descripcion": "Hotel de 4 estrellas en San Andrés (dato sintético).",
+    "id_ciudad": {
+      "$oid": "1f2de29727369661ce496ce0"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -81.7046,
+        12.5877
+      ]
+    },
+    "precio_promedio": 480000,
+    "estrellas": 4,
+    "servicios": [
+      "playa privada",
+      "buceo",
+      "piscina"
+    ],
+    "imagenes": [],
+    "origen": "sintetico"
+  },
+  {
+    "_id": {
+      "$oid": "cefb8e0e977b6ebf909c774d"
+    },
+    "nombre": "Sabor Paisa",
+    "tipo": "restaurante",
+    "descripcion": "Restaurante de cocina colombiana regional en Medellín (dato sintético).",
+    "id_ciudad": {
+      "$oid": "2fa9b258e11d8f03002d2b1d"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -75.5636,
+        6.2472
+      ]
+    },
+    "precio_promedio": 45000,
+    "tipo_comida": "colombiana regional",
+    "platos_tipicos": [
+      "bandeja paisa",
+      "mondongo"
+    ],
+    "imagenes": [],
+    "origen": "sintetico"
+  },
+  {
+    "_id": {
+      "$oid": "0ffdcbeaef457ea44046bbb8"
+    },
+    "nombre": "La Huerta del Chef",
+    "tipo": "restaurante",
+    "descripcion": "Restaurante de cocina vegetariana en Medellín (dato sintético).",
+    "id_ciudad": {
+      "$oid": "2fa9b258e11d8f03002d2b1d"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -75.5596,
+        6.2412
+      ]
+    },
+    "precio_promedio": 38000,
+    "tipo_comida": "vegetariana",
+    "platos_tipicos": [
+      "bowl de quinoa",
+      "arepa de choclo"
+    ],
+    "imagenes": [],
+    "origen": "sintetico"
+  },
+  {
+    "_id": {
+      "$oid": "5c1e9074c5ef93451d8893c2"
+    },
+    "nombre": "Fogón Santafereño",
+    "tipo": "restaurante",
+    "descripcion": "Restaurante de cocina colombiana tradicional en Bogotá (dato sintético).",
+    "id_ciudad": {
+      "$oid": "c8d2f280ffa98f8618d49191"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -74.0641,
+        4.711
+      ]
+    },
+    "precio_promedio": 52000,
+    "tipo_comida": "colombiana tradicional",
+    "platos_tipicos": [
+      "ajiaco santafereño",
+      "tamal tolimense"
+    ],
+    "imagenes": [],
+    "origen": "sintetico"
+  },
+  {
+    "_id": {
+      "$oid": "693df86c9f90725d8d1ea75d"
+    },
+    "nombre": "Casa del Mar",
+    "tipo": "restaurante",
+    "descripcion": "Restaurante de cocina mariscos en Cartagena de Indias (dato sintético).",
+    "id_ciudad": {
+      "$oid": "666823ec4a4be12bd136c100"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -75.5224,
+        10.394
+      ]
+    },
+    "precio_promedio": 85000,
+    "tipo_comida": "mariscos",
+    "platos_tipicos": [
+      "cazuela de mariscos",
+      "arroz con coco"
+    ],
+    "imagenes": [],
+    "origen": "sintetico"
+  },
+  {
+    "_id": {
+      "$oid": "05ad6998b9e72f7cbaeb77a4"
+    },
+    "nombre": "Plaza Fritanga",
+    "tipo": "restaurante",
+    "descripcion": "Restaurante de cocina comida callejera en Cartagena de Indias (dato sintético).",
+    "id_ciudad": {
+      "$oid": "666823ec4a4be12bd136c100"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -75.5184,
+        10.388
+      ]
+    },
+    "precio_promedio": 25000,
+    "tipo_comida": "comida callejera",
+    "platos_tipicos": [
+      "patacones",
+      "pescado frito"
+    ],
+    "imagenes": [],
+    "origen": "sintetico"
+  },
+  {
+    "_id": {
+      "$oid": "d2b80dd64763a1ca5a24ca92"
+    },
+    "nombre": "Sazón Vallecaucana",
+    "tipo": "restaurante",
+    "descripcion": "Restaurante de cocina colombiana regional en Cali (dato sintético).",
+    "id_ciudad": {
+      "$oid": "5a29ffd11f9e2d6fb5afe46b"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -76.532,
+        3.4516
+      ]
+    },
+    "precio_promedio": 42000,
+    "tipo_comida": "colombiana regional",
+    "platos_tipicos": [
+      "sancocho de gallina",
+      "marranitas"
+    ],
+    "imagenes": [],
+    "origen": "sintetico"
+  },
+  {
+    "_id": {
+      "$oid": "cbd94b6d292d1b3551c47562"
+    },
+    "nombre": "La Butifarra Dorada",
+    "tipo": "restaurante",
+    "descripcion": "Restaurante de cocina caribeña en Barranquilla (dato sintético).",
+    "id_ciudad": {
+      "$oid": "8e21b20e4a1aebe913867abb"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -74.7773,
+        10.9715
+      ]
+    },
+    "precio_promedio": 30000,
+    "tipo_comida": "caribeña",
+    "platos_tipicos": [
+      "butifarra",
+      "arepa de huevo"
+    ],
+    "imagenes": [],
+    "origen": "sintetico"
+  },
+  {
+    "_id": {
+      "$oid": "2bcfe64da5dd7c1a10f4248b"
+    },
+    "nombre": "Brasas del Tayrona",
+    "tipo": "restaurante",
+    "descripcion": "Restaurante de cocina parrilla en Santa Marta (dato sintético).",
+    "id_ciudad": {
+      "$oid": "7d76574035ec847342e86e2a"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -74.191,
+        11.2378
+      ]
+    },
+    "precio_promedio": 70000,
+    "tipo_comida": "parrilla",
+    "platos_tipicos": [
+      "pescado a la brasa",
+      "cayeye"
+    ],
+    "imagenes": [],
+    "origen": "sintetico"
+  },
+  {
+    "_id": {
+      "$oid": "a2076e3b6edb02e7f53190b6"
+    },
+    "nombre": "Café y Fogón",
+    "tipo": "restaurante",
+    "descripcion": "Restaurante de cocina colombiana regional en Pereira (dato sintético).",
+    "id_ciudad": {
+      "$oid": "0924dfebdfa0db30c9b488c5"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -75.7041,
+        4.8133
+      ]
+    },
+    "precio_promedio": 40000,
+    "tipo_comida": "colombiana regional",
+    "platos_tipicos": [
+      "trucha al ajillo",
+      "frijoles con garra"
+    ],
+    "imagenes": [],
+    "origen": "sintetico"
+  },
+  {
+    "_id": {
+      "$oid": "10f825e76e125ffc72a7f2d9"
+    },
+    "nombre": "Rondón del Caribe",
+    "tipo": "restaurante",
+    "descripcion": "Restaurante de cocina isleña en San Andrés (dato sintético).",
+    "id_ciudad": {
+      "$oid": "1f2de29727369661ce496ce0"
+    },
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -81.7046,
+        12.5877
+      ]
+    },
+    "precio_promedio": 68000,
+    "tipo_comida": "isleña",
+    "platos_tipicos": [
+      "rondón",
+      "cangrejo negro"
+    ],
+    "imagenes": [],
+    "origen": "sintetico"
+  }
+]

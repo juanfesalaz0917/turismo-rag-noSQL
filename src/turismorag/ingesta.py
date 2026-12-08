@@ -74,6 +74,12 @@ ARCHIVOS_DATASET = (
     ("documentos", "documentos.json"),
     ("imagenes", "imagenes.json"),
 )
+# Se cargan si existen (los genera scripts/construir_datos_sinteticos.py) y, si
+# faltan, no se reportan como ausentes. Van después de `ciudades` y `lugares`.
+ARCHIVOS_OPCIONALES = (
+    ("lugares", "lugares_sinteticos.json"),
+    ("eventos", "eventos_sinteticos.json"),
+)
 
 
 def cargar_dataset(db: Database, carpeta: str | Path) -> tuple[list[ResultadoCarga], list[str]]:
@@ -82,7 +88,11 @@ def cargar_dataset(db: Database, carpeta: str | Path) -> tuple[list[ResultadoCar
     devuelven en la segunda lista."""
     carpeta = Path(carpeta)
     resultados, ausentes = [], []
-    for coleccion, nombre in ARCHIVOS_DATASET:
+    for coleccion, nombre in (*ARCHIVOS_DATASET[:2], *ARCHIVOS_OPCIONALES, *ARCHIVOS_DATASET[2:]):
+        if (coleccion, nombre) in ARCHIVOS_OPCIONALES:
+            if (carpeta / nombre).is_file():
+                resultados.append(cargar_json(db, coleccion, carpeta / nombre))
+            continue
         ruta = carpeta / nombre
         if ruta.is_file():
             resultados.append(cargar_json(db, coleccion, ruta))

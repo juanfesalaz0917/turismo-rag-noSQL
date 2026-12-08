@@ -211,6 +211,29 @@ idempotentes (reemplazan por `_id`). La primera ejecución descarga el modelo (~
 Todas admiten filtrar por `id_ciudad`, que se aplica dentro del índice `idx_vector_imagenes`.
 Después de actualizar `requirements.txt` hay que reconstruir la imagen: `docker compose build`.
 
+### Usuarios, historial y analítica
+
+| Endpoint | Qué hace |
+|---|---|
+| `POST /usuarios` | Crea un usuario `{nombre, email, rol}` y devuelve su `id` |
+| `POST /search` y `POST /rag` con `id_usuario` | Además registran la consulta en `consultas` (historial completo, referenciado) y en `usuarios.consultas_recientes` (últimas 20, embebidas con `$push` + `$slice`) |
+| `GET /usuarios/{id}/historial` | Las últimas consultas del usuario con una sola lectura |
+| `GET /ciudades/{id}/resumen` | Ciudad con sus lugares por tipo, documentos por idioma y eventos (`$lookup` + `$group`) |
+| `GET /analitica/precios?tipo=hotel` | Precio promedio, mínimo y máximo de hoteles y restaurantes por ciudad (`$group` + `$lookup`) |
+| `GET /eventos?desde=2027-01-01&hasta=2027-03-31` | Eventos entre dos fechas con el nombre de su ciudad |
+
+### Datos sintéticos (hoteles, restaurantes y eventos)
+
+El dataset de Wikipedia no trae precios ni estrellas, así que `lugares` solo tenía atracciones y `eventos` estaba vacía.
+Para ejercitar la colección polimórfica se generan registros sintéticos (nombres ficticios, `origen: "sintetico"`):
+
+```bash
+python scripts/construir_datos_sinteticos.py     # escribe data/lugares_sinteticos.json y data/eventos_sinteticos.json
+docker compose run --rm jupyter python scripts/cargar_dataset.py
+```
+
+Son 12 hoteles, 10 restaurantes y 10 eventos (festivales reales con fechas aproximadas del próximo año).
+
 ## Verificar la API
 
 Con la API levantada (`docker compose up -d api`):

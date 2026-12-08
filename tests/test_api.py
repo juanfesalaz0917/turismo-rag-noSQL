@@ -188,3 +188,96 @@ def test_subida_rechaza_tipo_y_tamano():
     assert r.status_code == 413
     r = cliente.post("/search/imagenes/subir", files={"archivo": ("a.jpg", b"x", "image/jpeg")})
     assert r.status_code == 200
+
+
+# --- usuarios, historial y analítica ----------------------------------------
+class _Coleccion:
+    def __init__(self, docs=None):
+        self.docs, self.insertados = docs or [], []
+
+    def find_one(self, filtro, proy=None):
+        return next((d for d in self.docs if d["_id"] == filtro["_id"]), None)
+
+    def insert_one(self, doc):
+        from bson import ObjectId
+
+        doc = {"_id": ObjectId(), **doc}
+        self.insertados.append(doc)
+
+        class R:
+            inserted_id = doc["_id"]
+
+        return R()
+
+    def update_one(self, *a):
+        self.insertados.append(a)
+
+
+class _BD:
+    def __init__(self, usuarios=None):
+        self.usuarios, self.consultas = _Coleccion(usuarios), _Coleccion()
+
+
+def _con_bd(db, resultados=None):
+    rec = RecuperadorFalso(resultados or [])
+    rec.db = db
+    app.dependency_overrides[obtener_servicios] = lambda: Servicios(rec, LLMFalso())
+    return rec
+
+
+def test_search_con_usuario_inexistente_responde_404():
+    _con_bd(_BD())
+    r = cliente.post("/search", json={"consulta": "x", "id_usuario": "a" * 24})
+    assert r.status_code == 404
+
+
+def test_search_con_usuario_registra_la_consulta():
+    from bson import ObjectId
+
+    uid = ObjectId()
+    db = _BD([{"_id": uid}])
+    _con_bd(db, [RESULTADO])
+    r = cliente.post("/search", json={"consulta": "esculturas", "id_usuario": str(uid),
+                                      "filtros": {"fecha_desde": "2024-01-01"}})
+    assert r.status_code == 200
+    guardada = db.consultas.insertados[0]
+    assert guardada["endpoint"] == "/search" and guardada["filtros"] == {"fecha_desde": "2024-01-01"}
+    assert guardada["respuesta"] is None
+
+
+def test_search_sin_usuario_no_toca_el_historial():
+    db = _BD()
+    _con_bd(db, [RESULTADO])
+    assert cliente.post("/search", json={"consulta": "x"}).status_code == 200
+    assert db.consultas.insertados == []
+
+
+def test_rag_con_usuario_guarda_la_respuesta():
+    from bson import ObjectId
+
+    uid = ObjectId()
+    db = _BD([{"_id": uid}])
+    _con_bd(db, [RESULTADO])
+    r = cliente.post("/rag", json={"pregunta": "¿Qué hay?", "id_usuario": str(uid)})
+    assert r.status_code == 200
+    assert db.consultas.insertados[0]["respuesta"] == "Tiene esculturas [1]"
+
+
+def test_historial_de_usuario_inexistente_responde_404():
+    _con_bd(_BD())
+    assert cliente.get(f"/usuarios/{'b' * 24}/historial").status_code == 404
+
+
+def test_crear_usuario_valida_el_email():
+    _con_bd(_BD())
+    assert cliente.post("/usuarios", json={"nombre": "Ana", "email": "no-es-correo"}).status_code == 422
+    r = cliente.post("/usuarios", json={"nombre": "Ana", "email": "ana@ejemplo.org"})
+    assert r.status_code == 201 and len(r.json()["id"]) == 24
+
+
+def test_eventos_rechaza_rango_invertido_y_openapi_lista_la_analitica():
+    _con_bd(_BD())
+    assert cliente.get("/eventos?desde=2027-05-01&hasta=2027-01-01").status_code == 422
+    rutas = cliente.get("/openapi.json").json()["paths"]
+    for ruta in ("/eventos", "/analitica/precios", "/ciudades/{id_ciudad}/resumen", "/usuarios"):
+        assert ruta in rutas

@@ -5,7 +5,7 @@ interactiva en /docs (Swagger) y /redoc.
 """
 from __future__ import annotations
 
-from datetime import date
+from datetime import date, datetime
 from typing import Literal
 
 from pydantic import BaseModel, Field, model_validator
@@ -49,6 +49,10 @@ class SearchRequest(BaseModel):
     estrategia_chunking: Estrategia = "sentence-aware"
     k: int = Field(5, ge=1, le=20, description="Número de chunks a devolver.")
     filtros: Filtros | None = None
+    id_usuario: str | None = Field(
+        None, pattern=PATRON_OBJECT_ID,
+        description="Si se indica, la consulta se registra en el historial de ese usuario.",
+    )
 
 
 class ChunkResultado(BaseModel):
@@ -77,6 +81,10 @@ class RagRequest(BaseModel):
     estrategia_chunking: Estrategia = "sentence-aware"
     k: int = Field(5, ge=1, le=10, description="Chunks de contexto para el LLM.")
     filtros: Filtros | None = None
+    id_usuario: str | None = Field(
+        None, pattern=PATRON_OBJECT_ID,
+        description="Si se indica, la consulta se registra en el historial de ese usuario.",
+    )
 
 
 class RagResponse(BaseModel):
@@ -144,3 +152,49 @@ class MultimodalResponse(BaseModel):
 class HealthResponse(BaseModel):
     estado: Literal["ok"]
     version: str
+
+
+# --- usuarios, historial y analítica ---------------------------------------
+class UsuarioNuevo(BaseModel):
+    nombre: str = Field(..., min_length=1, max_length=100)
+    email: str = Field(..., pattern=r"^[^@\s]+@[^@\s]+\.[^@\s]+$")
+    rol: Literal["turista", "analista", "administrador"] = "turista"
+
+
+class UsuarioCreado(BaseModel):
+    id: str
+
+
+class ConsultaReciente(BaseModel):
+    id_consulta: str
+    texto_pregunta: str
+    fecha: datetime
+
+
+class PrecioCiudad(BaseModel):
+    ciudad: str
+    tipo: str
+    total: int
+    precio_promedio: float
+    minimo: float
+    maximo: float
+
+
+class EventoResultado(BaseModel):
+    nombre: str
+    tipo_evento: str
+    ciudad: str
+    fecha_inicio: datetime
+    fecha_fin: datetime | None = None
+    precio_entrada: float | None = None
+
+
+class ResumenCiudad(BaseModel):
+    id: str
+    nombre: str
+    departamento: str
+    pais: str
+    poblacion: int | None = None
+    lugares_por_tipo: list[dict]
+    documentos_por_idioma: list[dict]
+    eventos: list[dict]
