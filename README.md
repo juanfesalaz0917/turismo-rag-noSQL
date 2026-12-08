@@ -11,7 +11,7 @@ Plataforma de información turística y urbana de Colombia que combina datos est
 | Entrega | Contenido | Estado |
 |---|---|---|
 | 1 · Diseño y configuración | Esquema, validadores, índices, entorno y plan de chunking | Corregida según la revisión |
-| 2 · Implementación RAG | Dataset, ingesta con chunking, API, LLM y experimento | En desarrollo |
+| 2 · Implementación RAG | Dataset, ingesta con chunking, API, LLM y experimento | Implementada; falta el informe final |
 
 ## Estructura
 
