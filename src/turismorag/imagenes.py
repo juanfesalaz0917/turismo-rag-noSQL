@@ -89,6 +89,8 @@ def preparar_imagenes(meta: list[dict], raiz: str | Path, embebedor) -> tuple[li
 
     try:
         vectores = embebedor.codificar_imagenes(rutas)
+    except ImportError:  # falta una librería (p. ej. pillow): no es culpa de las imágenes
+        raise
     except Exception:  # alguna imagen corrupta: se prueba una por una
         vectores = []
         validos = []

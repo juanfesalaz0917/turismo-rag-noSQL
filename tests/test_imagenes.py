@@ -108,3 +108,15 @@ def test_cargar_dataset_respeta_el_orden_y_omite_lo_que_falta(tmp_path):
     assert [r.coleccion for r in resultados] == ["ciudades", "lugares", "documentos"]
     assert all(r.guardados == 1 for r in resultados)
     assert len(ausentes) == 1 and "embeber_imagenes" in ausentes[0]
+
+
+def test_una_dependencia_faltante_falla_una_vez_y_claro(tmp_path):
+    import pytest
+
+    class SinPillow(ClipFalso):
+        def codificar_imagenes(self, rutas):
+            raise ModuleNotFoundError("No module named 'PIL'")
+
+    preparar_carpeta(tmp_path, ["a.jpg", "bb.jpg"])
+    with pytest.raises(ImportError, match="PIL"):
+        preparar_imagenes([registro("a.jpg"), registro("bb.jpg")], tmp_path, SinPillow())
