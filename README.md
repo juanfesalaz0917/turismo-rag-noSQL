@@ -26,6 +26,9 @@ Plataforma de información turística y urbana de Colombia que combina datos est
 │   ├── chunking.py             fixed-size, sentence-aware y semantic
 │   ├── embeddings.py           all-MiniLM-L6-v2 (384 dim)
 │   ├── ingesta.py              carga de JSON y generación de chunks
+│   ├── retrieval.py            $vectorSearch, búsqueda híbrida (RRF) y filtros
+│   ├── llm.py                  cliente de Groq
+│   ├── rag.py                  prompt con el contexto recuperado
 │   ├── schemas.py              validadores $jsonSchema de las 9 colecciones
 │   ├── indexes.py              índices normales y vectoriales
 │   ├── db_init.py              crear colecciones, sincronizar índices, índices vectoriales
@@ -133,11 +136,31 @@ El script es idempotente y al final imprime la cantidad de chunks y la longitud 
 docker compose up -d api          # http://localhost:8000/docs
 ```
 
+Para `/rag` hace falta una clave gratuita de Groq (https://console.groq.com/keys) en `.env`:
+`GROQ_API_KEY=...`. `/search` funciona sin ella. La primera petición tarda porque carga el
+modelo de embeddings. Antes hay que haber cargado los datos y generado los chunks (ver arriba)
+y los índices vectoriales deben estar en `READY`.
+
 | Endpoint | Descripción |
 |---|---|
 | `GET /health` | Comprueba que la API está arriba |
-| `POST /search` | Búsqueda vectorial o híbrida de chunks, con filtros por metadatos |
-| `POST /rag` | Respuesta generada por el LLM con el contexto recuperado |
+| `POST /search` | Búsqueda `vectorial` o `hibrida` (vectorial + texto, fusionadas con RRF) |
+| `POST /rag` | Recupera el contexto, lo mete en el prompt y devuelve la respuesta del LLM con sus fuentes |
+
+```bash
+curl -X POST localhost:8000/search -H "Content-Type: application/json" -d '{
+  "consulta": "esculturas de Botero en Medellín",
+  "estrategia_chunking": "sentence-aware",
+  "modo": "hibrida", "k": 5,
+  "filtros": {"idioma": "es", "fecha_desde": "2024-01-01"}
+}'
+
+curl -X POST localhost:8000/rag -H "Content-Type: application/json" -d '{
+  "pregunta": "¿Qué puedo ver en el centro de Medellín?", "estrategia_chunking": "fixed-size"
+}'
+```
+
+Códigos de error: `422` petición inválida, `502` falló el LLM, `503` MongoDB, el índice vectorial o la `GROQ_API_KEY` no están disponibles.
 
 ## Pruebas
 
