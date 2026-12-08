@@ -6,8 +6,13 @@ python-dotenv>=1.0
 fastapi>=0.110
 uvicorn[standard]>=0.29
 
-# Entrega 2 (se activarán al implementar el pipeline RAG):
-# sentence-transformers   # all-MiniLM-L6-v2 (texto, 384 dim)
+# Entrega 2: embeddings y chunking
+# torch en su versión para CPU (la de CUDA pesa varios GB y no se usa)
+--extra-index-url https://download.pytorch.org/whl/cpu
+sentence-transformers>=3.0   # all-MiniLM-L6-v2 (texto, 384 dim)
+numpy
+
+# Entrega 2 (se activarán al implementar el resto del pipeline RAG):
 # open_clip_torch         # clip-vit-base-patch32 (imágenes, 512 dim)
 # langchain-text-splitters
 # groq

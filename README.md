@@ -23,6 +23,9 @@ Plataforma de información turística y urbana de Colombia que combina datos est
 ├── requirements.txt
 ├── src/turismorag/
 │   ├── config.py               conexión (modo local o atlas), sin credenciales en el código
+│   ├── chunking.py             fixed-size, sentence-aware y semantic
+│   ├── embeddings.py           all-MiniLM-L6-v2 (384 dim)
+│   ├── ingesta.py              carga de JSON y generación de chunks
 │   ├── schemas.py              validadores $jsonSchema de las 9 colecciones
 │   ├── indexes.py              índices normales y vectoriales
 │   ├── db_init.py              crear colecciones, sincronizar índices, índices vectoriales
@@ -30,6 +33,8 @@ Plataforma de información turística y urbana de Colombia que combina datos est
 ├── src/turismorag/api/         API FastAPI: main.py (endpoints) y modelos.py (entradas y salidas)
 ├── scripts/
 │   ├── init_db.py              inicializa la base de datos
+│   ├── cargar_datos.py         carga un JSON en una colección (con validación)
+│   ├── ingestar_chunks.py      chunking + embeddings -> colección chunks
 │   └── verificar_validaciones.py
 ├── notebooks/TurismoRAG_Init.ipynb
 ├── esquema/ejemplos/           un documento de ejemplo por colección (Extended JSON)
@@ -101,6 +106,26 @@ docker compose run --rm jupyter python scripts/verificar_validaciones.py
 - `--limpiar-antiguas` borra las 12 colecciones de la Entrega 1 (`Noticias`, `Hoteles`, `Usuarios`…). Pide confirmación.
 
 En **Google Colab**, crear los secretos `MONGO_MODO`, `MONGO_USER`, `MONGO_PASSWORD` y `MONGO_CLUSTER` (o `MONGO_URI`) y abrir el notebook.
+
+## Carga de datos e ingesta de chunks
+
+```bash
+# 1. Cargar el dataset (JSON en Extended JSON, como esquema/ejemplos/)
+docker compose run --rm jupyter python scripts/cargar_datos.py documentos data/documentos.json
+
+# 2. Chunking + embeddings con las tres estrategias (la 1.ª vez descarga el modelo, ~90 MB)
+docker compose run --rm jupyter python scripts/ingestar_chunks.py
+docker compose run --rm jupyter python scripts/ingestar_chunks.py --estrategias fixed-size sentence-aware
+```
+
+| Estrategia | Parámetros por defecto |
+|---|---|
+| `fixed-size` | 256 tokens, solapamiento de 32 |
+| `sentence-aware` | máximo 5 oraciones, solapamiento de 1 (tope de 250 tokens) |
+| `semantic` | umbral de similitud coseno 0.75, tope de 256 tokens |
+
+Los tokens son los del tokenizador del modelo, así que `num_tokens` coincide con lo que el modelo ve.
+El script es idempotente y al final imprime la cantidad de chunks y la longitud promedio por estrategia.
 
 ## API
 

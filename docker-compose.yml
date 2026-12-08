@@ -46,6 +46,7 @@ services:
       - "8888:8888"
     volumes:
       - .:/app
+      - hf_cache:/root/.cache/huggingface
 
   api:
     build: .
@@ -66,8 +67,10 @@ services:
       - "8000:8000"
     volumes:
       - .:/app
+      - hf_cache:/root/.cache/huggingface
 
 volumes:
   db:
   configdb:
   mongot:
+  hf_cache:   # modelos de Hugging Face (se descargan una sola vez)
