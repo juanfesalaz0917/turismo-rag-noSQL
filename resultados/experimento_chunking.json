@@ -1,0 +1,812 @@
+{
+  "k": 5,
+  "repeticiones": 3,
+  "filas": [
+    {
+      "hit": 1.0,
+      "mrr": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "evidencia": 1.0,
+      "id": "Q01",
+      "tipo_pregunta": "dato_puntual",
+      "estrategia": "fixed-size",
+      "modo": "vectorial",
+      "latencia_ms": 246.8,
+      "documentos_recuperados": [
+        "Cartagena de Indias",
+        "Cartagena de Indias",
+        "Cartagena de Indias",
+        "Cartagena de Indias",
+        "Cartagena de Indias"
+      ]
+    },
+    {
+      "hit": 1.0,
+      "mrr": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "evidencia": 1.0,
+      "id": "Q01",
+      "tipo_pregunta": "dato_puntual",
+      "estrategia": "fixed-size",
+      "modo": "hibrida",
+      "latencia_ms": 362.8,
+      "documentos_recuperados": [
+        "Cartagena de Indias",
+        "Cartagena de Indias",
+        "Cartagena de Indias",
+        "Cartagena de Indias",
+        "Cartagena de Indias"
+      ]
+    },
+    {
+      "hit": 1.0,
+      "mrr": 1.0,
+      "precision": 0.8,
+      "recall": 1.0,
+      "evidencia": 1.0,
+      "id": "Q01",
+      "tipo_pregunta": "dato_puntual",
+      "estrategia": "sentence-aware",
+      "modo": "vectorial",
+      "latencia_ms": 249.4,
+      "documentos_recuperados": [
+        "Cartagena de Indias",
+        "Cartagena de Indias",
+        "Cartagena de Indias",
+        "Turismo en Colombia",
+        "Cartagena de Indias"
+      ]
+    },
+    {
+      "hit": 1.0,
+      "mrr": 1.0,
+      "precision": 0.8,
+      "recall": 1.0,
+      "evidencia": 1.0,
+      "id": "Q01",
+      "tipo_pregunta": "dato_puntual",
+      "estrategia": "sentence-aware",
+      "modo": "hibrida",
+      "latencia_ms": 414.8,
+      "documentos_recuperados": [
+        "Cartagena de Indias",
+        "Cartagena de Indias",
+        "Cartagena de Indias",
+        "Cartagena de Indias",
+        "Barranquilla"
+      ]
+    },
+    {
+      "hit": 1.0,
+      "mrr": 0.25,
+      "precision": 0.4,
+      "recall": 1.0,
+      "evidencia": 0.5,
+      "id": "Q02",
+      "tipo_pregunta": "explicacion",
+      "estrategia": "fixed-size",
+      "modo": "vectorial",
+      "latencia_ms": 298.3,
+      "documentos_recuperados": [
+        "Cartagena de Indias: guía de viaje (Wikivoyage)",
+        "Cartagena de Indias: guía de viaje (Wikivoyage)",
+        "Cartagena de Indias: guía de viaje (Wikivoyage)",
+        "Cartagena de Indias",
+        "Cartagena de Indias"
+      ]
+    },
+    {
+      "hit": 1.0,
+      "mrr": 0.5,
+      "precision": 0.4,
+      "recall": 1.0,
+      "evidencia": 0.5,
+      "id": "Q02",
+      "tipo_pregunta": "explicacion",
+      "estrategia": "fixed-size",
+      "modo": "hibrida",
+      "latencia_ms": 419.8,
+      "documentos_recuperados": [
+        "Cartagena de Indias: guía de viaje (Wikivoyage)",
+        "Cartagena de Indias",
+        "Cartagena de Indias: guía de viaje (Wikivoyage)",
+        "Turismo en Colombia",
+        "Cartagena de Indias"
+      ]
+    },
+    {
+      "hit": 1.0,
+      "mrr": 1.0,
+      "precision": 0.4,
+      "recall": 1.0,
+      "evidencia": 0.5,
+      "id": "Q02",
+      "tipo_pregunta": "explicacion",
+      "estrategia": "sentence-aware",
+      "modo": "vectorial",
+      "latencia_ms": 263.8,
+      "documentos_recuperados": [
+        "Cartagena de Indias",
+        "Cartagena de Indias",
+        "Turismo en Colombia",
+        "Cartagena de Indias: guía de viaje (Wikivoyage)",
+        "Cartagena de Indias: guía de viaje (Wikivoyage)"
+      ]
+    },
+    {
+      "hit": 1.0,
+      "mrr": 0.5,
+      "precision": 0.6,
+      "recall": 1.0,
+      "evidencia": 0.0,
+      "id": "Q02",
+      "tipo_pregunta": "explicacion",
+      "estrategia": "sentence-aware",
+      "modo": "hibrida",
+      "latencia_ms": 359.5,
+      "documentos_recuperados": [
+        "Turismo en Colombia",
+        "Cartagena de Indias",
+        "Cartagena de Indias: guía de viaje (Wikivoyage)",
+        "Cartagena de Indias",
+        "Cartagena de Indias"
+      ]
+    },
+    {
+      "hit": 1.0,
+      "mrr": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "evidencia": 1.0,
+      "id": "Q03",
+      "tipo_pregunta": "explicacion",
+      "estrategia": "fixed-size",
+      "modo": "vectorial",
+      "latencia_ms": 322.2,
+      "documentos_recuperados": [
+        "Feria de las Flores",
+        "Feria de las Flores",
+        "Feria de las Flores",
+        "Feria de las Flores",
+        "Feria de las Flores"
+      ]
+    },
+    {
+      "hit": 1.0,
+      "mrr": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "evidencia": 1.0,
+      "id": "Q03",
+      "tipo_pregunta": "explicacion",
+      "estrategia": "fixed-size",
+      "modo": "hibrida",
+      "latencia_ms": 359.2,
+      "documentos_recuperados": [
+        "Feria de las Flores",
+        "Feria de las Flores",
+        "Feria de las Flores",
+        "Feria de las Flores",
+        "Feria de las Flores"
+      ]
+    },
+    {
+      "hit": 1.0,
+      "mrr": 1.0,
+      "precision": 0.8,
+      "recall": 1.0,
+      "evidencia": 1.0,
+      "id": "Q03",
+      "tipo_pregunta": "explicacion",
+      "estrategia": "sentence-aware",
+      "modo": "vectorial",
+      "latencia_ms": 316.5,
+      "documentos_recuperados": [
+        "Feria de las Flores",
+        "Feria de las Flores",
+        "Feria de las Flores",
+        "Feria de las Flores",
+        "Plaza de la Constitución (Ciudad de México)"
+      ]
+    },
+    {
+      "hit": 1.0,
+      "mrr": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "evidencia": 1.0,
+      "id": "Q03",
+      "tipo_pregunta": "explicacion",
+      "estrategia": "sentence-aware",
+      "modo": "hibrida",
+      "latencia_ms": 454.5,
+      "documentos_recuperados": [
+        "Feria de las Flores",
+        "Feria de las Flores",
+        "Feria de las Flores",
+        "Feria de las Flores",
+        "Feria de las Flores"
+      ]
+    },
+    {
+      "hit": 1.0,
+      "mrr": 0.25,
+      "precision": 0.4,
+      "recall": 1.0,
+      "evidencia": 1.0,
+      "id": "Q04",
+      "tipo_pregunta": "dato_puntual",
+      "estrategia": "fixed-size",
+      "modo": "vectorial",
+      "latencia_ms": 246.5,
+      "documentos_recuperados": [
+        "Salento (Quindío)",
+        "Parque del Café",
+        "Eje cafetero",
+        "Paisaje Cultural Cafetero",
+        "Paisaje Cultural Cafetero"
+      ]
+    },
+    {
+      "hit": 1.0,
+      "mrr": 1.0,
+      "precision": 0.4,
+      "recall": 1.0,
+      "evidencia": 1.0,
+      "id": "Q04",
+      "tipo_pregunta": "dato_puntual",
+      "estrategia": "fixed-size",
+      "modo": "hibrida",
+      "latencia_ms": 381.7,
+      "documentos_recuperados": [
+        "Paisaje Cultural Cafetero",
+        "Eje cafetero",
+        "Salento (Quindío)",
+        "Eje cafetero",
+        "Paisaje Cultural Cafetero"
+      ]
+    },
+    {
+      "hit": 1.0,
+      "mrr": 0.3333333333333333,
+      "precision": 0.4,
+      "recall": 1.0,
+      "evidencia": 1.0,
+      "id": "Q04",
+      "tipo_pregunta": "dato_puntual",
+      "estrategia": "sentence-aware",
+      "modo": "vectorial",
+      "latencia_ms": 276.5,
+      "documentos_recuperados": [
+        "Salento (Quindío)",
+        "Parque del Café",
+        "Paisaje Cultural Cafetero",
+        "Eje cafetero",
+        "Paisaje Cultural Cafetero"
+      ]
+    },
+    {
+      "hit": 1.0,
+      "mrr": 1.0,
+      "precision": 0.4,
+      "recall": 1.0,
+      "evidencia": 1.0,
+      "id": "Q04",
+      "tipo_pregunta": "dato_puntual",
+      "estrategia": "sentence-aware",
+      "modo": "hibrida",
+      "latencia_ms": 363.7,
+      "documentos_recuperados": [
+        "Paisaje Cultural Cafetero",
+        "Eje cafetero",
+        "Salento (Quindío)",
+        "Paisaje Cultural Cafetero",
+        "Parque del Café"
+      ]
+    },
+    {
+      "hit": 1.0,
+      "mrr": 1.0,
+      "precision": 0.4,
+      "recall": 1.0,
+      "evidencia": 1.0,
+      "id": "Q05",
+      "tipo_pregunta": "dato_puntual",
+      "estrategia": "fixed-size",
+      "modo": "vectorial",
+      "latencia_ms": 230.7,
+      "documentos_recuperados": [
+        "Valle de Cocora",
+        "Arroz con coco",
+        "Valle de Cocora",
+        "Arroz con coco",
+        "Manizales: guía de viaje (Wikivoyage)"
+      ]
+    },
+    {
+      "hit": 1.0,
+      "mrr": 1.0,
+      "precision": 0.6,
+      "recall": 1.0,
+      "evidencia": 1.0,
+      "id": "Q05",
+      "tipo_pregunta": "dato_puntual",
+      "estrategia": "fixed-size",
+      "modo": "hibrida",
+      "latencia_ms": 355.0,
+      "documentos_recuperados": [
+        "Valle de Cocora",
+        "Valle de Cocora",
+        "Salento (Quindío)",
+        "Valle de Cocora",
+        "Arroz con coco"
+      ]
+    },
+    {
+      "hit": 1.0,
+      "mrr": 1.0,
+      "precision": 0.4,
+      "recall": 1.0,
+      "evidencia": 1.0,
+      "id": "Q05",
+      "tipo_pregunta": "dato_puntual",
+      "estrategia": "sentence-aware",
+      "modo": "vectorial",
+      "latencia_ms": 326.1,
+      "documentos_recuperados": [
+        "Valle de Cocora",
+        "Salento (Quindío)",
+        "Cartagena de Indias",
+        "Valle de Cocora",
+        "Armenia (Quindío)"
+      ]
+    },
+    {
+      "hit": 1.0,
+      "mrr": 1.0,
+      "precision": 0.8,
+      "recall": 1.0,
+      "evidencia": 1.0,
+      "id": "Q05",
+      "tipo_pregunta": "dato_puntual",
+      "estrategia": "sentence-aware",
+      "modo": "hibrida",
+      "latencia_ms": 385.8,
+      "documentos_recuperados": [
+        "Valle de Cocora",
+        "Salento (Quindío)",
+        "Valle de Cocora",
+        "Valle de Cocora",
+        "Valle de Cocora"
+      ]
+    },
+    {
+      "hit": 1.0,
+      "mrr": 1.0,
+      "precision": 0.2,
+      "recall": 1.0,
+      "evidencia": 0.0,
+      "id": "Q06",
+      "tipo_pregunta": "explicacion",
+      "estrategia": "fixed-size",
+      "modo": "vectorial",
+      "latencia_ms": 247.6,
+      "documentos_recuperados": [
+        "Metrocable de Medellín",
+        "Metro de Medellín",
+        "Plaza Botero",
+        "Cerro Nutibara",
+        "Medellín: guía de viaje (Wikivoyage)"
+      ]
+    },
+    {
+      "hit": 1.0,
+      "mrr": 0.2,
+      "precision": 0.2,
+      "recall": 1.0,
+      "evidencia": 0.5,
+      "id": "Q06",
+      "tipo_pregunta": "explicacion",
+      "estrategia": "fixed-size",
+      "modo": "hibrida",
+      "latencia_ms": 371.7,
+      "documentos_recuperados": [
+        "San Javier (Medellín)",
+        "Cerro Nutibara",
+        "Metro de Medellín",
+        "Plaza Botero",
+        "Metrocable de Medellín"
+      ]
+    },
+    {
+      "hit": 1.0,
+      "mrr": 0.5,
+      "precision": 0.2,
+      "recall": 1.0,
+      "evidencia": 0.5,
+      "id": "Q06",
+      "tipo_pregunta": "explicacion",
+      "estrategia": "sentence-aware",
+      "modo": "vectorial",
+      "latencia_ms": 247.3,
+      "documentos_recuperados": [
+        "San Javier (Medellín)",
+        "Metrocable de Medellín",
+        "Plaza Botero",
+        "Tokio: guía de viaje (Wikivoyage)",
+        "Metro de Medellín"
+      ]
+    },
+    {
+      "hit": 1.0,
+      "mrr": 1.0,
+      "precision": 0.4,
+      "recall": 1.0,
+      "evidencia": 0.5,
+      "id": "Q06",
+      "tipo_pregunta": "explicacion",
+      "estrategia": "sentence-aware",
+      "modo": "hibrida",
+      "latencia_ms": 332.4,
+      "documentos_recuperados": [
+        "Metrocable de Medellín",
+        "San Javier (Medellín)",
+        "Metro de Medellín",
+        "San Javier (Medellín)",
+        "Metrocable de Medellín"
+      ]
+    },
+    {
+      "hit": 1.0,
+      "mrr": 0.3333333333333333,
+      "precision": 0.2,
+      "recall": 1.0,
+      "evidencia": 1.0,
+      "id": "Q07",
+      "tipo_pregunta": "dato_puntual",
+      "estrategia": "fixed-size",
+      "modo": "vectorial",
+      "latencia_ms": 255.9,
+      "documentos_recuperados": [
+        "Popayán",
+        "Barranquilla",
+        "Carnaval de Barranquilla",
+        "Cusco",
+        "Popayán: guía de viaje (Wikivoyage)"
+      ]
+    },
+    {
+      "hit": 1.0,
+      "mrr": 1.0,
+      "precision": 0.2,
+      "recall": 1.0,
+      "evidencia": 1.0,
+      "id": "Q07",
+      "tipo_pregunta": "dato_puntual",
+      "estrategia": "fixed-size",
+      "modo": "hibrida",
+      "latencia_ms": 335.2,
+      "documentos_recuperados": [
+        "Carnaval de Barranquilla",
+        "Barranquilla",
+        "Barranquilla: guía de viaje (Wikivoyage)",
+        "Barranquilla: guía de viaje (Wikivoyage)",
+        "Monte Fuji"
+      ]
+    },
+    {
+      "hit": 1.0,
+      "mrr": 0.5,
+      "precision": 0.2,
+      "recall": 1.0,
+      "evidencia": 1.0,
+      "id": "Q07",
+      "tipo_pregunta": "dato_puntual",
+      "estrategia": "sentence-aware",
+      "modo": "vectorial",
+      "latencia_ms": 238.2,
+      "documentos_recuperados": [
+        "Estambul",
+        "Carnaval de Barranquilla",
+        "Barranquilla: guía de viaje (Wikivoyage)",
+        "Barranquilla",
+        "Chichén Itzá"
+      ]
+    },
+    {
+      "hit": 1.0,
+      "mrr": 1.0,
+      "precision": 0.4,
+      "recall": 1.0,
+      "evidencia": 1.0,
+      "id": "Q07",
+      "tipo_pregunta": "dato_puntual",
+      "estrategia": "sentence-aware",
+      "modo": "hibrida",
+      "latencia_ms": 365.8,
+      "documentos_recuperados": [
+        "Carnaval de Barranquilla",
+        "Barranquilla",
+        "Estambul",
+        "Carnaval de Barranquilla",
+        "Barranquilla: guía de viaje (Wikivoyage)"
+      ]
+    },
+    {
+      "hit": 1.0,
+      "mrr": 0.5,
+      "precision": 0.6,
+      "recall": 1.0,
+      "evidencia": 1.0,
+      "id": "Q08",
+      "tipo_pregunta": "dato_puntual",
+      "estrategia": "fixed-size",
+      "modo": "vectorial",
+      "latencia_ms": 230.1,
+      "documentos_recuperados": [
+        "La Candelaria, Bogotá",
+        "Gold Museum, Bogotá",
+        "Cartagena (Colombia) travel guide (Wikivoyage)",
+        "Gold Museum, Bogotá",
+        "Gold Museum, Bogotá"
+      ]
+    },
+    {
+      "hit": 1.0,
+      "mrr": 1.0,
+      "precision": 0.6,
+      "recall": 1.0,
+      "evidencia": 1.0,
+      "id": "Q08",
+      "tipo_pregunta": "dato_puntual",
+      "estrategia": "fixed-size",
+      "modo": "hibrida",
+      "latencia_ms": 383.2,
+      "documentos_recuperados": [
+        "Gold Museum, Bogotá",
+        "Gold Museum, Bogotá",
+        "Gold Museum, Bogotá",
+        "La Candelaria, Bogotá",
+        "National Museum of Colombia"
+      ]
+    },
+    {
+      "hit": 1.0,
+      "mrr": 1.0,
+      "precision": 0.2,
+      "recall": 1.0,
+      "evidencia": 0.5,
+      "id": "Q08",
+      "tipo_pregunta": "dato_puntual",
+      "estrategia": "sentence-aware",
+      "modo": "vectorial",
+      "latencia_ms": 282.4,
+      "documentos_recuperados": [
+        "Gold Museum, Bogotá",
+        "La Candelaria, Bogotá",
+        "La Candelaria, Bogotá",
+        "Cartagena (Colombia) travel guide (Wikivoyage)",
+        "Bogotá travel guide (Wikivoyage)"
+      ]
+    },
+    {
+      "hit": 1.0,
+      "mrr": 1.0,
+      "precision": 0.6,
+      "recall": 1.0,
+      "evidencia": 0.5,
+      "id": "Q08",
+      "tipo_pregunta": "dato_puntual",
+      "estrategia": "sentence-aware",
+      "modo": "hibrida",
+      "latencia_ms": 330.5,
+      "documentos_recuperados": [
+        "Gold Museum, Bogotá",
+        "La Candelaria, Bogotá",
+        "Cartagena (Colombia) travel guide (Wikivoyage)",
+        "Gold Museum, Bogotá",
+        "Gold Museum, Bogotá"
+      ]
+    },
+    {
+      "hit": 0.0,
+      "mrr": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "evidencia": 0.6666666666666666,
+      "id": "Q09",
+      "tipo_pregunta": "sintesis",
+      "estrategia": "fixed-size",
+      "modo": "vectorial",
+      "latencia_ms": 312.0,
+      "documentos_recuperados": [
+        "Bandeja paisa",
+        "Cusco",
+        "Bandeja paisa",
+        "Bandeja paisa",
+        "Bandeja paisa"
+      ]
+    },
+    {
+      "hit": 1.0,
+      "mrr": 0.25,
+      "precision": 0.2,
+      "recall": 1.0,
+      "evidencia": 1.0,
+      "id": "Q09",
+      "tipo_pregunta": "sintesis",
+      "estrategia": "fixed-size",
+      "modo": "hibrida",
+      "latencia_ms": 343.6,
+      "documentos_recuperados": [
+        "Bandeja paisa",
+        "Bandeja paisa",
+        "Bandeja paisa",
+        "Gastronomía de Colombia",
+        "Cultura de Colombia"
+      ]
+    },
+    {
+      "hit": 1.0,
+      "mrr": 0.5,
+      "precision": 0.2,
+      "recall": 1.0,
+      "evidencia": 1.0,
+      "id": "Q09",
+      "tipo_pregunta": "sintesis",
+      "estrategia": "sentence-aware",
+      "modo": "vectorial",
+      "latencia_ms": 238.6,
+      "documentos_recuperados": [
+        "Cultura de Colombia",
+        "Gastronomía de Colombia",
+        "Bandeja paisa",
+        "Bandeja paisa",
+        "Bandeja paisa"
+      ]
+    },
+    {
+      "hit": 1.0,
+      "mrr": 0.2,
+      "precision": 0.2,
+      "recall": 1.0,
+      "evidencia": 1.0,
+      "id": "Q09",
+      "tipo_pregunta": "sintesis",
+      "estrategia": "sentence-aware",
+      "modo": "hibrida",
+      "latencia_ms": 373.5,
+      "documentos_recuperados": [
+        "Bandeja paisa",
+        "Bandeja paisa",
+        "Bandeja paisa",
+        "Bandeja paisa",
+        "Gastronomía de Colombia"
+      ]
+    },
+    {
+      "hit": 1.0,
+      "mrr": 0.5,
+      "precision": 0.4,
+      "recall": 0.5,
+      "evidencia": 1.0,
+      "id": "Q10",
+      "tipo_pregunta": "sintesis",
+      "estrategia": "fixed-size",
+      "modo": "vectorial",
+      "latencia_ms": 245.9,
+      "documentos_recuperados": [
+        "Santa Marta: guía de viaje (Wikivoyage)",
+        "Salento (Quindío)",
+        "Eje cafetero",
+        "Parque del Café",
+        "Parque del Café"
+      ]
+    },
+    {
+      "hit": 1.0,
+      "mrr": 1.0,
+      "precision": 0.4,
+      "recall": 0.5,
+      "evidencia": 1.0,
+      "id": "Q10",
+      "tipo_pregunta": "sintesis",
+      "estrategia": "fixed-size",
+      "modo": "hibrida",
+      "latencia_ms": 436.4,
+      "documentos_recuperados": [
+        "Eje cafetero",
+        "Santa Marta: guía de viaje (Wikivoyage)",
+        "Leticia: guía de viaje (Wikivoyage)",
+        "Salento (Quindío)",
+        "Río de Janeiro: guía de viaje (Wikivoyage)"
+      ]
+    },
+    {
+      "hit": 1.0,
+      "mrr": 1.0,
+      "precision": 0.6,
+      "recall": 0.5,
+      "evidencia": 1.0,
+      "id": "Q10",
+      "tipo_pregunta": "sintesis",
+      "estrategia": "sentence-aware",
+      "modo": "vectorial",
+      "latencia_ms": 285.6,
+      "documentos_recuperados": [
+        "Salento (Quindío)",
+        "Eje cafetero",
+        "Café de Colombia",
+        "Parque del Café",
+        "Eje cafetero"
+      ]
+    },
+    {
+      "hit": 1.0,
+      "mrr": 1.0,
+      "precision": 0.8,
+      "recall": 0.5,
+      "evidencia": 1.0,
+      "id": "Q10",
+      "tipo_pregunta": "sintesis",
+      "estrategia": "sentence-aware",
+      "modo": "hibrida",
+      "latencia_ms": 430.8,
+      "documentos_recuperados": [
+        "Eje cafetero",
+        "Eje cafetero",
+        "Salento (Quindío)",
+        "Río de Janeiro: guía de viaje (Wikivoyage)",
+        "Eje cafetero"
+      ]
+    }
+  ],
+  "promedios": [
+    {
+      "estrategia": "fixed-size",
+      "modo": "hibrida",
+      "consultas": 10,
+      "hit": 1.0,
+      "mrr": 0.795,
+      "precision": 0.5,
+      "recall": 0.95,
+      "evidencia": 0.9,
+      "latencia_ms": 374.86
+    },
+    {
+      "estrategia": "fixed-size",
+      "modo": "vectorial",
+      "consultas": 10,
+      "hit": 0.9,
+      "mrr": 0.583,
+      "precision": 0.46,
+      "recall": 0.85,
+      "evidencia": 0.817,
+      "latencia_ms": 263.6
+    },
+    {
+      "estrategia": "sentence-aware",
+      "modo": "hibrida",
+      "consultas": 10,
+      "hit": 1.0,
+      "mrr": 0.87,
+      "precision": 0.6,
+      "recall": 0.95,
+      "evidencia": 0.8,
+      "latencia_ms": 381.13
+    },
+    {
+      "estrategia": "sentence-aware",
+      "modo": "vectorial",
+      "consultas": 10,
+      "hit": 1.0,
+      "mrr": 0.783,
+      "precision": 0.42,
+      "recall": 0.95,
+      "evidencia": 0.85,
+      "latencia_ms": 272.44
+    }
+  ]
+}

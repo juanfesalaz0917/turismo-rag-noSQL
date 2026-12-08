@@ -22,8 +22,8 @@
       "id": "D3",
       "modalidad": "texto→imagen",
       "endpoint": "/search/imagenes",
-      "descripcion": "CLIP codifica el texto y busca las fotos más cercanas.",
-      "cuerpo": {"consulta": "palmas de cera altísimas entre montañas verdes", "k": 3}
+      "descripcion": "CLIP codifica el texto y busca las fotos más cercanas. Se consulta en inglés porque CLIP rinde mucho mejor así que en español.",
+      "cuerpo": {"consulta": "tall wax palm trees in green mountains", "k": 3}
     },
     {
       "id": "D4",

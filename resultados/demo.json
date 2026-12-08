@@ -1,0 +1,377 @@
+[
+  {
+    "id": "D1",
+    "modalidad": "texto→texto (RAG)",
+    "endpoint": "/rag",
+    "descripcion": "Pregunta de explicación: recupera contexto híbrido y el LLM responde citando las fuentes.",
+    "peticion": {
+      "pregunta": "¿Qué es el Metrocable de Medellín y qué cambió para los barrios de ladera?",
+      "modo": "hibrida",
+      "estrategia_chunking": "sentence-aware",
+      "k": 5,
+      "filtros": {
+        "idioma": "es"
+      }
+    },
+    "respuesta": {
+      "pregunta": "¿Qué es el Metrocable de Medellín y qué cambió para los barrios de ladera?",
+      "respuesta": "El Metrocable de Medellín es un sistema de teleférico complementario al metro que atiende a los sectores menos favorecidos de la ciudad, especialmente a las comunas de ladera, integrándolos con el Metro de Medellín y sirviendo como fuente alimentadora del mismo [1].  \n\nCon su implementación, los barrios de ladera obtuvieron una nueva vía de transporte que los conecta directamente con el resto de la ciudad, mejorando su movilidad y acceso a servicios y oportunidades. Por ejemplo, la línea J cruza el sector noroccidental de la comuna 13, ofreciendo estaciones en San Javier y Juan XXIII, y otros corredores (Calle 107, Carrera 45‑46, Calle 30, circunvalar) enlazan barrios de ladera con estaciones del metro y con la Universidad de Medellín [5].",
+      "fuentes": [
+        {
+          "chunk_id": "6b1791d7ba6895178c61df49",
+          "doc_id": "c05494e7659e24bef55f5f8e",
+          "titulo": "Metrocable de Medellín",
+          "chunk_texto": "El metrocable es complementario al metro de Medellín, y atiende las necesidades de transporte de algunos de los sectores menos favorecidos de la ciudad como las comunas nororientales, el oriente y el occidente. Este sistema ha servido para integrar a algunas comunas o áreas de difícil acceso con el Metro de Medellín.\n\nEl sistema está compuesto por seis líneas en operación líneas, la H, la J, la K, la L, la M y la P, que se complementan y se enlazan con las líneas férreas A y B. Es así que el Metrocable sirve también como fuente alimentadora del Metro. Cada línea está identificada con una letra y un color. Fueron inauguradas entre el 2004 y el 2021.",
+          "puntaje": 0.03200204813108039,
+          "estrategia_chunking": "sentence-aware",
+          "idioma": "es",
+          "fecha": "2026-10-23"
+        },
+        {
+          "chunk_id": "6b1791f2ba6895178c61dfd4",
+          "doc_id": "48047a57b7e03908d094c9b7",
+          "titulo": "San Javier (Medellín)",
+          "chunk_texto": "Desde 1996, la comuna 13 cuenta con una estación del Metro de Medellín, la Estación San Javier ubicada en el extremo oriental de la comuna. Además, como aporte a la movilidad de una parte de la comuna 13, desde el 3 de marzo del 2008 la línea J del Metrocable, integrada a la línea B en la estación San Javier del Metro de Medellín, cruza el sector noroccidental de esta comuna, donde se encuentran dos de sus estaciones: San Javier y Juan XXIII.",
+          "puntaje": 0.031099324975891997,
+          "estrategia_chunking": "sentence-aware",
+          "idioma": "es",
+          "fecha": "2026-07-03"
+        },
+        {
+          "chunk_id": "6b1791e2ba6895178c61df6c",
+          "doc_id": "3ce022f53aeaa696821f68a7",
+          "titulo": "Metro de Medellín",
+          "chunk_texto": "Su administración está a cargo de la empresa de capital estatal Empresa de Transporte Masivo del Valle de Aburrá Ltda. – Metro de Medellín Ltda.\nForma parte del Sistema integrado de transporte del Valle de Aburrá –SITVA–, junto al Metrocable, al Metroplús, al Sistema integrado de transporte –SIT– y al Tranvía de Medellín.\nComo la primera experiencia de transporte masivo moderno en Colombia y el único sistema de metro en el país, el Metro de Medellín corresponde a los planes urbanísticos más elaborados del departamento de Antioquia.",
+          "puntaje": 0.030309988518943745,
+          "estrategia_chunking": "sentence-aware",
+          "idioma": "es",
+          "fecha": "2026-10-10"
+        },
+        {
+          "chunk_id": "6b1791f2ba6895178c61dfd5",
+          "doc_id": "48047a57b7e03908d094c9b7",
+          "titulo": "San Javier (Medellín)",
+          "chunk_texto": "Además, como aporte a la movilidad de una parte de la comuna 13, desde el 3 de marzo del 2008 la línea J del Metrocable, integrada a la línea B en la estación San Javier del Metro de Medellín, cruza el sector noroccidental de esta comuna, donde se encuentran dos de sus estaciones: San Javier y Juan XXIII.\n\nBiblioteca San Javier\nLínea J de metrocable (San Javier-La Aurora)\nMirador del barrio Juan XXIII parte alta\nEscaleras eléctricas al aire libre (Las Independencias)\nGraffiti Tour (Las Independencias)\nCasa Kolacho (San Javier II)\nCorredor verde de la Hueso ([Suramericana-]San Javier-Eduardo Santos)\nUVA San Javier «Huellas de vida» (Veinte de Julio)\nPantalla de agua (San Javier I)\nMuseo Escolar de la Memoria de la Comuna 13 - MEMC13, en la IE Eduardo Santos\nCiudadela universitaria de Occidente",
+          "puntaje": 0.01639344262295082,
+          "estrategia_chunking": "sentence-aware",
+          "idioma": "es",
+          "fecha": "2026-07-03"
+        },
+        {
+          "chunk_id": "6b1791d7ba6895178c61df41",
+          "doc_id": "c05494e7659e24bef55f5f8e",
+          "titulo": "Metrocable de Medellín",
+          "chunk_texto": "Un corredor por la Calle 107 que conecta la Estación Acevedo con el barrio Santo Domingo Savio por medio de un teleférico.\nUn corredor por la Carrera 45 y 46 que conecta la Estación Hospital con el barrio Aranjuez.\nUn corredor por la Calle 30 que conecta la Estación Industriales con la Universidad de Medellín.\nUn corredor circunvalar en el centro que conecta la Estación Prado, Estación Cisneros y la Estación Alpujarra.\nEn el 2000 se realizaron estudios de prefactibilidad de los corredores, estos estudios fueron presentados a la administración municipal y a los candidatos a la Alcaldía de Medellín.",
+          "puntaje": 0.016129032258064516,
+          "estrategia_chunking": "sentence-aware",
+          "idioma": "es",
+          "fecha": "2026-10-23"
+        }
+      ],
+      "estrategia_chunking": "sentence-aware",
+      "modelo_llm": "openai/gpt-oss-20b",
+      "latencia_ms": 1882.7
+    },
+    "error": null,
+    "tiempo_total_ms": 1909.1
+  },
+  {
+    "id": "D2",
+    "modalidad": "texto→texto (búsqueda con filtro)",
+    "endpoint": "/search",
+    "descripcion": "Búsqueda híbrida en inglés con filtro de idioma dentro del índice vectorial.",
+    "peticion": {
+      "consulta": "What does the Gold Museum in Bogotá exhibit?",
+      "modo": "hibrida",
+      "estrategia_chunking": "fixed-size",
+      "k": 3,
+      "filtros": {
+        "idioma": "en"
+      }
+    },
+    "respuesta": {
+      "consulta": "What does the Gold Museum in Bogotá exhibit?",
+      "modo": "hibrida",
+      "estrategia_chunking": "fixed-size",
+      "total": 3,
+      "resultados": [
+        {
+          "chunk_id": "6b179184ba6895178c61dd91",
+          "doc_id": "9dac9229d0fd93bc5fe43a8a",
+          "titulo": "Gold Museum, Bogotá",
+          "chunk_texto": "The Museum of Gold (Spanish: Museo del Oro) is an archaeology museum located in Bogotá, Colombia. It is one of the most visited tourist highlights in the country. The museum receives around 500,000 tourists per year.\nThe museum displays a selection of pre-Columbian gold and other metal alloys, such as Tumbaga, and contains the largest collection of gold artifacts in the world in its exhibition rooms on the second and third floors. Together with pottery, stone, shell, wood and textile objects, these items, made of what indigenous cultures considered to be a sacred metal, testify to the life and thought of the different societies which lived in present-day Colombia before the Spanish conquest of the Americas. Many indigenous groups did not consider gold to be a source of wealth, but rather held the belief it was charged with symbolic and religious values. The Spaniards, for example, reported the Inca royal family claimed to be descendants of the sun and the moon, and that gold was the \"sweat of the sun\" and silver the \"tears of the moon.\"\n\nIn 1934, the Bank of the Republic began helping to protect the archaeological patrimony of Colombia. The object known as Poporo Quimbaya was the first one in a collection. It has been on exhibition for 70",
+          "puntaje": 0.032018442622950824,
+          "estrategia_chunking": "fixed-size",
+          "idioma": "en",
+          "fecha": "2026-11-04"
+        },
+        {
+          "chunk_id": "6b179184ba6895178c61dd93",
+          "doc_id": "9dac9229d0fd93bc5fe43a8a",
+          "titulo": "Gold Museum, Bogotá",
+          "chunk_texto": "agena.\n\nThe museum has a collection of 55,000 pieces, 6,000 of which are on display in their expanded building. There are bilingual descriptions of almost all exhibits. On the first floor houses the museum's main entrance, a shop, and a restaurant.\nExhibitions begin on the second floor. The main room is called \"People and Gold in pre-Hispanic Colombia\". In glass vitrines display goldsmiths' work from the different cultures which inhabited Colombia before the Spanish colonists arrived. The permanent exhibition is divided into different halls for every culture: Calima, Quimbaya, Muisca, Zenú, Tierradentro, San Agustín, Tolima, Tairona, and Urabá, and a special room called \"After Columbus\" (Después de Colón).\nThe exposition continues on the third floor, with \"The Flying Chamanic\" and \"The Offering.\" The first shows the process of a shamanic ceremony with its different gold pieces, the second is divided into three parts: the \"Offering Room\", the \"Offering Boat\", and the \"Lake\".\nAt the end of the exposition, there is a \"Profunditation Room\" with artistic videos about the most important gold pieces of the museum.",
+          "puntaje": 0.03200204813108039,
+          "estrategia_chunking": "fixed-size",
+          "idioma": "en",
+          "fecha": "2026-11-04"
+        },
+        {
+          "chunk_id": "6b179184ba6895178c61dd94",
+          "doc_id": "9dac9229d0fd93bc5fe43a8a",
+          "titulo": "Gold Museum, Bogotá",
+          "chunk_texto": "Lake\".\nAt the end of the exposition, there is a \"Profunditation Room\" with artistic videos about the most important gold pieces of the museum.\nOn the fourth floor, the museum has an Exploratorium for the purpose of promoting interaction, participation and reflection around the diversity and meaning of the heritage preserved in the museum.\nAdditionally, the Museo del Oro also allows research visits and has a \"specialized advisory service,\" through which researchers can access collections.\nThe museum has also engaged with internationally located museums in the past. In 2022, the Museo del Oro in Bogota loaned many works to Los Angeles County Museum of Art (LACMA) for an exhibition titled \"The Portable Universe / El Universo en Tus Manos: Thought and Splendor of Indigenous Colombia.\" This exhibition comprised approximately 400 works, from figurative ceramics and ceremonial tools to textiles and metalworks.",
+          "puntaje": 0.0315136476426799,
+          "estrategia_chunking": "fixed-size",
+          "idioma": "en",
+          "fecha": "2026-11-04"
+        }
+      ],
+      "latencia_ms": 452.4
+    },
+    "error": null,
+    "tiempo_total_ms": 459.5
+  },
+  {
+    "id": "D3",
+    "modalidad": "texto→imagen",
+    "endpoint": "/search/imagenes",
+    "descripcion": "CLIP codifica el texto y busca las fotos más cercanas. Se consulta en inglés porque CLIP rinde mucho mejor así que en español.",
+    "peticion": {
+      "consulta": "tall wax palm trees in green mountains",
+      "k": 3
+    },
+    "respuesta": {
+      "tipo_consulta": "texto",
+      "total": 3,
+      "resultados": [
+        {
+          "imagen_id": "02dedd4cf7698d06835f77ec",
+          "ruta_archivo": "data/imagenes/valle_cocora.jpg",
+          "url": "/imagenes/valle_cocora.jpg",
+          "descripcion": "Valle de Cocora",
+          "licencia": "CC BY-SA 4.0",
+          "autor": "Tefalifenature",
+          "etiquetas": [
+            "valle de cocora",
+            "salento",
+            "colombia",
+            "reserva_natural"
+          ],
+          "id_ciudad": "f1ade458166614ef3dd121ba",
+          "ciudad": "Salento",
+          "puntaje": 0.6627944111824036
+        },
+        {
+          "imagen_id": "b8eff40bd46a11499dee6b36",
+          "ruta_archivo": "data/imagenes/cerro_nutibara.jpg",
+          "url": "/imagenes/cerro_nutibara.jpg",
+          "descripcion": "Cerro Nutibara. Cerro Nutibara, Medellín (Colombia)",
+          "licencia": "CC BY-SA 3.0",
+          "autor": "Jorge Gomez ( Kroyf )",
+          "etiquetas": [
+            "cerro nutibara",
+            "medellín",
+            "colombia",
+            "mirador"
+          ],
+          "id_ciudad": "2fa9b258e11d8f03002d2b1d",
+          "ciudad": "Medellín",
+          "puntaje": 0.6393681764602661
+        },
+        {
+          "imagen_id": "70728ea109ddc802badc979f",
+          "ruta_archivo": "data/imagenes/ciudad_perdida.jpg",
+          "url": "/imagenes/ciudad_perdida.jpg",
+          "descripcion": "Ciudad Perdida. imagen de las terrazas de ciudad perdida",
+          "licencia": "CC BY-SA 4.0",
+          "autor": "Giancarlos1234",
+          "etiquetas": [
+            "ciudad perdida",
+            "santa marta",
+            "colombia",
+            "otro"
+          ],
+          "id_ciudad": "7d76574035ec847342e86e2a",
+          "ciudad": "Santa Marta",
+          "puntaje": 0.6327871084213257
+        }
+      ],
+      "latencia_ms": 404.3
+    },
+    "error": null,
+    "tiempo_total_ms": 411.0
+  },
+  {
+    "id": "D4",
+    "modalidad": "imagen→imagen",
+    "endpoint": "/search/imagenes",
+    "descripcion": "Fotos parecidas a la del Valle de Cocora (la propia foto no se devuelve).",
+    "peticion": {
+      "k": 3,
+      "imagen_id": "02dedd4cf7698d06835f77ec"
+    },
+    "respuesta": {
+      "tipo_consulta": "imagen",
+      "total": 3,
+      "resultados": [
+        {
+          "imagen_id": "70728ea109ddc802badc979f",
+          "ruta_archivo": "data/imagenes/ciudad_perdida.jpg",
+          "url": "/imagenes/ciudad_perdida.jpg",
+          "descripcion": "Ciudad Perdida. imagen de las terrazas de ciudad perdida",
+          "licencia": "CC BY-SA 4.0",
+          "autor": "Giancarlos1234",
+          "etiquetas": [
+            "ciudad perdida",
+            "santa marta",
+            "colombia",
+            "otro"
+          ],
+          "id_ciudad": "7d76574035ec847342e86e2a",
+          "ciudad": "Santa Marta",
+          "puntaje": 0.9180471897125244
+        },
+        {
+          "imagen_id": "eed4b321d0423a55fbc95b74",
+          "ruta_archivo": "data/imagenes/farallones_cali.jpg",
+          "url": "/imagenes/farallones_cali.jpg",
+          "descripcion": "Farallones de Cali. Paque Nacional Natural Farrallones de Cali- Sendero Peñas Blancas \"Camino al Cielo\" La Peña a 2850 msnm",
+          "licencia": "CC BY-SA 4.0",
+          "autor": "Janer Eduardo Cubillos",
+          "etiquetas": [
+            "farallones de cali",
+            "cali",
+            "colombia",
+            "reserva_natural"
+          ],
+          "id_ciudad": "5a29ffd11f9e2d6fb5afe46b",
+          "ciudad": "Cali",
+          "puntaje": 0.9047458171844482
+        },
+        {
+          "imagen_id": "635d57c2d62709509cb6ae09",
+          "ruta_archivo": "data/imagenes/sierra_nevada_santa_marta.jpg",
+          "url": "/imagenes/sierra_nevada_santa_marta.jpg",
+          "descripcion": "Sierra Nevada de Santa Marta. This is an image of the Biosphere Reserve or a Geopark :",
+          "licencia": "CC BY-SA 4.0",
+          "autor": "Lobocordero5",
+          "etiquetas": [
+            "sierra nevada de santa marta",
+            "santa marta",
+            "colombia",
+            "reserva_natural"
+          ],
+          "id_ciudad": "7d76574035ec847342e86e2a",
+          "ciudad": "Santa Marta",
+          "puntaje": 0.8963298797607422
+        }
+      ],
+      "latencia_ms": 519.7
+    },
+    "error": null,
+    "tiempo_total_ms": 526.0
+  },
+  {
+    "id": "D5",
+    "modalidad": "multimodal",
+    "endpoint": "/search/multimodal",
+    "descripcion": "Una sola consulta de texto devuelve fragmentos de texto (MiniLM) y fotos (CLIP).",
+    "peticion": {
+      "consulta": "Carnaval de Barranquilla",
+      "modo": "hibrida",
+      "estrategia_chunking": "sentence-aware",
+      "k_textos": 3,
+      "k_imagenes": 3
+    },
+    "respuesta": {
+      "consulta": "Carnaval de Barranquilla",
+      "textos": [
+        {
+          "chunk_id": "6b17921eba6895178c61e0ad",
+          "doc_id": "bdf113d1b8c8fc7fd476b276",
+          "titulo": "Carnaval de Barranquilla",
+          "chunk_texto": "Más de 80 mil hacedores de 845 grupos folclóricos actores en escena y 125 artesanos, participan en los más de 360 eventos del Portafolio de Estímulos del Carnaval de Barranquilla, lo que representa una contribución significativa a la diversificada agenda unificada y completa de la festividad.\nEl carnaval de Barranquilla es organizado por la empresa distrital Carnaval de Barranquilla, además de iniciativas ciudadanas como el Carnaval de la 44, el Carnaval del Suroccidente, el Carnaval del SurOriente, el Carnaval Gay, la Fundación Tambó, la Fundación Ay, Macondo.\nEl carnaval de Barranquilla es un acontecimiento en el que se expresa la variedad cultural y el folclor de la Región Caribe de Colombia, así como las más variadas manifestaciones locales, como la música popular y el baile.",
+          "puntaje": 0.032018442622950824,
+          "estrategia_chunking": "sentence-aware",
+          "idioma": "es",
+          "fecha": "2026-12-05"
+        },
+        {
+          "chunk_id": "6b17921eba6895178c61e0b6",
+          "doc_id": "bdf113d1b8c8fc7fd476b276",
+          "titulo": "Carnaval de Barranquilla",
+          "chunk_texto": "Es uno de los eventos más importantes del carnaval de Barranquilla, pues con ella se da inicio oficial a los pre-carnavales. En este acto que se celebra tradicionalmente en la Plaza de la Paz, el alcalde de la ciudad de Barranquilla hace entrega de las llaves de la ciudad a la Reina del Carnaval, ‘cediendo su poder’ por lo que dure la temporada carnavalera.\nEl \"Bando\" sería el \"decreto\" que da vía libre al jolgorio durante las carnestolendas y es leído por la Reina del Carnaval en un acto folclórico junto al rey Momo y los reyes del carnaval de los niños.",
+          "puntaje": 0.031054405392392875,
+          "estrategia_chunking": "sentence-aware",
+          "idioma": "es",
+          "fecha": "2026-12-05"
+        },
+        {
+          "chunk_id": "6b17921eba6895178c61e0b2",
+          "doc_id": "bdf113d1b8c8fc7fd476b276",
+          "titulo": "Carnaval de Barranquilla",
+          "chunk_texto": "Desde la década de 1880, las élites de Barranquilla comenzaron a interesarse por la organización de la fiesta. Según el historiador Adolfo Meisel Roca, esta situación dio pie al traslado a Barranquilla de los carnavales para su establecimiento definitivo en el siglo XX, cuando la ciudad vivía pleno auge económico y crecía demográficamente. Otros factores que favorecieron la llegada del carnaval a Barranquilla fueron la ausencia de un pasado colonial y la no prominencia de una fiesta religiosa, que permitieron que todos los barranquilleros gozaran de una celebración sin precedentes y sin importar la procedencia o creencia religiosa de los participantes del carnaval.",
+          "puntaje": 0.030158730158730156,
+          "estrategia_chunking": "sentence-aware",
+          "idioma": "es",
+          "fecha": "2026-12-05"
+        }
+      ],
+      "imagenes": [
+        {
+          "imagen_id": "5026f277308ad546772da34c",
+          "ruta_archivo": "data/imagenes/feria_cali.jpg",
+          "url": "/imagenes/feria_cali.jpg",
+          "descripcion": "Feria de Cali. Cali Viejo",
+          "licencia": "CC BY-SA 3.0",
+          "autor": "Marisol Ferreira",
+          "etiquetas": [
+            "feria de cali",
+            "cali",
+            "colombia",
+            "evento"
+          ],
+          "id_ciudad": "5a29ffd11f9e2d6fb5afe46b",
+          "ciudad": "Cali",
+          "puntaje": 0.6564555168151855
+        },
+        {
+          "imagen_id": "16d2d58afaf5a02a2929c7b9",
+          "ruta_archivo": "data/imagenes/ciudad_bucaramanga.jpg",
+          "url": "/imagenes/ciudad_bucaramanga.jpg",
+          "descripcion": "Bucaramanga. Bucaramanga desde Torre del Vento",
+          "licencia": "CC BY 4.0",
+          "autor": "Ángel Páez",
+          "etiquetas": [
+            "bucaramanga",
+            "colombia",
+            "ciudad"
+          ],
+          "id_ciudad": "c0914438ca32db36644413af",
+          "ciudad": "Bucaramanga",
+          "puntaje": 0.6446155905723572
+        },
+        {
+          "imagen_id": "15555e5a1e7541507f41943e",
+          "ruta_archivo": "data/imagenes/carnaval_barranquilla.jpg",
+          "url": "/imagenes/carnaval_barranquilla.jpg",
+          "descripcion": "Carnaval de Barranquilla. African warrior - Barranquilla's Carnival",
+          "licencia": "CC BY 3.0",
+          "autor": "Jdvillalobos",
+          "etiquetas": [
+            "carnaval de barranquilla",
+            "barranquilla",
+            "colombia",
+            "evento"
+          ],
+          "id_ciudad": "8e21b20e4a1aebe913867abb",
+          "ciudad": "Barranquilla",
+          "puntaje": 0.639867901802063
+        }
+      ],
+      "latencia_ms": 777.1
+    },
+    "error": null,
+    "tiempo_total_ms": 783.2
+  }
+]
