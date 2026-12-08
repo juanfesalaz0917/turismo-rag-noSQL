@@ -1,0 +1,45 @@
+{
+  "descripcion": "Demostración de la Entrega 2: 5 consultas que cubren texto→texto, texto→imagen, imagen→imagen y multimodal, todas contra la API.",
+  "consultas": [
+    {
+      "id": "D1",
+      "modalidad": "texto→texto (RAG)",
+      "endpoint": "/rag",
+      "descripcion": "Pregunta de explicación: recupera contexto híbrido y el LLM responde citando las fuentes.",
+      "cuerpo": {"pregunta": "¿Qué es el Metrocable de Medellín y qué cambió para los barrios de ladera?",
+                 "modo": "hibrida", "estrategia_chunking": "sentence-aware", "k": 5,
+                 "filtros": {"idioma": "es"}}
+    },
+    {
+      "id": "D2",
+      "modalidad": "texto→texto (búsqueda con filtro)",
+      "endpoint": "/search",
+      "descripcion": "Búsqueda híbrida en inglés con filtro de idioma dentro del índice vectorial.",
+      "cuerpo": {"consulta": "What does the Gold Museum in Bogotá exhibit?", "modo": "hibrida",
+                 "estrategia_chunking": "fixed-size", "k": 3, "filtros": {"idioma": "en"}}
+    },
+    {
+      "id": "D3",
+      "modalidad": "texto→imagen",
+      "endpoint": "/search/imagenes",
+      "descripcion": "CLIP codifica el texto y busca las fotos más cercanas.",
+      "cuerpo": {"consulta": "palmas de cera altísimas entre montañas verdes", "k": 3}
+    },
+    {
+      "id": "D4",
+      "modalidad": "imagen→imagen",
+      "endpoint": "/search/imagenes",
+      "descripcion": "Fotos parecidas a la del Valle de Cocora (la propia foto no se devuelve).",
+      "imagen_de": "valle_cocora.jpg",
+      "cuerpo": {"k": 3}
+    },
+    {
+      "id": "D5",
+      "modalidad": "multimodal",
+      "endpoint": "/search/multimodal",
+      "descripcion": "Una sola consulta de texto devuelve fragmentos de texto (MiniLM) y fotos (CLIP).",
+      "cuerpo": {"consulta": "Carnaval de Barranquilla", "modo": "hibrida", "estrategia_chunking": "sentence-aware",
+                 "k_textos": 3, "k_imagenes": 3}
+    }
+  ]
+}
