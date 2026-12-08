@@ -6,6 +6,7 @@
 #   mongodb  -> MongoDB Atlas Local (mongod + mongot). Trae Atlas Search y
 #               Atlas Vector Search ($vectorSearch) en local, igual que el
 #               cluster en la nube.
+#   api      -> API FastAPI (http://localhost:8000/docs).
 #   jupyter  -> JupyterLab con el código del repo montado en /app.
 #               Abrir http://localhost:8888  (token: JUPYTER_TOKEN, por defecto "turismorag").
 #
@@ -43,6 +44,26 @@ services:
       JUPYTER_TOKEN: ${JUPYTER_TOKEN:-turismorag}
     ports:
       - "8888:8888"
+    volumes:
+      - .:/app
+
+  api:
+    build: .
+    depends_on:
+      - mongodb
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      MONGO_MODO: ${MONGO_MODO:-local}
+      MONGO_HOST: mongodb
+      MONGO_PORT: "27017"
+      MONGO_LOCAL_USER: ${MONGO_LOCAL_USER:-admin}
+      MONGO_LOCAL_PASSWORD: ${MONGO_LOCAL_PASSWORD:-admin123}
+      MONGO_DB: ${MONGO_DB:-TurismoRAG}
+    command: uvicorn turismorag.api.main:app --host 0.0.0.0 --port 8000 --reload
+    ports:
+      - "8000:8000"
     volumes:
       - .:/app
 

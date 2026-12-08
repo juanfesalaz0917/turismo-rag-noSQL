@@ -27,6 +27,7 @@ Plataforma de información turística y urbana de Colombia que combina datos est
 │   ├── indexes.py              índices normales y vectoriales
 │   ├── db_init.py              crear colecciones, sincronizar índices, índices vectoriales
 │   └── casos_prueba.py         36 casos de prueba de los validadores
+├── src/turismorag/api/         API FastAPI: main.py (endpoints) y modelos.py (entradas y salidas)
 ├── scripts/
 │   ├── init_db.py              inicializa la base de datos
 │   └── verificar_validaciones.py
@@ -100,6 +101,18 @@ docker compose run --rm jupyter python scripts/verificar_validaciones.py
 - `--limpiar-antiguas` borra las 12 colecciones de la Entrega 1 (`Noticias`, `Hoteles`, `Usuarios`…). Pide confirmación.
 
 En **Google Colab**, crear los secretos `MONGO_MODO`, `MONGO_USER`, `MONGO_PASSWORD` y `MONGO_CLUSTER` (o `MONGO_URI`) y abrir el notebook.
+
+## API
+
+```bash
+docker compose up -d api          # http://localhost:8000/docs
+```
+
+| Endpoint | Descripción |
+|---|---|
+| `GET /health` | Comprueba que la API está arriba |
+| `POST /search` | Búsqueda vectorial o híbrida de chunks, con filtros por metadatos |
+| `POST /rag` | Respuesta generada por el LLM con el contexto recuperado |
 
 ## Pruebas
 
