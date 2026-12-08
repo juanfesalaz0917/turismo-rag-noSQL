@@ -169,3 +169,21 @@ python -m pytest tests -q                                              # sin Mon
 docker compose run --rm jupyter python scripts/verificar_validaciones.py   # contra MongoDB
 ```
 
+
+## Dataset
+
+El dataset se construye con `scripts/construir_dataset.py` a partir de un catálogo curado
+(`src/turismorag/dataset/catalogo.py`): ~70 % de destinos de Colombia y ~30 % del mundo.
+Los textos vienen de Wikipedia y Wikivoyage y las fotos de Wikimedia Commons (licencias CC;
+la atribución queda en cada documento e imagen y en `data/README.md`).
+
+```bash
+# prueba rápida con pocas entradas
+docker compose run --rm jupyter python scripts/construir_dataset.py --limite 3
+# dataset completo (≥100 documentos y ≥50 imágenes)
+docker compose run --rm jupyter python scripts/construir_dataset.py
+```
+
+Salida en `data/`: `ciudades.json`, `lugares.json`, `documentos.json`, `imagenes_meta.json` y
+`README.md` (resumen, fuentes y títulos no encontrados). Las fotos se guardan en
+`data/imagenes/` (ignorado por git). Los `_id` son estables, así que cargar dos veces no duplica.
