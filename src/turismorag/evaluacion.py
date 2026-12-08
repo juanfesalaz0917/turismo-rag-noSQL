@@ -112,6 +112,26 @@ def tabla_markdown(filas: list[dict], columnas: list[str]) -> str:
     return cab + cuerpo
 
 
+def estadisticas_chunks(db) -> list[dict]:
+    """Chunks generados y longitud promedio por estrategia (consulta a MongoDB)."""
+    pipeline = [
+        {"$group": {"_id": "$estrategia_chunking", "chunks": {"$sum": 1},
+                    "tokens_promedio": {"$avg": "$num_tokens"},
+                    "caracteres_promedio": {"$avg": {"$strLenCP": "$chunk_texto"}}}},
+        {"$sort": {"_id": 1}},
+    ]
+    return [
+        {"estrategia": g["_id"], "chunks": g["chunks"],
+         "tokens_promedio": round(g["tokens_promedio"], 1),
+         "caracteres_promedio": round(g["caracteres_promedio"], 1)}
+        for g in db.chunks.aggregate(pipeline)
+    ]
+
+
+def tabla_estadisticas(filas: list[dict]) -> str:
+    return tabla_markdown(filas, ["estrategia", "chunks", "tokens_promedio", "caracteres_promedio"])
+
+
 def informe_markdown(filas: list[dict], k: int, repeticiones: int) -> str:
     promedio = promediar(filas)
     cols = ["estrategia", "modo", "consultas", "hit", "mrr", "precision", "recall", "evidencia", "latencia_ms"]

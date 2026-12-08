@@ -81,3 +81,15 @@ def test_promedios_e_informe():
                   "precision": 0.2, "recall": 0.5, "evidencia": 0.5, "latencia_ms": 150.0}]
     md = informe_markdown(filas, k=5, repeticiones=3)
     assert "# Experimento de chunking" in md and "fixed-size" in md and "sintesis" in md
+
+
+def test_tabla_estadisticas_incluye_cada_estrategia():
+    from turismorag.evaluacion import tabla_estadisticas
+
+    filas = [
+        {"estrategia": "fixed-size", "chunks": 10, "tokens_promedio": 240.5, "caracteres_promedio": 880.0},
+        {"estrategia": "sentence-aware", "chunks": 16, "tokens_promedio": 170.0, "caracteres_promedio": 600.2},
+    ]
+    tabla = tabla_estadisticas(filas)
+    assert "fixed-size" in tabla and "sentence-aware" in tabla
+    assert "| 16 |" in tabla and tabla.count("\n") == 4

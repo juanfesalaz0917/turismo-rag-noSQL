@@ -52,3 +52,12 @@ Top-k = 5. Latencia: mediana de 3 ejecuciones por consulta.
 | Q09 | sentence-aware | 1.000 | 0.200 | 0.200 | 1.000 | 1.000 | 373.500 |
 | Q10 | fixed-size | 1.000 | 1.000 | 0.400 | 0.500 | 1.000 | 436.400 |
 | Q10 | sentence-aware | 1.000 | 1.000 | 0.800 | 0.500 | 1.000 | 430.800 |
+
+## Chunks generados por estrategia
+
+| estrategia | chunks | tokens_promedio | caracteres_promedio |
+|---|---|---|---|
+| fixed-size | 2350 | 242.500 | 893.400 |
+| sentence-aware | 3715 | 174.500 | 638.700 |
+
+(Cifras de la colección `chunks` con los 286 documentos, tomadas de la salida del notebook, sección 11.)

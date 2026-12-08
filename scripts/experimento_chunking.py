@@ -22,7 +22,8 @@ from turismorag import config  # noqa: E402
 from turismorag.db_init import conectar  # noqa: E402
 from turismorag.embeddings import Embebedor  # noqa: E402
 from turismorag.evaluacion import (  # noqa: E402
-    METRICAS, ejecutar_experimento, informe_markdown, promediar,
+    METRICAS, ejecutar_experimento, estadisticas_chunks, informe_markdown, promediar,
+    tabla_estadisticas,
 )
 from turismorag.retrieval import Recuperador  # noqa: E402
 from turismorag.schemas import ESTRATEGIAS_CHUNKING  # noqa: E402
@@ -60,7 +61,11 @@ def main() -> int:
         w.writerow(["id", "tipo_pregunta", "estrategia", "modo", *METRICAS])
         for r in filas:
             w.writerow([r["id"], r["tipo_pregunta"], r["estrategia"], r["modo"], *[r[m] for m in METRICAS]])
+    estadisticas = estadisticas_chunks(db)
+    (args.salida / "estadisticas_chunks.json").write_text(
+        json.dumps(estadisticas, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     informe = informe_markdown(filas, k, args.repeticiones)
+    informe += "\n## Chunks generados por estrategia\n\n" + tabla_estadisticas(estadisticas)
     (args.salida / "experimento_chunking.md").write_text(informe, encoding="utf-8")
     print(informe)
     return 0

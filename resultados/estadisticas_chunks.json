@@ -1,0 +1,4 @@
+[
+  {"estrategia": "fixed-size", "chunks": 2350, "tokens_promedio": 242.5, "caracteres_promedio": 893.4},
+  {"estrategia": "sentence-aware", "chunks": 3715, "tokens_promedio": 174.5, "caracteres_promedio": 638.7}
+]
