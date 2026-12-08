@@ -6,7 +6,7 @@ Uso (desde la raíz del repositorio):
     docker compose run --rm jupyter python scripts/ingestar_chunks.py --estrategias fixed-size sentence-aware
 
 Opciones:
-    --estrategias   cuáles usar (por defecto las tres)
+    --estrategias   cuáles usar (por defecto las dos)
     --no-reemplazar no borrar antes los chunks existentes (falla si ya existen)
 
 Es idempotente: por defecto reemplaza los chunks de cada documento y estrategia.

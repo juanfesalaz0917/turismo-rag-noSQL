@@ -4,7 +4,6 @@ from __future__ import annotations
 import sys
 from pathlib import Path
 
-import numpy as np
 import pytest
 
 RAIZ = Path(__file__).resolve().parents[1]
@@ -14,7 +13,6 @@ from turismorag.chunking import (  # noqa: E402
     MAX_TOKENS_CHUNK,
     TokenizadorRegex,
     chunk_fixed_size,
-    chunk_semantic,
     chunk_sentence_aware,
     chunkear,
     dividir_oraciones,
@@ -120,79 +118,11 @@ def test_sentence_aware_parametros_invalidos():
         chunk_sentence_aware("x", TOK, max_oraciones=2, overlap_oraciones=2)
 
 
-# --- semantic -------------------------------------------------------------
-def embeber_por_tema(frases):
-    """Vectores falsos: el tema (café, metro u otro) define la dirección."""
-    temas = {"café": 0, "metro": 1}
-    vecs = np.zeros((len(frases), 8))
-    for i, f in enumerate(frases):
-        vecs[i, next((v for k, v in temas.items() if k in f.lower()), 2)] = 1.0
-    return vecs
-
-
-def test_semantic_separa_por_cambio_de_tema():
-    texto = (
-        "El café crece en la montaña. El café se cosecha a mano. "
-        "El metro cruza la ciudad. El metro llega a la estación. "
-        "Hay un parque grande."
-    )
-    chunks = chunk_semantic(texto, TOK, embeber_por_tema, umbral_similitud=0.8, min_tokens=0)
-    assert [oraciones(c.texto) for c in chunks] == [
-        ["El café crece en la montaña.", "El café se cosecha a mano."],
-        ["El metro cruza la ciudad.", "El metro llega a la estación."],
-        ["Hay un parque grande."],
-    ]
-
-
-def test_semantic_un_solo_tema_da_un_chunk():
-    texto = "El café es bueno. El café es rico. El café es colombiano."
-    assert len(chunk_semantic(texto, TOK, embeber_por_tema)) == 1
-
-
-def test_semantic_respeta_tope_de_tokens():
-    texto = " ".join(f"El café número {i} es muy rico." for i in range(40))
-    chunks = chunk_semantic(texto, TOK, embeber_por_tema, max_tokens=50)
-    assert len(chunks) > 1 and all(c.num_tokens <= 50 for c in chunks)
-
-
-def test_semantic_sin_minimo_degenera_en_oraciones_sueltas_y_con_minimo_no():
-    # cada oración trata un tema distinto: la similitud nunca llega al umbral
-    def distinta(frases):
-        return np.eye(len(frases), 16)[: len(frases)]
-
-    texto = " ".join(f"Oración número {i} sobre algo distinto." for i in range(12))
-    sin_minimo = chunk_semantic(texto, TOK, distinta, min_tokens=0)
-    con_minimo = chunk_semantic(texto, TOK, distinta, min_tokens=20)
-    assert len(sin_minimo) == 12
-    assert len(con_minimo) < len(sin_minimo)
-    assert all(c.num_tokens >= 20 for c in con_minimo[:-1])
-
-
-def test_semantic_une_la_cola_pequena_al_chunk_anterior():
-    def distinta(frases):
-        return np.eye(len(frases), 16)[: len(frases)]
-
-    texto = " ".join(f"Oración número {i} sobre algo distinto." for i in range(5))
-    chunks = chunk_semantic(texto, TOK, distinta, min_tokens=20)
-    assert all(c.num_tokens >= 20 for c in chunks)
-
-
-def test_semantic_minimo_mayor_que_el_tope_no_falla():
-    texto = " ".join(f"El café número {i} es muy rico." for i in range(20))
-    chunks = chunk_semantic(texto, TOK, embeber_por_tema, max_tokens=50, min_tokens=100)
-    assert chunks and all(c.num_tokens <= 50 for c in chunks)
-
-
 # --- despachador ----------------------------------------------------------
 def test_chunkear_usa_los_parametros_por_defecto_del_enunciado():
     texto = " ".join(f"p{i}" for i in range(300))
     c = chunkear("fixed-size", texto, TOK)
     assert c[0].parametros == {"tamano_tokens": 256, "solape_tokens": 32}
-
-
-def test_chunkear_semantic_exige_embeber():
-    with pytest.raises(ValueError):
-        chunkear("semantic", "Hola. Adiós.", TOK)
 
 
 def test_chunkear_rechaza_estrategia_inventada():
@@ -202,6 +132,6 @@ def test_chunkear_rechaza_estrategia_inventada():
 
 def test_ningun_chunk_pasa_del_maximo_del_esquema():
     texto = texto_de_n_oraciones(80, palabras=30)
-    for est in ("fixed-size", "sentence-aware", "semantic"):
-        for c in chunkear(est, texto, TOK, embeber=embeber_por_tema):
+    for est in ("fixed-size", "sentence-aware"):
+        for c in chunkear(est, texto, TOK):
             assert 1 <= c.num_tokens <= MAX_TOKENS_CHUNK, est

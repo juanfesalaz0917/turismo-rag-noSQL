@@ -67,7 +67,7 @@ def test_condiciones_siempre_filtran_por_estrategia():
 
 def test_condiciones_con_todos_los_filtros():
     ciudad = "6612a1b2c3d4e5f6a7b8c9d0"
-    c = condiciones("semantic", {
+    c = condiciones("sentence-aware", {
         "idioma": "en", "tipo_documento": "noticia", "id_ciudad": ciudad,
         "fecha_desde": date(2024, 1, 1), "fecha_hasta": date(2024, 12, 31),
     })

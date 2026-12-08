@@ -21,7 +21,7 @@ DIM_TEXTO = 384    # all-MiniLM-L6-v2
 DIM_IMAGEN = 512   # clip-vit-base-patch32
 
 IDIOMAS = ["es", "en"]
-ESTRATEGIAS_CHUNKING = ["fixed-size", "sentence-aware", "semantic"]
+ESTRATEGIAS_CHUNKING = ["fixed-size", "sentence-aware"]
 TIPOS_DOCUMENTO = ["noticia", "guia", "articulo", "reporte"]
 TIPOS_LUGAR_ATRACCION = [
     "museo", "parque", "mirador", "iglesia", "plaza", "reserva_natural", "otro",

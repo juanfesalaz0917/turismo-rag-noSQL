@@ -23,7 +23,7 @@ Plataforma de información turística y urbana de Colombia que combina datos est
 ├── requirements.txt
 ├── src/turismorag/
 │   ├── config.py               conexión (modo local o atlas), sin credenciales en el código
-│   ├── chunking.py             fixed-size, sentence-aware y semantic
+│   ├── chunking.py             fixed-size y sentence-aware
 │   ├── embeddings.py           all-MiniLM-L6-v2 (384 dim)
 │   ├── ingesta.py              carga de JSON y generación de chunks
 │   ├── retrieval.py            $vectorSearch, búsqueda híbrida (RRF) y filtros
@@ -116,7 +116,7 @@ En **Google Colab**, crear los secretos `MONGO_MODO`, `MONGO_USER`, `MONGO_PASSW
 # 1. Cargar el dataset (JSON en Extended JSON, como esquema/ejemplos/)
 docker compose run --rm jupyter python scripts/cargar_datos.py documentos data/documentos.json
 
-# 2. Chunking + embeddings con las tres estrategias (la 1.ª vez descarga el modelo, ~90 MB)
+# 2. Chunking + embeddings con las dos estrategias (la 1.ª vez descarga el modelo, ~90 MB)
 docker compose run --rm jupyter python scripts/ingestar_chunks.py
 docker compose run --rm jupyter python scripts/ingestar_chunks.py --estrategias fixed-size sentence-aware
 ```
@@ -125,7 +125,6 @@ docker compose run --rm jupyter python scripts/ingestar_chunks.py --estrategias 
 |---|---|
 | `fixed-size` | 256 tokens, solapamiento de 32 |
 | `sentence-aware` | máximo 5 oraciones, solapamiento de 1 (tope de 250 tokens) |
-| `semantic` | umbral de similitud coseno 0.75, mínimo de 100 y tope de 256 tokens |
 
 Los tokens son los del tokenizador del modelo, así que `num_tokens` coincide con lo que el modelo ve.
 El script es idempotente y al final imprime la cantidad de chunks y la longitud promedio por estrategia.

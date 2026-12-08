@@ -106,7 +106,7 @@ def construir_chunks(
     $vectorSearch (idioma, fecha, id_ciudad, tipo_documento).
     """
     texto = doc.get("contenido_texto") or ""
-    trozos = chunkear(estrategia, texto, tok, embeber=embebedor.codificar)
+    trozos = chunkear(estrategia, texto, tok)
     if not trozos:
         return []
     vectores = embebedor.codificar([t.texto for t in trozos])
