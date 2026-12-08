@@ -68,6 +68,30 @@ def cargar_json(db: Database, coleccion: str, ruta: str | Path) -> ResultadoCarg
     return res
 
 
+ARCHIVOS_DATASET = (
+    ("ciudades", "ciudades.json"),
+    ("lugares", "lugares.json"),
+    ("documentos", "documentos.json"),
+    ("imagenes", "imagenes.json"),
+)
+
+
+def cargar_dataset(db: Database, carpeta: str | Path) -> tuple[list[ResultadoCarga], list[str]]:
+    """Carga los JSON del dataset en orden (ciudades primero, porque las demás
+    colecciones las referencian). Los archivos que no existan se omiten y se
+    devuelven en la segunda lista."""
+    carpeta = Path(carpeta)
+    resultados, ausentes = [], []
+    for coleccion, nombre in ARCHIVOS_DATASET:
+        ruta = carpeta / nombre
+        if ruta.is_file():
+            resultados.append(cargar_json(db, coleccion, ruta))
+        else:
+            ausentes.append(f"{nombre} no existe" + (
+                " (genéralo con scripts/embeber_imagenes.py)" if coleccion == "imagenes" else ""))
+    return resultados, ausentes
+
+
 # --- chunks ---------------------------------------------------------------
 def construir_chunks(
     doc: dict,

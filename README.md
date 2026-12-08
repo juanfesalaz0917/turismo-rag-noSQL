@@ -187,3 +187,15 @@ docker compose run --rm jupyter python scripts/construir_dataset.py
 Salida en `data/`: `ciudades.json`, `lugares.json`, `documentos.json`, `imagenes_meta.json` y
 `README.md` (resumen, fuentes y títulos no encontrados). Las fotos se guardan en
 `data/imagenes/` (ignorado por git). Los `_id` son estables, así que cargar dos veces no duplica.
+
+### Embeddings de imágenes y carga a MongoDB
+
+```bash
+docker compose run --rm jupyter python scripts/embeber_imagenes.py   # CLIP (512) -> data/imagenes.json
+docker compose run --rm jupyter python scripts/cargar_dataset.py     # ciudades, lugares, documentos, imagenes
+docker compose run --rm jupyter python scripts/ingestar_chunks.py    # chunks con embeddings de texto
+```
+
+CLIP (`clip-ViT-B-32`, vía sentence-transformers) codifica fotos y textos en el mismo espacio,
+lo que permite buscar imagen→imagen y texto→imagen con `idx_vector_imagenes`. Las cargas son
+idempotentes (reemplazan por `_id`). La primera ejecución descarga el modelo (~600 MB).
