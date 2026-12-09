@@ -161,6 +161,21 @@ curl -X POST localhost:8000/rag -H "Content-Type: application/json" -d '{
 
 Códigos de error: `422` petición inválida, `502` falló el LLM, `503` MongoDB, el índice vectorial o la `GROQ_API_KEY` no están disponibles.
 
+## Evaluación de las respuestas del LLM
+
+Mide qué tan bien responde el LLM con cada estrategia de chunking (las 10 consultas del experimento, modo híbrido,
+top-5). Un segundo LLM, el juez, califica cada respuesta con `faithfulness`, `answer_relevancy` y `context_recall`
+(las métricas de RAGAS) y `exactitud` frente a la respuesta esperada. Necesita `GROQ_API_KEY`.
+
+```bash
+docker compose run --rm jupyter python scripts/evaluar_llm.py
+```
+
+Genera con `GROQ_MODEL` y juzga con `GROQ_MODEL_EVAL` (por defecto `openai/gpt-oss-120b`, distinto del generador).
+Guarda cada respuesta en `consultas` y sus puntajes en `evaluaciones`, y escribe `resultados/evaluacion_llm.md/.json`.
+Son 40 llamadas a Groq; si se alcanza el límite del plan gratuito (429), el script espera y reintenta.
+El notebook (sección 17) muestra la última corrida guardada.
+
 ## Pruebas
 
 ```bash

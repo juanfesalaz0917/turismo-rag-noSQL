@@ -10,7 +10,7 @@
 
 TurismoRAG responde preguntas sobre destinos turísticos (70 % de Colombia, 30 % del mundo) a partir de artículos y guías de Wikipedia y Wikivoyage. Combina datos estructurados (ciudades, lugares, eventos) con búsqueda semántica sobre texto e imágenes, y un LLM gratuito que redacta la respuesta citando sus fuentes.
 
-Lo que quedó funcionando: dataset de 286 documentos y 110 imágenes, ingesta con dos estrategias de chunking, búsqueda vectorial e híbrida con filtros dentro del índice vectorial, búsqueda de imágenes y multimodal con CLIP, API REST con FastAPI, RAG con Groq, historial de consultas, consultas analíticas con `$lookup` y `$group`, y un experimento comparativo de chunking. Lo que no quedó: evaluación con RAGAS (nota extra), triggers (opcionales) y la tercera estrategia de chunking (semantic). Las razones están en las secciones 6 y 10.
+Lo que quedó funcionando: dataset de 286 documentos y 110 imágenes, ingesta con dos estrategias de chunking, búsqueda vectorial e híbrida con filtros dentro del índice vectorial, búsqueda de imágenes y multimodal con CLIP, API REST con FastAPI, RAG con Groq, historial de consultas, consultas analíticas con `$lookup` y `$group`, un experimento comparativo de chunking y una evaluación de las respuestas del LLM por estrategia con las métricas de RAGAS (faithfulness, answer relevancy y context recall), calculadas con un LLM juez. Lo que no quedó: la librería `ragas` como tal (implementamos sus métricas con un juez propio), triggers (opcionales) y la tercera estrategia de chunking (semantic). Las razones están en las secciones 6 y 10.
 
 ## 2. Arquitectura técnica
 
@@ -35,6 +35,7 @@ Lo que quedó funcionando: dataset de 286 documentos y 110 imágenes, ingesta co
 | Embeddings de imagen | `clip-ViT-B-32` (512 dimensiones), mismo espacio para texto e imagen |
 | API | Python 3.11 + FastAPI + Pydantic (documentación en `/docs`) |
 | LLM | Groq, `openai/gpt-oss-20b` (el `llama-3.1-8b-instant` del enunciado ya no está disponible en cuentas gratuitas) |
+| LLM juez (evaluación) | Groq, `openai/gpt-oss-120b`: un modelo distinto y más grande que el generador, para que no se califique a sí mismo |
 | Entorno | Docker Compose (MongoDB, API y JupyterLab) y notebook ejecutable |
 
 **Recuperación.** `$vectorSearch` y `$text` no pueden ir en el mismo pipeline, así que la búsqueda híbrida ejecuta las dos y fusiona las listas en Python con Reciprocal Rank Fusion (`1 / (60 + posición)`). Los filtros (estrategia, idioma, fecha, ciudad, tipo de documento) se aplican **dentro** del índice vectorial.
@@ -67,7 +68,7 @@ Nueve colecciones con validación `$jsonSchema` estricta (`strict` + `error`); l
 | `chunks` | Referenciada al documento, con campos de filtro **duplicados** | `$vectorSearch` solo filtra por campos del propio chunk |
 | `usuarios` | Últimas 20 consultas **embebidas** | Una sola lectura para mostrar el historial reciente |
 | `consultas` | Historial completo, referenciado al usuario | Crece sin límite: no cabe embebido |
-| `evaluaciones` | Referenciada a la consulta | Reservada para las métricas RAGAS |
+| `evaluaciones` | Referenciada a la consulta | Puntajes de cada respuesta (faithfulness, answer relevancy, context recall, exactitud) y el detalle del juez; se une a `consultas` con `$lookup` |
 
 **Dónde está la variabilidad dentro de una misma colección** (el punto que la revisión de la Entrega 1 pidió demostrar):
 
@@ -136,7 +137,46 @@ Se descartó **semantic chunking**: calcular embeddings por oración hacía la i
 
 **Conclusión.** Para este dominio de textos narrativos recomendamos **sentence-aware con búsqueda híbrida** como configuración por defecto (es la de la API): mejor ranking y precisión con el mismo recall, y sin cortar frases a la mitad. Fixed-size es una alternativa válida si el dato debe llegar completo al contexto y se quiere un índice más pequeño. La conclusión completa y sus limitaciones están en `resultados/conclusion_chunking.md`.
 
-**Limitaciones.** Con 10 consultas, 0,1 equivale a una consulta: las diferencias son orientativas. La precisión se mide por chunk, así que sus valores absolutos son bajos aunque el documento correcto siempre aparezca. Medimos calidad de **recuperación**; la calificación de 1 a 5 de las respuestas del LLM por estrategia que habíamos planeado no se realizó.
+**Limitaciones.** Con 10 consultas, 0,1 equivale a una consulta: las diferencias son orientativas. La precisión se mide por chunk, así que sus valores absolutos son bajos aunque el documento correcto siempre aparezca. Al repetir el experimento dentro del notebook (sección 16), la precisión de sentence-aware en modo híbrido dio 0,580 en lugar de 0,600 por un empate en el ranking; las latencias absolutas dependen de la máquina (en el notebook, con el modelo ya cargado, rondan 10 a 14 ms), así que solo son comparables dentro de una misma ejecución. Estas métricas miden la **recuperación**; la calidad de las respuestas se mide en el apartado siguiente.
+
+### Calidad de las respuestas del LLM por estrategia
+
+En lugar de la calificación manual de 1 a 5 que habíamos planeado, medimos las respuestas con las métricas de RAGAS. Para cada una de las 10 consultas y cada estrategia se recupera el top-5 en modo híbrido, el generador (`gpt-oss-20b`) responde con el mismo prompt de `POST /rag` y un **LLM juez** (`gpt-oss-120b`) califica la respuesta frente al contexto y a la `respuesta_esperada` (`scripts/evaluar_llm.py`, `src/turismorag/evaluacion_llm.py`).
+
+| Métrica | Qué mide | Cómo se calcula |
+|---|---|---|
+| Faithfulness | Si la respuesta se apoya solo en el contexto | El juez divide la respuesta en afirmaciones y marca cuáles respalda el contexto: soportadas / total |
+| Answer relevancy | Si contesta lo que se preguntó | Calificación del juez en la escala 0; 0,25; 0,5; 0,75; 1 |
+| Context recall | Si el contexto traía lo necesario | Datos clave de la respuesta esperada presentes en el contexto / total |
+| Exactitud | Si la respuesta dice lo que debía decir | Datos clave de la respuesta esperada presentes en la respuesta / total |
+
+No usamos la librería `ragas` porque está pensada para OpenAI y depende de muchos paquetes; el juez devuelve el detalle (cada afirmación y cada dato clave) y las fracciones se calculan en Python, así que cada puntaje se puede revisar. Cada respuesta quedó en `consultas` y sus puntajes en `evaluaciones` (20 documentos).
+
+| Estrategia | Faithfulness | Answer relevancy | Context recall | Exactitud | Latencia (recuperación + LLM) |
+|---|---|---|---|---|---|
+| Fixed-size | 0,855 | 0,825 | 0,758 | 0,550 | 1,32 s |
+| Sentence-aware | **0,993** | **0,875** | **0,875** | **0,658** | 1,18 s |
+
+| Tipo de pregunta | Estrategia | Faithfulness | Context recall | Exactitud |
+|---|---|---|---|---|
+| Dato puntual (5) | Fixed-size | 1,000 | 1,000 | 0,700 |
+| Dato puntual (5) | Sentence-aware | 1,000 | 1,000 | 0,700 |
+| Explicación (3) | Fixed-size | 0,583 | 0,472 | 0,333 |
+| Explicación (3) | Sentence-aware | 1,000 | 0,750 | 0,583 |
+| Síntesis (2) | Fixed-size | 0,898 | 0,583 | 0,500 |
+| Síntesis (2) | Sentence-aware | 0,965 | 0,750 | 0,666 |
+
+**Interpretación.**
+
+- **Sentence-aware produce mejores respuestas en las cuatro métricas**, y la diferencia está en las preguntas de explicación y síntesis; en las de dato puntual ambas empatan. Es coherente con la recuperación: su mejor MRR y precisión hacen que el LLM reciba los chunks correctos primero y con menos relleno.
+- Esto **matiza el compromiso anterior**: fixed-size conservaba más evidencia dentro del chunk (0,90 frente a 0,80), pero esa ventaja no se tradujo en mejores respuestas. En Q02 (murallas de Cartagena) el contexto de fixed-size traía 2 de los 3 datos esperados y aun así el LLM contestó que los fragmentos no lo mencionaban: lo más probable es que el corte por tokens deje el dato separado del tema. Esa afirmación falsa sobre el contexto es la que baja su faithfulness.
+- **La exactitud es la métrica más baja con ambas estrategias**: el LLM suele responder bien pero incompleto (Q05 con fixed-size no dice que el Valle de Cocora está en Salento; Q07 con sentence-aware omite el año 2003).
+- **En síntesis el límite es la recuperación, no el LLM**: en Q10 (qué hacer en el Eje Cafetero) el top-5 de ninguna estrategia trae el Parque del Café, el Valle de Cocora ni los termales (context recall 0,33 y 0,50).
+- **Q08, la consulta en inglés, tiene exactitud 0 con ambas estrategias por un problema del generador**: responde en español aunque el prompt pide contestar en el idioma de la pregunta, y omite los dos datos esperados aunque el contexto los contenía.
+
+Esta evaluación **refuerza la conclusión** del experimento: sentence-aware con búsqueda híbrida es la mejor configuración también para la respuesta final.
+
+**Limitaciones de la evaluación.** Es una sola corrida de 10 preguntas y el generador no es determinista (temperatura 0,2): en una corrida de prueba anterior, Q02 con sentence-aware también falló. Una respuesta distinta mueve el promedio 0,1, así que diferencias pequeñas como la de answer relevancy (0,875 frente a 0,825) no son concluyentes. El juez también es un LLM y puede equivocarse; por eso su detalle queda guardado en `evaluaciones.detalle`.
 
 ## 7. Resultados y evaluación del sistema
 
@@ -154,13 +194,16 @@ En D5 la foto del carnaval quedó tercera: CLIP rinde peor con consultas cortas 
 
 **Pruebas.**
 
-- 160 pruebas unitarias sin MongoDB, que pasan (esquemas, chunking, ingesta, recuperación, RAG, imágenes, API, agregaciones e historial).
+- 175 pruebas unitarias sin MongoDB, que pasan (esquemas, chunking, ingesta, recuperación, RAG, imágenes, API, agregaciones, historial y evaluación de respuestas, con LLM y juez falsos).
 - 36 casos de validadores contra MongoDB real, que pasan en el notebook.
+- El notebook ejecuta, además de la configuración y la ingesta, el experimento de chunking con sus métricas (sección 16), la evaluación de las respuestas del LLM (17), las consultas analíticas con `$lookup` y `$group` (18), el historial de consultas de punta a punta a través de la API (19) y la demostración D1–D5 con el resto de los endpoints (20).
 - `scripts/probar_api.py` contra la API real: 63 de 63 comprobaciones en su última ejecución (códigos 404, 413, 415, 422, 502 y 503 incluidos). `/search` tuvo una mediana de 328 ms; una respuesta de `/rag` tardó unos 1,7 a 1,9 s.
 
 **Casos obligatorios del enunciado (§7).** Búsqueda semántica y filtros híbridos (idioma, tipo, rango de fechas) cubiertos por `/search`; multimodal por `/search/multimodal`; RAG complejo por `/rag` (consulta Q10 del experimento); comparativo de chunking por el experimento, que guarda los documentos recuperados por cada estrategia en `resultados/experimento_chunking.json`. El caso "artículos en inglés sobre tecnología publicados en 2024" no tiene sentido temático en un corpus turístico: lo adaptamos a filtros de idioma y fecha sobre el corpus propio.
 
-**No realizado.** No hicimos la evaluación con RAGAS (nota extra): la colección `evaluaciones` existe con su validador, pero está vacía. Tampoco hay triggers de Atlas.
+**Evaluación con RAGAS (nota extra).** Implementamos sus tres métricas (faithfulness, answer relevancy y context recall) con un LLM juez y guardamos los puntajes en `evaluaciones` (sección 6). No usamos la librería `ragas` y evaluamos 20 respuestas (10 preguntas × 2 estrategias), no un conjunto mayor.
+
+**No realizado.** No hay triggers de Atlas.
 
 ## 8. Comparación con el enfoque relacional
 
@@ -187,11 +230,14 @@ Honestamente, **PostgreSQL con `jsonb` y pgvector habría resuelto buena parte d
 5. **Los modelos de LLM gratuitos cambian:** el de ejemplo del enunciado ya no estaba disponible. Dejamos el modelo en una variable de entorno. Un modelo con razonamiento puede agotar `max_tokens` pensando y devolver una respuesta vacía: lo detectamos y lo reportamos como error claro.
 6. **Medir antes de afirmar.** Nuestra hipótesis del experimento fue parcialmente refutada por los datos; la conclusión se escribió con lo que midimos, no con lo que esperábamos.
 7. **Los datos de Wikipedia no alcanzan para demostrar un modelo polimórfico:** hubo que generar hoteles, restaurantes y eventos sintéticos.
+8. **Recuperar bien no garantiza responder bien.** Fixed-size conservaba más evidencia en sus chunks, pero dio peores respuestas: medir solo la recuperación habría llevado a una conclusión incompleta.
+9. **Un LLM juez necesita un formato verificable.** Pedirle un número suelto da puntajes que no se pueden revisar; pedirle la lista de afirmaciones y datos clave permite calcular las métricas y encontrar errores (así detectamos que el generador responde en español a preguntas en inglés).
 
 ## 10. Recomendaciones y trabajo pendiente
 
-- **Evaluar con RAGAS** (faithfulness, answer relevancy, context recall) sobre al menos 20 pares pregunta–respuesta y guardar los puntajes en `evaluaciones`.
-- **Calificar las respuestas del LLM por estrategia** (escala de 1 a 5) para completar la "calidad percibida" que pide el §5.4.
+- **Ampliar la evaluación de respuestas**: más preguntas y varias corridas por pregunta para promediar la variación del generador, y contrastar el juez con una calificación manual sobre una muestra.
+- **Hacer que el generador respete el idioma de la pregunta** (Q08): reforzar la instrucción en el prompt o indicar el idioma de forma explícita en el mensaje del usuario.
+- **Mejorar la recuperación en preguntas de síntesis** (Q10): aumentar `k` o recuperar varios chunks por documento distinto para cubrir más fuentes.
 - Probar un **modelo de embeddings multilingüe de 384 dimensiones** (`paraphrase-multilingual-MiniLM-L12-v2`): el corpus es mitad español y MiniLM está entrenado sobre todo en inglés. La variable `EMBEDDING_MODEL` ya lo permite.
 - Agregar **noticias reales fechadas** al corpus para que los filtros de fecha y el tipo `noticia` tengan datos.
 - Reintroducir **semantic chunking** con una implementación por lotes si se dispone de más tiempo de cómputo.
@@ -206,5 +252,6 @@ python scripts/construir_datos_sinteticos.py
 docker compose run --rm jupyter python scripts/cargar_dataset.py
 docker compose run --rm jupyter python scripts/ingestar_chunks.py
 docker compose run --rm jupyter python scripts/experimento_chunking.py
+docker compose run --rm jupyter python scripts/evaluar_llm.py      # necesita GROQ_API_KEY en .env
 docker compose run --rm jupyter python scripts/demo.py
 ```

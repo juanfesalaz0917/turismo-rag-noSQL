@@ -1,0 +1,1545 @@
+{
+  "corrida": "2026-12-08T19:50:44Z",
+  "modelo_generador": "openai/gpt-oss-20b",
+  "modelo_juez": "openai/gpt-oss-120b",
+  "modo": "hibrida",
+  "k": 5,
+  "promedios": [
+    {
+      "estrategia": "fixed-size",
+      "consultas": 10,
+      "faithfulness": 0.855,
+      "answer_relevancy": 0.825,
+      "context_recall": 0.758,
+      "exactitud": 0.55,
+      "latencia_ms": 1321.59
+    },
+    {
+      "estrategia": "sentence-aware",
+      "consultas": 10,
+      "faithfulness": 0.993,
+      "answer_relevancy": 0.875,
+      "context_recall": 0.875,
+      "exactitud": 0.658,
+      "latencia_ms": 1176.91
+    }
+  ],
+  "filas": [
+    {
+      "id": "Q01",
+      "tipo_pregunta": "dato_puntual",
+      "pregunta": "¿En qué año y por quién fue fundada Cartagena de Indias?",
+      "estrategia": "fixed-size",
+      "modo": "hibrida",
+      "k": 5,
+      "filtros": {
+        "idioma": "es"
+      },
+      "respuesta_esperada": "Fue fundada en 1533 por Pedro de Heredia.",
+      "respuesta": "Cartagena de Indias fue fundada el 1 de junio de 1533 por Pedro de Heredia. [1]",
+      "chunk_ids": [
+        "6b185377eb5d27ae531a0505",
+        "6b185377eb5d27ae531a0508",
+        "6b185377eb5d27ae531a050e",
+        "6b185377eb5d27ae531a0509",
+        "6b185377eb5d27ae531a050f"
+      ],
+      "fuentes": [
+        "Cartagena de Indias",
+        "Cartagena de Indias",
+        "Cartagena de Indias",
+        "Cartagena de Indias",
+        "Cartagena de Indias"
+      ],
+      "latencia_ms": 4378.5,
+      "juicio": {
+        "afirmaciones": [
+          {
+            "afirmacion": "Cartagena de Indias fue fundada el 1 de junio de 1533 por Pedro de Heredia.",
+            "soportada": true
+          }
+        ],
+        "relevancia": 1.0,
+        "motivo_relevancia": "La respuesta indica directamente el año (1533) y el fundador (Pedro de Heredia), cumpliendo con lo solicitado.",
+        "puntos_esperados": [
+          {
+            "punto": "Fundada en 1533",
+            "en_contexto": true,
+            "en_respuesta": true
+          },
+          {
+            "punto": "Fundada por Pedro de Heredia",
+            "en_contexto": true,
+            "en_respuesta": true
+          }
+        ]
+      },
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_recall": 1.0,
+      "exactitud": 1.0
+    },
+    {
+      "id": "Q01",
+      "tipo_pregunta": "dato_puntual",
+      "pregunta": "¿En qué año y por quién fue fundada Cartagena de Indias?",
+      "estrategia": "sentence-aware",
+      "modo": "hibrida",
+      "k": 5,
+      "filtros": {
+        "idioma": "es"
+      },
+      "respuesta_esperada": "Fue fundada en 1533 por Pedro de Heredia.",
+      "respuesta": "Cartagena de Indias fue fundada en 1533 por Pedro de Heredia. [1][2]",
+      "chunk_ids": [
+        "6b185377eb5d27ae531a0510",
+        "6b185377eb5d27ae531a0516",
+        "6b185377eb5d27ae531a0511",
+        "6b185377eb5d27ae531a0513",
+        "6b18537ceb5d27ae531a05eb"
+      ],
+      "fuentes": [
+        "Cartagena de Indias",
+        "Cartagena de Indias",
+        "Cartagena de Indias",
+        "Cartagena de Indias",
+        "Barranquilla"
+      ],
+      "latencia_ms": 843.0,
+      "juicio": {
+        "afirmaciones": [
+          {
+            "afirmacion": "Cartagena de Indias fue fundada en 1533 por Pedro de Heredia.",
+            "soportada": true
+          }
+        ],
+        "relevancia": 1.0,
+        "motivo_relevancia": "La respuesta proporciona exactamente el año y el fundador solicitados, cubriendo la totalidad de la pregunta.",
+        "puntos_esperados": [
+          {
+            "punto": "Fundación en 1533",
+            "en_contexto": true,
+            "en_respuesta": true
+          },
+          {
+            "punto": "Fundada por Pedro de Heredia",
+            "en_contexto": true,
+            "en_respuesta": true
+          }
+        ]
+      },
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_recall": 1.0,
+      "exactitud": 1.0
+    },
+    {
+      "id": "Q02",
+      "tipo_pregunta": "explicacion",
+      "pregunta": "¿Por qué se construyeron las murallas de Cartagena?",
+      "estrategia": "fixed-size",
+      "modo": "hibrida",
+      "k": 5,
+      "filtros": {
+        "idioma": "es"
+      },
+      "respuesta_esperada": "Para defender la ciudad y su puerto de los ataques de piratas, corsarios y potencias enemigas, porque Cartagena era un puerto clave del comercio colonial español.",
+      "respuesta": "No se menciona en los fragmentos el motivo por el cual se construyeron las murallas de Cartagena.",
+      "chunk_ids": [
+        "6b185378eb5d27ae531a0537",
+        "6b185377eb5d27ae531a0505",
+        "6b185378eb5d27ae531a0536",
+        "6b1853e0eb5d27ae531a14ff",
+        "6b185377eb5d27ae531a050d"
+      ],
+      "fuentes": [
+        "Cartagena de Indias: guía de viaje (Wikivoyage)",
+        "Cartagena de Indias",
+        "Cartagena de Indias: guía de viaje (Wikivoyage)",
+        "Turismo en Colombia",
+        "Cartagena de Indias"
+      ],
+      "latencia_ms": 617.1,
+      "juicio": {
+        "afirmaciones": [
+          {
+            "afirmacion": "No se menciona en los fragmentos el motivo por el cual se construyeron las murallas de Cartagena.",
+            "soportada": false
+          }
+        ],
+        "relevancia": 0.25,
+        "motivo_relevancia": "La respuesta no proporciona la razón solicitada y afirma incorrectamente que el contexto no la contiene.",
+        "puntos_esperados": [
+          {
+            "punto": "Defender la ciudad y su puerto",
+            "en_contexto": true,
+            "en_respuesta": false
+          },
+          {
+            "punto": "Proteger contra ataques de piratas, corsarios y potencias enemigas",
+            "en_contexto": true,
+            "en_respuesta": false
+          },
+          {
+            "punto": "Cartagena era un puerto clave del comercio colonial español",
+            "en_contexto": false,
+            "en_respuesta": false
+          }
+        ]
+      },
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.25,
+      "context_recall": 0.667,
+      "exactitud": 0.0
+    },
+    {
+      "id": "Q02",
+      "tipo_pregunta": "explicacion",
+      "pregunta": "¿Por qué se construyeron las murallas de Cartagena?",
+      "estrategia": "sentence-aware",
+      "modo": "hibrida",
+      "k": 5,
+      "filtros": {
+        "idioma": "es"
+      },
+      "respuesta_esperada": "Para defender la ciudad y su puerto de los ataques de piratas, corsarios y potencias enemigas, porque Cartagena era un puerto clave del comercio colonial español.",
+      "respuesta": "Se construyeron las murallas de Cartagena como medio de defensa de la ciudad, ya que era un puerto estratégico y se necesitaba proteger el comercio de oro y plata que llegaba a Europa. En particular, el Castillo de San Felipe y las murallas fueron erigidos para protegerse contra los piratas que amenazaban la zona mientras los barcos transportaban el oro a Europa [3][5].",
+      "chunk_ids": [
+        "6b1853e0eb5d27ae531a150b",
+        "6b185377eb5d27ae531a051a",
+        "6b185378eb5d27ae531a0544",
+        "6b185377eb5d27ae531a0511",
+        "6b185377eb5d27ae531a051b"
+      ],
+      "fuentes": [
+        "Turismo en Colombia",
+        "Cartagena de Indias",
+        "Cartagena de Indias: guía de viaje (Wikivoyage)",
+        "Cartagena de Indias",
+        "Cartagena de Indias"
+      ],
+      "latencia_ms": 1136.2,
+      "juicio": {
+        "afirmaciones": [
+          {
+            "afirmacion": "Se construyeron las murallas de Cartagena como medio de defensa de la ciudad.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Era un puerto estratégico.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Se necesitaba proteger el comercio de oro y plata que llegaba a Europa.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "El Castillo de San Felipe y las murallas fueron erigidos para protegerse contra los piratas que amenazaban la zona mientras los barcos transportaban el oro a Europa.",
+            "soportada": true
+          }
+        ],
+        "relevancia": 1.0,
+        "motivo_relevancia": "La respuesta aborda directamente la razón de la construcción de las murallas, mencionando defensa, puerto estratégico y protección contra piratas, cubriendo completamente la pregunta.",
+        "puntos_esperados": [
+          {
+            "punto": "Defender la ciudad y su puerto de los ataques de piratas, corsarios y potencias enemigas",
+            "en_contexto": true,
+            "en_respuesta": true
+          },
+          {
+            "punto": "Cartagena era un puerto clave del comercio colonial español",
+            "en_contexto": true,
+            "en_respuesta": true
+          }
+        ]
+      },
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_recall": 1.0,
+      "exactitud": 1.0
+    },
+    {
+      "id": "Q03",
+      "tipo_pregunta": "explicacion",
+      "pregunta": "¿En qué consiste el Desfile de Silleteros de la Feria de las Flores?",
+      "estrategia": "fixed-size",
+      "modo": "hibrida",
+      "k": 5,
+      "filtros": {
+        "idioma": "es"
+      },
+      "respuesta_esperada": "Es el acto central de la Feria de las Flores de Medellín: campesinos del corregimiento de Santa Elena recorren la ciudad cargando a la espalda silletas decoradas con flores.",
+      "respuesta": "El Desfile de Silleteros es la marcha que realizan los campesinos que llevan las silletas (cestas de flores) sobre la espalda para presentar sus flores en Medellín. En la primera edición solo participaron 40 campesinos del corregimiento de Santa Elena, que se agruparon en el Parque de Bolívar [3]. Este desfile forma parte de la Feria de las Flores y destaca el icono de los silleteros, quienes utilizan silletas tradicionales para transportar sus arreglos florales [1][2].",
+      "chunk_ids": [
+        "6b1853bdeb5d27ae531a0fd1",
+        "6b1853bdeb5d27ae531a0fce",
+        "6b1853bdeb5d27ae531a0fcf",
+        "6b1853bdeb5d27ae531a0fd0",
+        "6b1853bdeb5d27ae531a0fd5"
+      ],
+      "fuentes": [
+        "Feria de las Flores",
+        "Feria de las Flores",
+        "Feria de las Flores",
+        "Feria de las Flores",
+        "Feria de las Flores"
+      ],
+      "latencia_ms": 1172.1,
+      "juicio": {
+        "afirmaciones": [
+          {
+            "afirmacion": "El Desfile de Silleteros es la marcha que realizan los campesinos que llevan las silletas (cestas de flores) sobre la espalda para presentar sus flores en Medellín.",
+            "soportada": false
+          },
+          {
+            "afirmacion": "En la primera edición solo participaron 40 campesinos del corregimiento de Santa Elena, que se agruparon en el Parque de Bolívar.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Este desfile forma parte de la Feria de las Flores.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Destaca el icono de los silleteros, quienes utilizan silletas tradicionales para transportar sus arreglos florales.",
+            "soportada": true
+          }
+        ],
+        "relevancia": 1.0,
+        "motivo_relevancia": "La respuesta describe claramente en qué consiste el Desfile de Silleteros, cubriendo los elementos esenciales solicitados por la pregunta.",
+        "puntos_esperados": [
+          {
+            "punto": "Es el acto central de la Feria de las Flores de Medellín",
+            "en_contexto": false,
+            "en_respuesta": false
+          },
+          {
+            "punto": "Campesinos del corregimiento de Santa Elena participan",
+            "en_contexto": true,
+            "en_respuesta": true
+          },
+          {
+            "punto": "Recorren la ciudad",
+            "en_contexto": false,
+            "en_respuesta": false
+          },
+          {
+            "punto": "Cargan a la espalda silletas decoradas con flores",
+            "en_contexto": false,
+            "en_respuesta": true
+          }
+        ]
+      },
+      "faithfulness": 0.75,
+      "answer_relevancy": 1.0,
+      "context_recall": 0.25,
+      "exactitud": 0.5
+    },
+    {
+      "id": "Q03",
+      "tipo_pregunta": "explicacion",
+      "pregunta": "¿En qué consiste el Desfile de Silleteros de la Feria de las Flores?",
+      "estrategia": "sentence-aware",
+      "modo": "hibrida",
+      "k": 5,
+      "filtros": {
+        "idioma": "es"
+      },
+      "respuesta_esperada": "Es el acto central de la Feria de las Flores de Medellín: campesinos del corregimiento de Santa Elena recorren la ciudad cargando a la espalda silletas decoradas con flores.",
+      "respuesta": "El Desfile de Silleteros es el evento central de la Feria de las Flores, donde más de 500 silleteros muestran sus creaciones florales en diferentes categorías. Se lleva a cabo en la Avenida Guayabal. [5]",
+      "chunk_ids": [
+        "6b1853bdeb5d27ae531a0fdf",
+        "6b1853bdeb5d27ae531a0fdb",
+        "6b1853bdeb5d27ae531a0fdc",
+        "6b1853bdeb5d27ae531a0fde",
+        "6b1853bdeb5d27ae531a0fe1"
+      ],
+      "fuentes": [
+        "Feria de las Flores",
+        "Feria de las Flores",
+        "Feria de las Flores",
+        "Feria de las Flores",
+        "Feria de las Flores"
+      ],
+      "latencia_ms": 1396.8,
+      "juicio": {
+        "afirmaciones": [
+          {
+            "afirmacion": "El Desfile de Silleteros es el evento central de la Feria de las Flores.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Más de 500 silleteros muestran sus creaciones florales en diferentes categorías.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Se lleva a cabo en la Avenida Guayabal.",
+            "soportada": true
+          }
+        ],
+        "relevancia": 0.75,
+        "motivo_relevancia": "Responde parcialmente la pregunta describiendo el desfile como evento central y su magnitud y ubicación, pero omite detalles clave como los campesinos de Santa Elena y el hecho de que llevan silletas en la espalda.",
+        "puntos_esperados": [
+          {
+            "punto": "Es el acto central de la Feria de las Flores de Medellín.",
+            "en_contexto": true,
+            "en_respuesta": true
+          },
+          {
+            "punto": "Participan campesinos del corregimiento de Santa Elena.",
+            "en_contexto": true,
+            "en_respuesta": false
+          },
+          {
+            "punto": "Recorren la ciudad.",
+            "en_contexto": false,
+            "en_respuesta": false
+          },
+          {
+            "punto": "Cargan a la espalda silletas decoradas con flores.",
+            "en_contexto": false,
+            "en_respuesta": false
+          }
+        ]
+      },
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.75,
+      "context_recall": 0.5,
+      "exactitud": 0.25
+    },
+    {
+      "id": "Q04",
+      "tipo_pregunta": "dato_puntual",
+      "pregunta": "¿Qué departamentos forman el Paisaje Cultural Cafetero y desde cuándo es Patrimonio de la Humanidad?",
+      "estrategia": "fixed-size",
+      "modo": "hibrida",
+      "k": 5,
+      "filtros": {
+        "idioma": "es"
+      },
+      "respuesta_esperada": "Caldas, Quindío, Risaralda y Valle del Cauca; la UNESCO lo inscribió en 2011.",
+      "respuesta": "Los departamentos que conforman el Paisaje Cultural Cafetero son Caldas, Quindío, Risaralda y Valle del Cauca [5].  \nFue declarado Patrimonio de la Humanidad por la UNESCO el 25 de junio de 2011 [1].",
+      "chunk_ids": [
+        "6b1853cbeb5d27ae531a11f0",
+        "6b1853cceb5d27ae531a121a",
+        "6b18538ceb5d27ae531a08af",
+        "6b1853cceb5d27ae531a1217",
+        "6b1853cbeb5d27ae531a11f3"
+      ],
+      "fuentes": [
+        "Paisaje Cultural Cafetero",
+        "Eje cafetero",
+        "Salento (Quindío)",
+        "Eje cafetero",
+        "Paisaje Cultural Cafetero"
+      ],
+      "latencia_ms": 935.0,
+      "juicio": {
+        "afirmaciones": [
+          {
+            "afirmacion": "Los departamentos que conforman el Paisaje Cultural Cafetero son Caldas, Quindío, Risaralda y Valle del Cauca.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Fue declarado Patrimonio de la Humanidad por la UNESCO el 25 de junio de 2011.",
+            "soportada": true
+          }
+        ],
+        "relevancia": 1.0,
+        "motivo_relevancia": "La respuesta cubre ambos componentes de la pregunta (departamentos y año de inscripción) de forma completa y directa.",
+        "puntos_esperados": [
+          {
+            "punto": "Caldas, Quindío, Risaralda y Valle del Cauca",
+            "en_contexto": true,
+            "en_respuesta": true
+          },
+          {
+            "punto": "Inscripción en 2011",
+            "en_contexto": true,
+            "en_respuesta": true
+          }
+        ]
+      },
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_recall": 1.0,
+      "exactitud": 1.0
+    },
+    {
+      "id": "Q04",
+      "tipo_pregunta": "dato_puntual",
+      "pregunta": "¿Qué departamentos forman el Paisaje Cultural Cafetero y desde cuándo es Patrimonio de la Humanidad?",
+      "estrategia": "sentence-aware",
+      "modo": "hibrida",
+      "k": 5,
+      "filtros": {
+        "idioma": "es"
+      },
+      "respuesta_esperada": "Caldas, Quindío, Risaralda y Valle del Cauca; la UNESCO lo inscribió en 2011.",
+      "respuesta": "El Paisaje Cultural Cafetero está compuesto por los departamentos de Caldas, Quindío, Risaralda y Valle del Cauca [4], y fue declarado Patrimonio de la Humanidad el 25 de junio de 2011 [1].",
+      "chunk_ids": [
+        "6b1853cbeb5d27ae531a11fa",
+        "6b1853cceb5d27ae531a1223",
+        "6b18538deb5d27ae531a08bd",
+        "6b1853cbeb5d27ae531a1200",
+        "6b1853cdeb5d27ae531a1257"
+      ],
+      "fuentes": [
+        "Paisaje Cultural Cafetero",
+        "Eje cafetero",
+        "Salento (Quindío)",
+        "Paisaje Cultural Cafetero",
+        "Parque del Café"
+      ],
+      "latencia_ms": 1241.8,
+      "juicio": {
+        "afirmaciones": [
+          {
+            "afirmacion": "El Paisaje Cultural Cafetero está compuesto por los departamentos de Caldas, Quindío, Risaralda y Valle del Cauca.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Fue declarado Patrimonio de la Humanidad el 25 de junio de 2011.",
+            "soportada": true
+          }
+        ],
+        "relevancia": 1.0,
+        "motivo_relevancia": "Responde directamente los dos componentes de la pregunta: enumera los departamentos que forman el Paisaje Cultural Cafetero y proporciona la fecha de su declaración como Patrimonio de la Humanidad.",
+        "puntos_esperados": [
+          {
+            "punto": "Caldas, Quindío, Risaralda y Valle del Cauca",
+            "en_contexto": true,
+            "en_respuesta": true
+          },
+          {
+            "punto": "Inscripción en 2011",
+            "en_contexto": true,
+            "en_respuesta": true
+          }
+        ]
+      },
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_recall": 1.0,
+      "exactitud": 1.0
+    },
+    {
+      "id": "Q05",
+      "tipo_pregunta": "dato_puntual",
+      "pregunta": "¿Dónde queda el Valle de Cocora y qué árbol lo caracteriza?",
+      "estrategia": "fixed-size",
+      "modo": "hibrida",
+      "k": 5,
+      "filtros": {
+        "idioma": "es"
+      },
+      "respuesta_esperada": "En Salento, Quindío; lo caracteriza la palma de cera del Quindío, árbol nacional de Colombia.",
+      "respuesta": "El Valle de Cocora se encuentra en la cordillera central de los Andes colombianos, dentro del departamento del Quindío y en el área de influencia del Parque Nacional Natural Los Nevados [1]. El árbol que lo caracteriza es la palma de cera del Quindío (Ceroxylon quindiuense) [1][4].",
+      "chunk_ids": [
+        "6b1853cceb5d27ae531a1234",
+        "6b1853cceb5d27ae531a1237",
+        "6b18538ceb5d27ae531a08a6",
+        "6b1853cceb5d27ae531a1239",
+        "6b1853c3eb5d27ae531a10bc"
+      ],
+      "fuentes": [
+        "Valle de Cocora",
+        "Valle de Cocora",
+        "Salento (Quindío)",
+        "Valle de Cocora",
+        "Arroz con coco"
+      ],
+      "latencia_ms": 747.6,
+      "juicio": {
+        "afirmaciones": [
+          {
+            "afirmacion": "El Valle de Cocora se encuentra en la cordillera central de los Andes colombianos.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "El Valle de Cocora está dentro del departamento del Quindío.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "El Valle de Cocora está en el área de influencia del Parque Nacional Natural Los Nevados.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "El árbol que lo caracteriza es la palma de cera del Quindío (Ceroxylon quindiuense).",
+            "soportada": true
+          }
+        ],
+        "relevancia": 1.0,
+        "motivo_relevancia": "La respuesta proporciona la ubicación del Valle de Cocora y menciona el árbol característico, cubriendo ambos componentes de la pregunta de forma completa.",
+        "puntos_esperados": [
+          {
+            "punto": "Ubicación en Salento, Quindío",
+            "en_contexto": true,
+            "en_respuesta": false
+          },
+          {
+            "punto": "Palma de cera del Quindío, árbol nacional de Colombia",
+            "en_contexto": true,
+            "en_respuesta": true
+          }
+        ]
+      },
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_recall": 1.0,
+      "exactitud": 0.5
+    },
+    {
+      "id": "Q05",
+      "tipo_pregunta": "dato_puntual",
+      "pregunta": "¿Dónde queda el Valle de Cocora y qué árbol lo caracteriza?",
+      "estrategia": "sentence-aware",
+      "modo": "hibrida",
+      "k": 5,
+      "filtros": {
+        "idioma": "es"
+      },
+      "respuesta_esperada": "En Salento, Quindío; lo caracteriza la palma de cera del Quindío, árbol nacional de Colombia.",
+      "respuesta": "El Valle de Cocora se encuentra en el departamento del Quindío, en la cordillera central de los Andes colombianos, a una altura entre 1 800 y 2 400 m sobre el nivel del mar, a unos 24 km al noreste de Armenia y dentro del municipio de Salento [5]. El árbol que lo caracteriza es la palma de cera del Quindío (Ceroxylon quindiuense) [1].",
+      "chunk_ids": [
+        "6b1853cdeb5d27ae531a123b",
+        "6b18538deb5d27ae531a08b0",
+        "6b1853cdeb5d27ae531a123f",
+        "6b1853cdeb5d27ae531a1241",
+        "6b1853cdeb5d27ae531a1240"
+      ],
+      "fuentes": [
+        "Valle de Cocora",
+        "Salento (Quindío)",
+        "Valle de Cocora",
+        "Valle de Cocora",
+        "Valle de Cocora"
+      ],
+      "latencia_ms": 813.2,
+      "juicio": {
+        "afirmaciones": [
+          {
+            "afirmacion": "El Valle de Cocora se encuentra en el departamento del Quindío.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "El Valle de Cocora está en la cordillera central de los Andes colombianos.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "El Valle de Cocora está a una altura entre 1 800 y 2 400 m sobre el nivel del mar.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "El Valle de Cocora está a unos 24 km al noreste de Armenia.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "El Valle de Cocora está dentro del municipio de Salento.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "El árbol que lo caracteriza es la palma de cera del Quindío (Ceroxylon quindiuense).",
+            "soportada": true
+          }
+        ],
+        "relevancia": 1.0,
+        "motivo_relevancia": "La respuesta cubre completamente la ubicación solicitada y el árbol característico.",
+        "puntos_esperados": [
+          {
+            "punto": "Ubicación en Salento, Quindío",
+            "en_contexto": true,
+            "en_respuesta": true
+          },
+          {
+            "punto": "Palma de cera del Quindío, árbol nacional de Colombia",
+            "en_contexto": true,
+            "en_respuesta": true
+          }
+        ]
+      },
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_recall": 1.0,
+      "exactitud": 1.0
+    },
+    {
+      "id": "Q06",
+      "tipo_pregunta": "explicacion",
+      "pregunta": "¿Qué es el Metrocable de Medellín y qué cambió para los barrios de ladera?",
+      "estrategia": "fixed-size",
+      "modo": "hibrida",
+      "k": 5,
+      "filtros": {
+        "idioma": "es"
+      },
+      "respuesta_esperada": "Es un sistema de teleféricos integrado al metro (la primera línea se inauguró en 2004) que conecta barrios de ladera con el valle y redujo sus tiempos de viaje.",
+      "respuesta": "El Metrocable de Medellín es un sistema de teleférico público que complementa al metro de la ciudad. Fue la primera ciudad del mundo en implementar un teleférico de tiempo completo como medio de transporte público y se utiliza con proyección social, atendiendo a sectores menos favorecidos como las comunas nororientales, el oriente y el occidente [5].  \n\nPara los barrios de ladera, el Metrocable ha cambiado la movilidad al integrar zonas de difícil acceso con el resto de la ciudad, ofreciendo una conexión directa con el metro y mejorando el acceso a servicios y oportunidades para los residentes de esas áreas [5][1].",
+      "chunk_ids": [
+        "6b1853beeb5d27ae531a1005",
+        "6b1853c0eb5d27ae531a1050",
+        "6b1853bceb5d27ae531a0f9d",
+        "6b1853baeb5d27ae531a0f51",
+        "6b1853bbeb5d27ae531a0f74"
+      ],
+      "fuentes": [
+        "San Javier (Medellín)",
+        "Cerro Nutibara",
+        "Metro de Medellín",
+        "Plaza Botero",
+        "Metrocable de Medellín"
+      ],
+      "latencia_ms": 953.6,
+      "juicio": {
+        "afirmaciones": [
+          {
+            "afirmacion": "El Metrocable de Medellín es un sistema de teleférico público que complementa al metro de la ciudad.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Fue la primera ciudad del mundo en implementar un teleférico de tiempo completo como medio de transporte público y se utiliza con proyección social, atendiendo a sectores menos favorecidos como las comunas nororientales, el oriente y el occidente.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Para los barrios de ladera, el Metrocable ha cambiado la movilidad al integrar zonas de difícil acceso con el resto de la ciudad, ofreciendo una conexión directa con el metro y mejorando el acceso a servicios y oportunidades para los residentes de esas áreas.",
+            "soportada": true
+          }
+        ],
+        "relevancia": 0.75,
+        "motivo_relevancia": "La respuesta define qué es el Metrocable y describe su impacto en los barrios de ladera, pero omite la fecha de inauguración de la primera línea (2004) y la mención explícita de la reducción de tiempos de viaje.",
+        "puntos_esperados": [
+          {
+            "punto": "Es un sistema de teleféricos integrado al metro.",
+            "en_contexto": true,
+            "en_respuesta": true
+          },
+          {
+            "punto": "La primera línea se inauguró en 2004.",
+            "en_contexto": false,
+            "en_respuesta": false
+          },
+          {
+            "punto": "Conecta barrios de ladera con el valle.",
+            "en_contexto": true,
+            "en_respuesta": true
+          },
+          {
+            "punto": "Redujo sus tiempos de viaje.",
+            "en_contexto": false,
+            "en_respuesta": false
+          }
+        ]
+      },
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.75,
+      "context_recall": 0.5,
+      "exactitud": 0.5
+    },
+    {
+      "id": "Q06",
+      "tipo_pregunta": "explicacion",
+      "pregunta": "¿Qué es el Metrocable de Medellín y qué cambió para los barrios de ladera?",
+      "estrategia": "sentence-aware",
+      "modo": "hibrida",
+      "k": 5,
+      "filtros": {
+        "idioma": "es"
+      },
+      "respuesta_esperada": "Es un sistema de teleféricos integrado al metro (la primera línea se inauguró en 2004) que conecta barrios de ladera con el valle y redujo sus tiempos de viaje.",
+      "respuesta": "El Metrocable de Medellín es un sistema de transporte complementario al metro, compuesto por seis líneas (H, J, K, L, M y P) que se enlazan con las líneas férreas A y B y sirven para integrar comunas de difícil acceso con el Metro de Medellín [1].  \n\nPara los barrios de ladera, el Metrocable cambió la movilidad al conectar estos sectores con el metro; por ejemplo, la línea J cruza el sector noroccidental de la comuna 13 y llega a estaciones como San Javier y Juan XXIII, mejorando el acceso a la ciudad [2].",
+      "chunk_ids": [
+        "6b1853bbeb5d27ae531a0f85",
+        "6b1853beeb5d27ae531a1010",
+        "6b1853bceb5d27ae531a0fa8",
+        "6b1853beeb5d27ae531a1011",
+        "6b1853bbeb5d27ae531a0f7d"
+      ],
+      "fuentes": [
+        "Metrocable de Medellín",
+        "San Javier (Medellín)",
+        "Metro de Medellín",
+        "San Javier (Medellín)",
+        "Metrocable de Medellín"
+      ],
+      "latencia_ms": 1644.1,
+      "juicio": {
+        "afirmaciones": [
+          {
+            "afirmacion": "El Metrocable de Medellín es un sistema de transporte complementario al metro.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "El Metrocable está compuesto por seis líneas (H, J, K, L, M y P).",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Las líneas del Metrocable se enlazan con las líneas férreas A y B.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "El Metrocable sirve para integrar comunas de difícil acceso con el Metro de Medellín.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Para los barrios de ladera, el Metrocable cambió la movilidad al conectar estos sectores con el metro.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "La línea J cruza el sector noroccidental de la comuna 13.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "La línea J llega a estaciones como San Javier y Juan XXIII.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Esto mejora el acceso a la ciudad.",
+            "soportada": true
+          }
+        ],
+        "relevancia": 0.75,
+        "motivo_relevancia": "La respuesta cubre la definición del Metrocable y menciona su impacto en la movilidad de los barrios de ladera, pero omite la fecha de inauguración de la primera línea y la reducción de tiempos de viaje.",
+        "puntos_esperados": [
+          {
+            "punto": "Es un sistema de teleféricos integrado al metro.",
+            "en_contexto": true,
+            "en_respuesta": true
+          },
+          {
+            "punto": "La primera línea se inauguró en 2004.",
+            "en_contexto": true,
+            "en_respuesta": false
+          },
+          {
+            "punto": "Conecta barrios de ladera con el valle.",
+            "en_contexto": true,
+            "en_respuesta": true
+          },
+          {
+            "punto": "Redujo sus tiempos de viaje.",
+            "en_contexto": false,
+            "en_respuesta": false
+          }
+        ]
+      },
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.75,
+      "context_recall": 0.75,
+      "exactitud": 0.5
+    },
+    {
+      "id": "Q07",
+      "tipo_pregunta": "dato_puntual",
+      "pregunta": "¿Qué reconocimiento de la UNESCO tiene el Carnaval de Barranquilla?",
+      "estrategia": "fixed-size",
+      "modo": "hibrida",
+      "k": 5,
+      "filtros": {
+        "idioma": "es"
+      },
+      "respuesta_esperada": "En 2003 fue proclamado Obra Maestra del Patrimonio Oral e Inmaterial de la Humanidad.",
+      "respuesta": "El Carnaval de Barranquilla ha sido declarado **«Obra Maestra del Patrimonio Oral e Intangible de la Humanidad»** por la UNESCO (2003) [1][2].",
+      "chunk_ids": [
+        "6b1853c4eb5d27ae531a10e0",
+        "6b18537beb5d27ae531a05d7",
+        "6b18537ceb5d27ae531a0606",
+        "6b18537ceb5d27ae531a0604",
+        "6b1853fdeb5d27ae531a1a07"
+      ],
+      "fuentes": [
+        "Carnaval de Barranquilla",
+        "Barranquilla",
+        "Barranquilla: guía de viaje (Wikivoyage)",
+        "Barranquilla: guía de viaje (Wikivoyage)",
+        "Monte Fuji"
+      ],
+      "latencia_ms": 719.2,
+      "juicio": {
+        "afirmaciones": [
+          {
+            "afirmacion": "El Carnaval de Barranquilla ha sido declarado «Obra Maestra del Patrimonio Oral e Intangible de la Humanidad» por la UNESCO.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Esta declaración se realizó en 2003.",
+            "soportada": true
+          }
+        ],
+        "relevancia": 1.0,
+        "motivo_relevancia": "Responde directamente indicando el reconocimiento otorgado por la UNESCO al Carnaval de Barranquilla.",
+        "puntos_esperados": [
+          {
+            "punto": "Obra Maestra del Patrimonio Oral e Inmaterial de la Humanidad",
+            "en_contexto": true,
+            "en_respuesta": true
+          },
+          {
+            "punto": "2003",
+            "en_contexto": true,
+            "en_respuesta": true
+          }
+        ]
+      },
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_recall": 1.0,
+      "exactitud": 1.0
+    },
+    {
+      "id": "Q07",
+      "tipo_pregunta": "dato_puntual",
+      "pregunta": "¿Qué reconocimiento de la UNESCO tiene el Carnaval de Barranquilla?",
+      "estrategia": "sentence-aware",
+      "modo": "hibrida",
+      "k": 5,
+      "filtros": {
+        "idioma": "es"
+      },
+      "respuesta_esperada": "En 2003 fue proclamado Obra Maestra del Patrimonio Oral e Inmaterial de la Humanidad.",
+      "respuesta": "El Carnaval de Barranquilla ha sido declarado por la UNESCO como una **Obra Maestra del Patrimonio Oral e Intangible de la Humanidad** [1][2][5].",
+      "chunk_ids": [
+        "6b1853c4eb5d27ae531a10ec",
+        "6b18537ceb5d27ae531a05e3",
+        "6b1853aaeb5d27ae531a0d07",
+        "6b1853c4eb5d27ae531a10e9",
+        "6b18537deb5d27ae531a0610"
+      ],
+      "fuentes": [
+        "Carnaval de Barranquilla",
+        "Barranquilla",
+        "Estambul",
+        "Carnaval de Barranquilla",
+        "Barranquilla: guía de viaje (Wikivoyage)"
+      ],
+      "latencia_ms": 1101.8,
+      "juicio": {
+        "afirmaciones": [
+          {
+            "afirmacion": "El Carnaval de Barranquilla ha sido declarado por la UNESCO como una Obra Maestra del Patrimonio Oral e Intangible de la Humanidad.",
+            "soportada": true
+          }
+        ],
+        "relevancia": 1.0,
+        "motivo_relevancia": "Responde directamente a la pregunta indicando el reconocimiento otorgado por la UNESCO, que es la Obra Maestra del Patrimonio Oral e Intangible de la Humanidad.",
+        "puntos_esperados": [
+          {
+            "punto": "Año 2003",
+            "en_contexto": true,
+            "en_respuesta": false
+          },
+          {
+            "punto": "Reconocimiento: Obra Maestra del Patrimonio Oral e Inmaterial (Intangible) de la Humanidad",
+            "en_contexto": true,
+            "en_respuesta": true
+          }
+        ]
+      },
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_recall": 1.0,
+      "exactitud": 0.5
+    },
+    {
+      "id": "Q08",
+      "tipo_pregunta": "dato_puntual",
+      "pregunta": "What does the Gold Museum in Bogotá exhibit?",
+      "estrategia": "fixed-size",
+      "modo": "hibrida",
+      "k": 5,
+      "filtros": {
+        "idioma": "en"
+      },
+      "respuesta_esperada": "One of the largest collections of pre-Hispanic gold metalwork in the world; it is run by Colombia's central bank (Banco de la República).",
+      "respuesta": "El Museo del Oro de Bogotá exhibe una amplia colección de artefactos precolombinos, principalmente de oro y aleaciones como el tumbaga, junto con objetos de cerámica, piedra, concha, madera y textiles que pertenecían a las culturas indígenas de Colombia antes de la conquista española. La exposición permanente está organizada en salas dedicadas a cada cultura (Calima, Quimbaya, Muisca, Zenú, Tierradentro, San Agustín, Tolima, Tairona y Urabá) y cuenta con una sala especial “Después de Colón” [2]. En los pisos superiores se presentan temas como la ceremonia chamánica (“The Flying Chamanic”) y la “Ofrenda” con sus distintas secciones, además de videos artísticos sobre los piezas más importantes del museo. El museo alberga más de 55 000 piezas, de las cuales unas 6 000 están en exhibición, y su colección incluye más de 36 000 objetos de oro, madera, concha y piedra [1][4].",
+      "chunk_ids": [
+        "6b1853afeb5d27ae531a0dcd",
+        "6b1853afeb5d27ae531a0dcf",
+        "6b1853afeb5d27ae531a0dd0",
+        "6b1853b6eb5d27ae531a0eb0",
+        "6b1853b3eb5d27ae531a0e58"
+      ],
+      "fuentes": [
+        "Gold Museum, Bogotá",
+        "Gold Museum, Bogotá",
+        "Gold Museum, Bogotá",
+        "La Candelaria, Bogotá",
+        "National Museum of Colombia"
+      ],
+      "latencia_ms": 1609.5,
+      "juicio": {
+        "afirmaciones": [
+          {
+            "afirmacion": "El Museo del Oro de Bogotá exhibe una amplia colección de artefactos precolombinos, principalmente de oro y aleaciones como el tumbaga, junto con objetos de cerámica, piedra, concha, madera y textiles que pertenecían a las culturas indígenas de Colombia antes de la conquista española.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "La exposición permanente está organizada en salas dedicadas a cada cultura (Calima, Quimbaya, Muisca, Zenú, Tierradentro, San Agustín, Tolima, Tairona y Urabá) y cuenta con una sala especial “Después de Colón”.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "En los pisos superiores se presentan temas como la ceremonia chamánica (“The Flying Chamanic”) y la “Ofrenda” con sus distintas secciones, además de videos artísticos sobre las piezas más importantes del museo.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "El museo alberga más de 55 000 piezas, de las cuales unas 6 000 están en exhibición, y su colección incluye más de 36 000 objetos de oro, madera, concha y piedra.",
+            "soportada": true
+          }
+        ],
+        "relevancia": 1.0,
+        "motivo_relevancia": "La respuesta describe claramente lo que el museo exhibe, proporcionando detalles sobre los tipos de objetos y su organización, cumpliendo con la pregunta de forma completa.",
+        "puntos_esperados": [
+          {
+            "punto": "Una de las mayores colecciones de trabajos de oro prehispánico del mundo",
+            "en_contexto": true,
+            "en_respuesta": false
+          },
+          {
+            "punto": "Es administrado por el Banco de la República de Colombia",
+            "en_contexto": true,
+            "en_respuesta": false
+          }
+        ]
+      },
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_recall": 1.0,
+      "exactitud": 0.0
+    },
+    {
+      "id": "Q08",
+      "tipo_pregunta": "dato_puntual",
+      "pregunta": "What does the Gold Museum in Bogotá exhibit?",
+      "estrategia": "sentence-aware",
+      "modo": "hibrida",
+      "k": 5,
+      "filtros": {
+        "idioma": "en"
+      },
+      "respuesta_esperada": "One of the largest collections of pre-Hispanic gold metalwork in the world; it is run by Colombia's central bank (Banco de la República).",
+      "respuesta": "El Museo del Oro de Bogotá exhibe una extensa colección de artefactos precolombinos, principalmente de oro y aleaciones como el tumbaga, junto con objetos de cerámica, piedra, concha, madera y textiles que representan las distintas culturas indígenas de Colombia. La exposición está organizada en salas dedicadas a cada cultura (Calima, Quimbaya, Muisca, Zenú, Tierradentro, San Agustín, Tolima, Tairona y Urabá) y cuenta con una sala especial “Después de Colón” [1][5].",
+      "chunk_ids": [
+        "6b1853b0eb5d27ae531a0dd1",
+        "6b1853b6eb5d27ae531a0ebc",
+        "6b185379eb5d27ae531a0562",
+        "6b1853b0eb5d27ae531a0dd8",
+        "6b1853b0eb5d27ae531a0dd7"
+      ],
+      "fuentes": [
+        "Gold Museum, Bogotá",
+        "La Candelaria, Bogotá",
+        "Cartagena (Colombia) travel guide (Wikivoyage)",
+        "Gold Museum, Bogotá",
+        "Gold Museum, Bogotá"
+      ],
+      "latencia_ms": 1022.7,
+      "juicio": {
+        "afirmaciones": [
+          {
+            "afirmacion": "El Museo del Oro de Bogotá exhibe una extensa colección de artefactos precolombinos, principalmente de oro y aleaciones como el tumbaga, junto con objetos de cerámica, piedra, concha, madera y textiles que representan las distintas culturas indígenas de Colombia.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "La exposición está organizada en salas dedicadas a cada cultura (Calima, Quimbaya, Muisca, Zenú, Tierradentro, San Agustín, Tolima, Tairona y Urabá) y cuenta con una sala especial “Después de Colón”.",
+            "soportada": true
+          }
+        ],
+        "relevancia": 0.75,
+        "motivo_relevancia": "La respuesta describe qué tipo de objetos expone el museo, cumpliendo con la pregunta, pero omite los datos específicos esperados de que sea una de las mayores colecciones mundiales y que está gestionado por el Banco de la República.",
+        "puntos_esperados": [
+          {
+            "punto": "Una de las mayores colecciones de orfebrería prehispánica del mundo",
+            "en_contexto": true,
+            "en_respuesta": false
+          },
+          {
+            "punto": "El museo está gestionado por el Banco de la República (banco central de Colombia)",
+            "en_contexto": true,
+            "en_respuesta": false
+          }
+        ]
+      },
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.75,
+      "context_recall": 1.0,
+      "exactitud": 0.0
+    },
+    {
+      "id": "Q09",
+      "tipo_pregunta": "sintesis",
+      "pregunta": "¿Qué platos típicos se recomiendan probar en la gastronomía colombiana?",
+      "estrategia": "fixed-size",
+      "modo": "hibrida",
+      "k": 5,
+      "filtros": {
+        "idioma": "es"
+      },
+      "respuesta_esperada": "La arepa y el tamal, el sancocho en sus variantes, el ajiaco santafereño, la bandeja paisa y la lechona tolimense, entre otros.",
+      "respuesta": "En la gastronomía colombiana se recomienda probar una variedad de platos típicos, entre ellos:\n\n- **Sancocho**  \n- **Carne oreada**  \n- **Mute**  \n- **Caldo de huevo**  \n- **Arepa amarilla**  \n- **Masato**  \n- **Guarapo**  \n- **Aguapanela**  \n- **Tamal**  \n- **Hormigas culonas** (exóticas)  \n\nAdemás, en distintas regiones se destacan:\n\n- **Pastel de garbanzo**  \n- **Arroz con** (varios acompañamientos)  \n- **Mute santafereño**  \n- **Mazamorra chiquita**  \n- **Tamales**  \n- **Ajiaco**  \n- **Chocolate con queso y mogolla**  \n- **Changua**  \n- **Sobrebarriga**  \n- **Fresas con crema**  \n- **Arroz con leche**  \n- **Brevas con arequipe**  \n- **Almojábanas**  \n- **Sopa de guandú con carne salada**  \n- **Bollo de yuca**  \n- **Arroz de lisa**  \n- **Butifarra**  \n- **Arepa de huevo**  \n\nEstas opciones reflejan la diversidad culinaria de Colombia y son recomendadas para experimentar la riqueza gastronómica del país. [4][5]",
+      "chunk_ids": [
+        "6b1853e4eb5d27ae531a15c2",
+        "6b1853e4eb5d27ae531a15c6",
+        "6b1853e4eb5d27ae531a15c7",
+        "6b1853e3eb5d27ae531a1596",
+        "6b1853e2eb5d27ae531a1565"
+      ],
+      "fuentes": [
+        "Bandeja paisa",
+        "Bandeja paisa",
+        "Bandeja paisa",
+        "Gastronomía de Colombia",
+        "Cultura de Colombia"
+      ],
+      "latencia_ms": 1202.4,
+      "juicio": {
+        "afirmaciones": [
+          {
+            "afirmacion": "Se recomienda probar sancocho.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Se recomienda probar carne oreada.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Se recomienda probar mute.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Se recomienda probar caldo de huevo.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Se recomienda probar arepa amarilla.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Se recomienda probar masato.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Se recomienda probar guarapo.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Se recomienda probar aguapanela.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Se recomienda probar tamal.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Se recomienda probar hormigas culonas (exóticas).",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Se recomienda probar pastel de garbanzo.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Se recomienda probar arroz con (varios acompañamientos).",
+            "soportada": false
+          },
+          {
+            "afirmacion": "Se recomienda probar mute santafereño.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Se recomienda probar mazamorra chiquita.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Se recomienda probar tamales.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Se recomienda probar ajiaco.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Se recomienda probar chocolate con queso y mogolla.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Se recomienda probar changua.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Se recomienda probar sobrebarriga.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Se recomienda probar fresas con crema.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Se recomienda probar arroz con leche.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Se recomienda probar brevas con arequipe.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Se recomienda probar almojábanas.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Se recomienda probar sopa de guandú con carne salada.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Se recomienda probar bollo de yuca.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Se recomienda probar arroz de lisa.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Se recomienda probar butifarra.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Se recomienda probar arepa de huevo.",
+            "soportada": true
+          }
+        ],
+        "relevancia": 0.75,
+        "motivo_relevancia": "La respuesta enumera una amplia lista de platos típicos colombianos, cubriendo la mayoría de los que se esperaban, pero omite la bandeja paisa y la lechona tolimense, por lo que no responde completamente la pregunta.",
+        "puntos_esperados": [
+          {
+            "punto": "arepa",
+            "en_contexto": true,
+            "en_respuesta": true
+          },
+          {
+            "punto": "tamal",
+            "en_contexto": true,
+            "en_respuesta": true
+          },
+          {
+            "punto": "sancocho (variantes)",
+            "en_contexto": true,
+            "en_respuesta": true
+          },
+          {
+            "punto": "ajiaco santafereño",
+            "en_contexto": true,
+            "en_respuesta": true
+          },
+          {
+            "punto": "bandeja paisa",
+            "en_contexto": true,
+            "en_respuesta": false
+          },
+          {
+            "punto": "lechona tolimense",
+            "en_contexto": false,
+            "en_respuesta": false
+          }
+        ]
+      },
+      "faithfulness": 0.964,
+      "answer_relevancy": 0.75,
+      "context_recall": 0.833,
+      "exactitud": 0.667
+    },
+    {
+      "id": "Q09",
+      "tipo_pregunta": "sintesis",
+      "pregunta": "¿Qué platos típicos se recomiendan probar en la gastronomía colombiana?",
+      "estrategia": "sentence-aware",
+      "modo": "hibrida",
+      "k": 5,
+      "filtros": {
+        "idioma": "es"
+      },
+      "respuesta_esperada": "La arepa y el tamal, el sancocho en sus variantes, el ajiaco santafereño, la bandeja paisa y la lechona tolimense, entre otros.",
+      "respuesta": "Los platos típicos que suelen recomendarse para conocer la gastronomía colombiana son:\n\n- Arepa y tamal (comida ancestral indígena)  \n- Sancocho (varias variantes regionales)  \n- Ajiaco santafereño  \n- Bandeja paisa  \n- Lechona tolimense  \n- Ternera a la llanera (mamona)  \n- Changua  \n- Mote de queso  \n- Mute santandereano  \n- Caldo de pajarilla  \n- Cholado  \n- Pandebono  \n- Pescados de la costa y ribereña  \n\n[5]",
+      "chunk_ids": [
+        "6b1853e5eb5d27ae531a15ce",
+        "6b1853e5eb5d27ae531a15d8",
+        "6b1853e5eb5d27ae531a15cf",
+        "6b1853e5eb5d27ae531a15d7",
+        "6b1853e3eb5d27ae531a159c"
+      ],
+      "fuentes": [
+        "Bandeja paisa",
+        "Bandeja paisa",
+        "Bandeja paisa",
+        "Bandeja paisa",
+        "Gastronomía de Colombia"
+      ],
+      "latencia_ms": 1077.1,
+      "juicio": {
+        "afirmaciones": [
+          {
+            "afirmacion": "Los platos típicos que suelen recomendarse para conocer la gastronomía colombiana son:",
+            "soportada": false
+          },
+          {
+            "afirmacion": "Arepa y tamal (comida ancestral indígena) son platos típicos recomendados.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Sancocho (varias variantes regionales) es un plato típico recomendado.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Ajiaco santafereño es un plato típico recomendado.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Bandeja paisa es un plato típico recomendado.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Lechona tolimense es un plato típico recomendado.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Ternera a la llanera (mamona) es un plato típico recomendado.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Changua es un plato típico recomendado.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Mote de queso es un plato típico recomendado.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Mute santandereano es un plato típico recomendado.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Caldo de pajarilla es un plato típico recomendado.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Cholado es un plato típico recomendado.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Pandebono es un plato típico recomendado.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Pescados de la costa y ribereña son platos típicos recomendados.",
+            "soportada": true
+          }
+        ],
+        "relevancia": 1.0,
+        "motivo_relevancia": "La respuesta enumera los platos típicos recomendados, cubriendo todos los mencionados en la respuesta esperada y añadiendo más, por lo que responde completa y directamente a la pregunta.",
+        "puntos_esperados": [
+          {
+            "punto": "arepa y el tamal",
+            "en_contexto": true,
+            "en_respuesta": true
+          },
+          {
+            "punto": "sancocho en sus variantes",
+            "en_contexto": true,
+            "en_respuesta": true
+          },
+          {
+            "punto": "ajiaco santafereño",
+            "en_contexto": true,
+            "en_respuesta": true
+          },
+          {
+            "punto": "bandeja paisa",
+            "en_contexto": true,
+            "en_respuesta": true
+          },
+          {
+            "punto": "lechona tolimense",
+            "en_contexto": true,
+            "en_respuesta": true
+          }
+        ]
+      },
+      "faithfulness": 0.929,
+      "answer_relevancy": 1.0,
+      "context_recall": 1.0,
+      "exactitud": 1.0
+    },
+    {
+      "id": "Q10",
+      "tipo_pregunta": "sintesis",
+      "pregunta": "Según los documentos, ¿qué puede hacer un turista en el Eje Cafetero?",
+      "estrategia": "fixed-size",
+      "modo": "hibrida",
+      "k": 5,
+      "filtros": {
+        "idioma": "es"
+      },
+      "respuesta_esperada": "Visitar fincas cafeteras y conocer el proceso del café, recorrer el Valle de Cocora y Salento, ir al Parque del Café y a termales como los de Santa Rosa de Cabal, dentro del Paisaje Cultural Cafetero.",
+      "respuesta": "Un turista puede visitar el Eje Cafetero como una de las zonas turísticas más visitadas de Colombia, considerada casi obligatoria en cualquier viaje al país del café por excelencia [1]. En particular, puede recorrer lugares como Salento, donde el centro histórico, con su arquitectura colonial y construcciones de bahareque, está incluido como sitio del patrimonio mundial y forma parte del “Paisaje Cultural Cafetero” [4].",
+      "chunk_ids": [
+        "6b1853cceb5d27ae531a1219",
+        "6b18537eeb5d27ae531a0653",
+        "6b18538beb5d27ae531a0857",
+        "6b18538ceb5d27ae531a08af",
+        "6b1853a7eb5d27ae531a0c6b"
+      ],
+      "fuentes": [
+        "Eje cafetero",
+        "Santa Marta: guía de viaje (Wikivoyage)",
+        "Leticia: guía de viaje (Wikivoyage)",
+        "Salento (Quindío)",
+        "Río de Janeiro: guía de viaje (Wikivoyage)"
+      ],
+      "latencia_ms": 880.9,
+      "juicio": {
+        "afirmaciones": [
+          {
+            "afirmacion": "Un turista puede visitar el Eje Cafetero como una de las zonas turísticas más visitadas de Colombia.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "El Eje Cafetero es considerada casi obligatoria en cualquier viaje al país del café por excelencia.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Un turista puede recorrer lugares como Salento.",
+            "soportada": false
+          },
+          {
+            "afirmacion": "El centro histórico de Salento tiene arquitectura colonial y construcciones de bahareque.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "El centro histórico de Salento está incluido como sitio del patrimonio mundial.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "El centro histórico de Salento forma parte del “Paisaje Cultural Cafetero”.",
+            "soportada": true
+          }
+        ],
+        "relevancia": 0.5,
+        "motivo_relevancia": "La respuesta menciona que un turista puede visitar el Eje Cafetero y describe Salento, pero omite la mayoría de las actividades esperadas (fincas cafeteras, Valle de Cocora, Parque del Café, termales), por lo que solo cubre parcialmente la pregunta.",
+        "puntos_esperados": [
+          {
+            "punto": "Visitar fincas cafeteras y conocer el proceso del café",
+            "en_contexto": false,
+            "en_respuesta": false
+          },
+          {
+            "punto": "Recorrer el Valle de Cocora",
+            "en_contexto": false,
+            "en_respuesta": false
+          },
+          {
+            "punto": "Recorrer Salento",
+            "en_contexto": true,
+            "en_respuesta": true
+          },
+          {
+            "punto": "Ir al Parque del Café",
+            "en_contexto": false,
+            "en_respuesta": false
+          },
+          {
+            "punto": "Ir a termales como los de Santa Rosa de Cabal",
+            "en_contexto": false,
+            "en_respuesta": false
+          },
+          {
+            "punto": "Todo dentro del Paisaje Cultural Cafetero",
+            "en_contexto": true,
+            "en_respuesta": true
+          }
+        ]
+      },
+      "faithfulness": 0.833,
+      "answer_relevancy": 0.5,
+      "context_recall": 0.333,
+      "exactitud": 0.333
+    },
+    {
+      "id": "Q10",
+      "tipo_pregunta": "sintesis",
+      "pregunta": "Según los documentos, ¿qué puede hacer un turista en el Eje Cafetero?",
+      "estrategia": "sentence-aware",
+      "modo": "hibrida",
+      "k": 5,
+      "filtros": {
+        "idioma": "es"
+      },
+      "respuesta_esperada": "Visitar fincas cafeteras y conocer el proceso del café, recorrer el Valle de Cocora y Salento, ir al Parque del Café y a termales como los de Santa Rosa de Cabal, dentro del Paisaje Cultural Cafetero.",
+      "respuesta": "Un turista en el Eje Cafetero puede:\n\n- Tomar distintas rutas turísticas que parten de Manizales y visitar la finca cafetera **RECUCA** en Calarcá, donde se muestra la producción cafetera y se sirve café caliente hecho con agua de panela [2].\n- Recorrer el centro histórico de **Salento**, incluido como sitio del Patrimonio Mundial dentro del “Paisaje Cultural Cafetero” [3].\n- Alojarse en hoteles autóctonos de la región, que ofrecen identidad propia de los cafeteros del Eje [5].",
+      "chunk_ids": [
+        "6b1853cceb5d27ae531a1227",
+        "6b1853cceb5d27ae531a122f",
+        "6b18538deb5d27ae531a08bd",
+        "6b1853a7eb5d27ae531a0c7b",
+        "6b1853cceb5d27ae531a1229"
+      ],
+      "fuentes": [
+        "Eje cafetero",
+        "Eje cafetero",
+        "Salento (Quindío)",
+        "Río de Janeiro: guía de viaje (Wikivoyage)",
+        "Eje cafetero"
+      ],
+      "latencia_ms": 1492.4,
+      "juicio": {
+        "afirmaciones": [
+          {
+            "afirmacion": "Un turista en el Eje Cafetero puede tomar distintas rutas turísticas que parten de Manizales y visitar la finca cafetera RECUCA en Calarcá, donde se muestra la producción cafetera y se sirve café caliente hecho con agua de panela.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Un turista en el Eje Cafetero puede recorrer el centro histórico de Salento, incluido como sitio del Patrimonio Mundial dentro del “Paisaje Cultural Cafetero”.",
+            "soportada": true
+          },
+          {
+            "afirmacion": "Un turista en el Eje Cafetero puede alojarse en hoteles autóctonos de la región, que ofrecen identidad propia de los cafeteros del Eje.",
+            "soportada": true
+          }
+        ],
+        "relevancia": 0.5,
+        "motivo_relevancia": "La respuesta menciona algunas actividades (visitar RECUCA, recorrer Salento y alojarse en hoteles locales), pero omite varios de los destinos y actividades esperados (Valle de Cocora, Parque del Café, termales de Santa Rosa de Cabal), por lo que solo cubre parcialmente la pregunta.",
+        "puntos_esperados": [
+          {
+            "punto": "Visitar fincas cafeteras y conocer el proceso del café",
+            "en_contexto": true,
+            "en_respuesta": true
+          },
+          {
+            "punto": "Recorrer el Valle de Cocora",
+            "en_contexto": false,
+            "en_respuesta": false
+          },
+          {
+            "punto": "Recorrer Salento",
+            "en_contexto": true,
+            "en_respuesta": true
+          },
+          {
+            "punto": "Ir al Parque del Café",
+            "en_contexto": false,
+            "en_respuesta": false
+          },
+          {
+            "punto": "Ir a termales como los de Santa Rosa de Cabal",
+            "en_contexto": false,
+            "en_respuesta": false
+          },
+          {
+            "punto": "Todo dentro del Paisaje Cultural Cafetero",
+            "en_contexto": true,
+            "en_respuesta": false
+          }
+        ]
+      },
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.5,
+      "context_recall": 0.5,
+      "exactitud": 0.333
+    }
+  ]
+}
